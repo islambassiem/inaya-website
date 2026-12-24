@@ -1039,7 +1039,8 @@
                 "status": "review"
             },
             "index": true,
-            "status": "review"
+            "status": "review",
+            "inNav": false
         },
         {
             "id": "unit-awareness",
