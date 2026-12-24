@@ -296,7 +296,6 @@
             "mobileAria": { "ar": "المكتبة (موقع خارجي)", "en": "Library (external site)" },
             "external": true
         },
-        { "group": "careers", "label": { "ar": "التوظيف", "en": "Careers" }, "soon": true },
         {
             "group": "tour",
             "href": "https://view.3d-explore.com/ar/tour/inaya-medical-collage-ground-floor",
