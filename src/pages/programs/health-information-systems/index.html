@@ -1,0 +1,78 @@
+<!-- @layout -->
+
+<!-- prettier-ignore -->
+<main id="main-content" tabindex="-1">
+    <!-- @include partials/page-hero.html -->
+    <section class="section band-white" id="overview" aria-labelledby="overview-h">
+        <div class="wrap">
+            <header class="sec-head">
+                <div class="t">
+                    <h2 id="overview-h">وصف الكلية</h2>
+                </div>
+            </header>
+            <div class="overview-split">
+                <div class="statement statement-paper">
+                    <p>
+                        تأسست كلية نظم المعلومات الصحية عام 2017 بهدف تطوير التعليم الخاص في القطاع الصحي
+                        بالمملكة. تقدم الكلية برامج أكاديمية في الإدارة الصحية والمعلوماتية الصحية، مع التركيز
+                        على تأهيل خريجين ذوي كفاءات عالية ومهارات متنوعة لتلبية احتياجات التطور السريع للقطاع
+                        الصحي، من خلال بيئة تعليمية ومعرفية متكاملة تعتمد على اقتصاد المعرفة.
+                    </p>
+                </div>
+                <div class="facts-band">
+                    <dl>
+                        <div class="fact">
+                            <dt>سنة التأسيس</dt>
+                            <dd class="num">2017</dd>
+                        </div>
+                        <div class="fact">
+                            <dt>عدد البرامج</dt>
+                            <dd class="num">{{childCount}}</dd>
+                        </div>
+                    </dl>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section band-paper" id="programs" aria-labelledby="programs-h">
+        <div class="wrap">
+            <header class="sec-head">
+                <div class="t">
+                    <h2 id="programs-h">البرامج الأكاديمية</h2>
+                </div>
+            </header>
+            <!-- @children -->
+        </div>
+    </section>
+    <!-- @include partials/endings/college.html -->
+    <script type="application/ld+json" data-page-graph>
+        [
+            {
+                "@type": "CollegeOrUniversity",
+                "@id": "#college",
+                "name": "كلية نظم المعلومات الصحية",
+                "foundingDate": "2017",
+                "parentOrganization": "#org"
+            },
+            {
+                "@type": "ItemList",
+                "@id": "#programs",
+                "name": "البرامج الأكاديمية",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "المعلوماتية الصحية",
+                        "url": "/programs/health-information-systems/health-informatics/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "الإدارة الصحية",
+                        "url": "/programs/health-information-systems/health-administration/"
+                    }
+                ]
+            }
+        ]
+    </script>
+</main>

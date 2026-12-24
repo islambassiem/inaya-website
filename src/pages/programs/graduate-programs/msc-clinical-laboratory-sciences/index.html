@@ -1,0 +1,125 @@
+<!-- @layout -->
+
+<!-- prettier-ignore -->
+<main id="main-content" tabindex="-1">
+    <!-- @include partials/page-hero.html -->
+    <section class="section band-white" id="overview" aria-labelledby="overview-h">
+        <div class="wrap">
+            <header class="sec-head">
+                <div class="t">
+                    <h2 id="overview-h">وصف البرنامج</h2>
+                </div>
+            </header>
+            <div class="overview-split">
+                <div class="prose statement statement-paper statement-desc">
+                    <p>
+                        يقدم برنامج علوم المختبرات الإكلينيكية في كليات العناية الطبية برنامج ماجستير على شكل
+                        رسالة علمية ومقررات دراسية في التخصصات التالية:
+                    </p>
+                    <ol>
+                        <li>مكافحة العدوى والوقاية منها</li>
+                        <li>علم الأحياء الدقيقة السريري</li>
+                        <li>الكيمياء السريرية</li>
+                        <li>علم أمراض الدم</li>
+                    </ol>
+                    <p>
+                        ويلبي البرنامج جميع المتطلبات اللازمة لإطلاق برنامج الدراسات العليا في مؤسسة مرموقة في
+                        مجالات التعليم والبحث والممارسة السريرية، إلى جانب أعضاء هيئة التدريس الأكفاء؛ بالإضافة
+                        إلى توافر مرافق البحوث السريرية والموارد التعليمية والشراكات مع مواقع التدريب الإكلينيكي
+                        ذات الكفاءة العالية التي ستمكن البرنامج من تحقيق أهداف ورسالة برنامج علوم المختبرات
+                        الإكلينيكية وكليات العناية الطبية. ويوفر البرنامج فرصًا لأولئك الذين يرغبون في متابعة
+                        ومواصلة درجة الدكتوراه في المستقبل.
+                    </p>
+                </div>
+                <div class="program-aside">
+                    <aside class="quick-facts" id="study-plan" aria-labelledby="study-plan-h">
+                        <h3 id="study-plan-h">الخطط الدراسية</h3>
+                        <ul class="qf-list">
+                            <li class="qf-files">{{planTracks:grad-cls}}</li>
+                        </ul>
+                    </aside>
+                    <!-- @apply aside -->
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section band-paper" id="objectives" aria-labelledby="objectives-h">
+        <div class="wrap">
+            <header class="sec-head">
+                <div class="t">
+                    <h2 id="objectives-h">أهداف البرنامج</h2>
+                    <p>يهدف برنامج ماجستير العلوم في علوم المختبرات الإكلينيكية إلى:</p>
+                </div>
+            </header>
+            <!-- @program-photo grad-cls -->
+            <ol class="obj-grid">
+                <li class="obj">
+                    <p>تقديم تجربة تعليمية وتعلّمية عالية الجودة وفق أفضل الممارسات التعليمية والمهنية.</p>
+                </li>
+                <li class="obj">
+                    <p>
+                        إعداد خريجين مؤهلين علميًا، يتمتعون بمهارات متقدمة وكفاءة مهنية عالية في مجال علوم
+                        المختبرات السريرية (CLS)، وقادرين على الالتزام بأعلى المعايير المهنية وأخلاقيات
+                        الممارسة.
+                    </p>
+                </li>
+                <li class="obj">
+                    <p>
+                        إعداد الطلبة وتأهيلهم لمواصلة دراساتهم العليا، بما في ذلك الالتحاق ببرامج درجة الدكتوراه
+                        (PhD) في مجال علوم المختبرات السريرية.
+                    </p>
+                </li>
+                <li class="obj">
+                    <p>
+                        توفير بيئة تعليمية محفزة وجاذبة وداعمة للطلبة وأعضاء هيئة التدريس والموظفين، بما يعزز
+                        التعلم والتطوير المستمر.
+                    </p>
+                </li>
+                <li class="obj">
+                    <p>
+                        تعزيز البحث العلمي وإجراء البحوث القائمة على الأدلة في مجال علوم المختبرات السريرية، بما
+                        يسهم في تطوير المهنة والارتقاء بممارستها وتقدمها.
+                    </p>
+                </li>
+                <li class="obj">
+                    <p>
+                        توسيع برنامج الماجستير ليشمل تخصصات أخرى، مثل: علم المناعة، وعلم الوراثة وعلم السميات
+                        وضبط الجودة في المختبرات الإكلينيكية.
+                    </p>
+                </li>
+            </ol>
+        </div>
+    </section>
+    <section class="section band-white" id="team" aria-labelledby="faculty">
+        <div class="wrap">
+            <header class="sec-head">
+                <div class="t">
+                    <h2 id="faculty">أعضاء هيئة التدريس</h2>
+                </div>
+            </header>
+            <!-- @coordinator grad-cls -->
+            <!-- @faculty grad-cls -->
+        </div>
+    </section>
+    <!-- @apply band -->
+    <!-- @include partials/endings/msc.html -->
+    <script type="application/ld+json" data-page-graph>
+        [
+            {
+                "@type": "EducationalOccupationalProgram",
+                "@id": "#program",
+                "name": "ماجستير العلوم في علوم المختبرات الإكلينيكية",
+                "alternateName": ["Clinical Laboratory Sciences", "MSCLS"],
+                "provider": "#org",
+                "educationalCredentialAwarded": "ماجستير العلوم",
+                "programPrerequisites": "الحصول على درجة البكالوريوس في التخصص (معادلة الشهادة إذا كانت صادرة من خارج المملكة العربية السعودية). ألا يقل المعدل التراكمي عن 2.75 من 5.0. اختبار كفاءة اللغة الإنجليزية: IELTS 5.5 / TOEFL IBT 55 / STEP 70. توصيتان أكاديميتان. اجتياز المقابلة الشخصية.",
+                "offers": {
+                    "@type": "Offer",
+                    "name": "البرنامج الاكاديمي لكل فصل دراسي من 6 حتى 12 وحده دراسية",
+                    "price": 22500,
+                    "priceCurrency": "SAR"
+                }
+            }
+        ]
+    </script>
+</main>

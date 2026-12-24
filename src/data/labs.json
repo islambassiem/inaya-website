@@ -1,0 +1,475 @@
+{
+    "updated": "2026-11-02",
+    "source": "المعامل/التقنية الطبية الحيوية.docx، المعامل/السنة الاولى المشتركة والعلوم الطبية الاساسية.docx، المعامل/العلوم الاشعاعية.docx، المعامل/صحة الفم والاسنان.docx، المعامل/العلاج التنفسي.docx، المعامل/تقنيات الطب النووي.docx، المعامل/خدمات الطبية الطارئة.docx، المعامل/علوم المختبرات الأكلينيكية.docx، المعامل/المعلوماتية الصحية.docx، المعامل/كلية علوم التمريض.docx — client delivery 2026-11-02",
+    "pages": {
+        "prog-bmt": {
+            "labs": [
+                {
+                    "id": "bmt-maintenance-workshop",
+                    "nameAr": "معمل ورشة الصيانة",
+                    "nameEn": "Maintenance Workshop Lab",
+                    "descriptionAr": "تختص بتدريب الطلاب على فك وتركيب الأجهزة الطبية، وتتبع الأعطال الإلكترونية والميكانيكية، وإجراء الصيانة الوقائية والتصحيحية باستخدام العدد والأدوات الفنية المتخصصة.",
+                    "photos": [
+                        "lab-bmt-maintenance-workshop-1"
+                    ],
+                    "descriptionEn": "Trains students to disassemble and reassemble medical devices, trace electronic and mechanical faults, and carry out preventive and corrective maintenance using specialized tools and instruments."
+                },
+                {
+                    "id": "bmt-circuits-fundamentals",
+                    "nameAr": "معمل اساسيات الدوائر الكهربية",
+                    "nameEn": "Electronic Lab",
+                    "descriptionAr": "معمل اساسيات الدوائر الكهربية",
+                    "photos": [
+                        "lab-bmt-circuits-fundamentals-1"
+                    ],
+                    "descriptionEn": "Fundamentals of Electrical Circuits Lab"
+                },
+                {
+                    "id": "bmt-electronics",
+                    "nameAr": "معمل الإلكترونيات",
+                    "nameEn": "Electronic Lab",
+                    "descriptionAr": "يُوفر أدوات القياس والاختبار الإلكترونية الأساسية مثل أجهزة راسم الإشارة واللوحات الإلكترونية. ومحاكاة الاجهزة الطبية",
+                    "photos": [
+                        "lab-bmt-electronics-1",
+                        "lab-bmt-electronics-2"
+                    ],
+                    "descriptionEn": "Provides essential electronic measurement and testing tools such as oscilloscopes and electronic boards, and simulates medical devices."
+                },
+                {
+                    "id": "bmt-design-manufacturing",
+                    "nameAr": "معمل التصميم والتصنيع",
+                    "nameEn": "Design and manufacturing Lab",
+                    "descriptionAr": "يُركز على بناء وتصميم النماذج الإلكترونية باستخدام أدوات اللحام، ومحللات الأمان، وحقائب الأردوينو (Arduino Kits).",
+                    "photos": [
+                        "lab-bmt-design-manufacturing-1"
+                    ],
+                    "descriptionEn": "Focuses on building and designing electronic models using soldering tools, safety analyzers and Arduino kits."
+                },
+                {
+                    "id": "bmt-biomedical-measurements",
+                    "nameAr": "معمل القياسات الحيوية الطبية",
+                    "nameEn": "Biomedical Measurements Lab",
+                    "descriptionAr": "يُعنى بإجراء القياسات الحيوية وعمليات المحاكاة باستخدام أجهزة مثل محاكي الأشعة السينية (X-Ray Simulator) ووحدات (BioPak).",
+                    "photos": [
+                        "lab-bmt-biomedical-measurements-1"
+                    ],
+                    "descriptionEn": "Covers biomedical measurements and simulations using devices such as an X-ray simulator and BioPak units."
+                },
+                {
+                    "id": "bmt-computer-lab",
+                    "nameAr": "معمل الحاسب الآلي",
+                    "nameEn": "Computer Lab",
+                    "descriptionAr": "معمل تعليمي مجهز بـ 25 جهاز حاسب آلي وجهاز عرض (Projector) لدعم الأنشطة البرمجية والتقنية للطلاب.",
+                    "photos": [
+                        "lab-bmt-computer-lab-1"
+                    ],
+                    "descriptionEn": "A teaching lab equipped with 25 computers and a projector to support students' programming and technical activities."
+                }
+            ]
+        },
+        "first-year": {
+            "labs": [
+                {
+                    "id": "fy-biology",
+                    "nameAr": "معمل علم الأحياء",
+                    "nameEn": "Biology Lab",
+                    "descriptionAr": "يهدف المعمل إلى تدريب الطالب على التعرّف على أنواع الخلايا والأنسجة من خلال تحضير العينات واستخدام المجاهر الضوئية، وتحديد فصائل الدم من خلال التجارب العملية.",
+                    "descriptionEn": "The lab trains students to identify cell and tissue types by preparing samples and using light microscopes, and to determine blood groups through practical experiments.",
+                    "photos": [
+                        "lab-fy-biology-1",
+                        "lab-fy-biology-2"
+                    ]
+                },
+                {
+                    "id": "fy-chemistry",
+                    "nameAr": "معمل علم الكيمياء",
+                    "nameEn": "Chemistry Lab",
+                    "descriptionAr": "يهدف المعمل إلى تدريب الطالب على تحضير المحاليل الكيميائية وإجراء التفاعلات الكيميائية ودراسة خصائصها.",
+                    "descriptionEn": "The lab trains students to prepare chemical solutions, carry out chemical reactions and study their properties.",
+                    "photos": [
+                        "lab-fy-chemistry-1"
+                    ]
+                },
+                {
+                    "id": "fy-physics",
+                    "nameAr": "معمل الفيزياء العامة",
+                    "nameEn": "General Physics Lab",
+                    "descriptionAr": "يهدف المعمل إلى تدريب الطالب على تطبيق المبادئ والنظريات الفيزيائية من خلال التجارب العملية وتحليل نتائجها.",
+                    "descriptionEn": "The lab trains students to apply physical principles and theories through practical experiments and to analyze their results.",
+                    "photos": [
+                        "lab-fy-physics-1"
+                    ]
+                },
+                {
+                    "id": "fy-computer-lab",
+                    "nameAr": "معمل علم الحاسب الآلي",
+                    "nameEn": "Computer Lab",
+                    "descriptionAr": "يهدف المعمل إلى تنمية مهارات الطالب في استخدام الحاسب الآلي وتطبيقاته الأساسية، وإنشاء المستندات وجداول البيانات والعروض التقديمية باستخدام برامج  .Microsoft Office",
+                    "descriptionEn": "The lab develops students' skills in using computers and their basic applications, and in creating documents, spreadsheets and presentations using Microsoft Office.",
+                    "photos": [
+                        "lab-fy-computer-lab-1"
+                    ]
+                },
+                {
+                    "id": "fy-anatomy-histology",
+                    "nameAr": "معمل علم التشريح والأجنة والأنسجة",
+                    "nameEn": "Anatomy, Embryology and Histology Lab",
+                    "descriptionAr": "يهدف المعمل إلى تمكين الطالب من التعرّف على التركيب التشريحي لجسم الإنسان باستخدام النماذج والعينات التشريحية.",
+                    "descriptionEn": "The lab enables students to identify the anatomical structure of the human body using anatomical models and specimens.",
+                    "photos": [
+                        "lab-fy-anatomy-histology-1",
+                        "lab-fy-anatomy-histology-2",
+                        "lab-fy-anatomy-histology-3"
+                    ]
+                },
+                {
+                    "id": "fy-physiology",
+                    "nameAr": "معمل علم وظائف الأعضاء",
+                    "nameEn": "Physiology Lab",
+                    "descriptionAr": "يهدف المعمل إلى تدريب الطالب على تقييم وظائف أعضاء جسم الإنسان وقياس المؤشرات الحيوية باستخدام الأجهزة الطبية المناسبة.",
+                    "descriptionEn": "The lab trains students to assess the functions of human body organs and measure vital indicators using appropriate medical devices.",
+                    "photos": [
+                        "lab-fy-physiology-1",
+                        "lab-fy-physiology-2"
+                    ]
+                },
+                {
+                    "id": "fy-biochemistry",
+                    "nameAr": "معمل الكيمياء الحيوية",
+                    "nameEn": "Biochemistry Lab",
+                    "descriptionAr": "يهدف المعمل إلى تدريب الطالب على إجراء التجارب العملية المتعلقة بالتحليل الكيميائي للمواد الحيوية، بما في ذلك الكربوهيدرات والدهون والبروتينات.",
+                    "descriptionEn": "The lab trains students to carry out practical experiments involving the chemical analysis of biological materials, including carbohydrates, fats and proteins.",
+                    "photos": [
+                        "lab-fy-biochemistry-1",
+                        "lab-fy-biochemistry-2"
+                    ]
+                }
+            ]
+        },
+        "prog-rad": {
+            "labs": [
+                {
+                    "id": "rad-conventional-xray",
+                    "nameAr": "معمل الأشعة التشخصية",
+                    "nameEn": "Conventional X-ray Machine",
+                    "descriptionAr": "يقوم معمل الأشعة العادية بإجراء فحوصات التصوير بالأشعة السينية التقليدية ويُنتج صوراً ثنائية الأبعاد تركز بشكل أساسي على تصوير العظام وبعض الأعضاء الداخلية بصغة وبدون صبغة ، وتتم اجراءات عمل فحص الاشعاعي من خلال ضبط إعدادات التشغيل الأساسية لتوليد الكمية والجرعة المناسبة من الإشعاع وضمان الحصول على صورة واضحة ومطابقة لمتطلبات التشخيص.",
+                    "photos": [
+                        "lab-rad-conventional-xray-1",
+                        "lab-rad-conventional-xray-2"
+                    ],
+                    "descriptionEn": "The conventional radiography lab performs traditional X-ray imaging examinations and produces two-dimensional images focused mainly on imaging bones and some internal organs, with and without contrast. Examinations are carried out by adjusting the basic operating settings to generate the appropriate amount and dose of radiation and ensure a clear image that meets diagnostic requirements."
+                },
+                {
+                    "id": "rad-processing-reader",
+                    "nameAr": "معمل معالجة اسس الصور الأشعاعية",
+                    "nameEn": "Computerized Processing Reader",
+                    "descriptionAr": "هي وحدة تقوم بتحويل الصورة المخفية (Latent Image) المخزنة على لوح الفسفور المشع إلى صورة رقمية مرئية ومعالجة يمكن للطبيب رؤيتها وتشخيصها",
+                    "photos": [
+                        "lab-rad-processing-reader-1"
+                    ],
+                    "descriptionEn": "A unit that converts the latent image stored on the imaging phosphor plate into a visible, processed digital image that the physician can view and diagnose."
+                },
+                {
+                    "id": "rad-angio-emergency",
+                    "nameAr": "محطة عمل فحوصات",
+                    "nameEn": "Angiographic and Emergency Work station",
+                    "descriptionAr": "محطة ادوات المستخدمة في الفحوصات الاوعية الدموية وحالات الطواريْ وتستخدم في تعليم الطلاب وتدريبهم على انواع القساطر واستخداماتها وطرق الحقن واجهزة الانعاش القلبي الرئوي وادخال انابيب التنفس",
+                    "photos": [
+                        "lab-rad-angio-emergency-1"
+                    ],
+                    "descriptionEn": "A workstation with the tools used in vascular examinations and emergency cases. It is used to teach and train students on the types of catheters and their uses, injection techniques, cardiopulmonary resuscitation devices and airway intubation."
+                },
+                {
+                    "id": "rad-anatomy-workstation",
+                    "nameAr": "محطة تدريب",
+                    "nameEn": "Radiographic Anatomy Work station",
+                    "descriptionAr": "تسخدم هذه الوحده في تدريب الطلاب لللتعرف على التشريح الاشعاعي لجميع اعضاء الجسم",
+                    "photos": [
+                        "lab-rad-anatomy-workstation-1"
+                    ],
+                    "descriptionEn": "This unit is used to train students to identify the radiographic anatomy of all body organs."
+                },
+                {
+                    "id": "rad-ultrasound-simulator",
+                    "nameAr": "جهاز موجات فوق الصوتية",
+                    "nameEn": "Soni Sim Ultra-Sound Simulator For Emergency Cases and pathology",
+                    "descriptionAr": "تسخدم جهاز محاكاة الموجات فوق الصوتية في توفير بيئة تدريبية آمنة وواقعية للطلاب لتعلم وإتقان مهارات التصوير بالموجات فوق الصوتية للحالات الحرجة والطارئة (مثل الصدمة، وتوقف القلب، وصعوبة التنفس، ونزيف البطن) على نماذج أو دُمى متطورة ذات معالم تشريحية ملموسة",
+                    "photos": [
+                        "lab-rad-ultrasound-simulator-1"
+                    ],
+                    "descriptionEn": "The ultrasound simulator provides a safe, realistic training environment for students to learn and master ultrasound imaging skills for critical and emergency cases (such as trauma, cardiac arrest, dyspnea and abdominal bleeding) on advanced models or manikins with palpable anatomical landmarks."
+                },
+                {
+                    "id": "rad-ct-simulator",
+                    "nameAr": "معمل محاكاة للأشعة المقطعية",
+                    "nameEn": "Computed Tomography Simulator",
+                    "descriptionAr": "(CT Simulator) يستخدم لتعليم وتمكين الطلاب بدمج الجانب النظري بالتطبيق العملي في بيئة آمنة تماماً وخالية من مخاطر الإشعاع ويتعرف الطلاب من خلاله على كيفية وآلية تكوين الشرائح والصور المقطعية من زوايا متعددة لجميع اجزاء الجسم",
+                    "photos": [
+                        "lab-rad-ct-simulator-1",
+                        "lab-rad-ct-simulator-2",
+                        "lab-rad-ct-simulator-3"
+                    ],
+                    "descriptionEn": "Used to teach and enable students by integrating theory with practical application in a completely safe environment free of radiation risk. Students learn how cross-sectional slices and images are formed from multiple angles for all parts of the body."
+                },
+                {
+                    "id": "rad-mri-simulator",
+                    "nameAr": "معمل محاكاة للرنين المغنطيسي",
+                    "nameEn": "Magnetic Resonance Imaging Simulator",
+                    "descriptionAr": "يهدف جهاز محاكاة الرنين المغناطيسي (MRI Simulator) إلى تدريب الطلبة في بيئة آمنة تحاكي الواقع العملي، من خلال تعريفهم بمبدأ عمل الجهاز ومكوناته وآلية توليد المجال المغناطيسي، وتدريبهم على إعداد بروتوكولات الفحوصات لمختلف أجزاء الجسم.",
+                    "photos": [
+                        "lab-rad-mri-simulator-1",
+                        "lab-rad-mri-simulator-2",
+                        "lab-rad-mri-simulator-3",
+                        "lab-rad-mri-simulator-4"
+                    ],
+                    "descriptionEn": "Aims to train students in a safe environment that simulates real practice, introducing them to the device's operating principle, components and magnetic field generation, and training them to set examination protocols for different body parts."
+                }
+            ]
+        },
+        "prog-dhc": {
+            "labs": [
+                {
+                    "id": "dhc-infection-control",
+                    "nameAr": "غرفة مكافحة العدوى",
+                    "nameEn": "Infection Control Room",
+                    "descriptionAr": "تتكون غرفة مكافحة العدوى من مناطق مختلفة لغسل الأدوات وتطهيرها، والتجفيف، والتعبئة للتعقيم، وجهازي تعقيم (أوتوكليف) لتعقيم أدوات صحة الأسنان، والقطع اليدوية (handpieces)، والصواني، وقطع القطن.",
+                    "photos": [
+                        "lab-dhc-infection-control-1",
+                        "lab-dhc-infection-control-2"
+                    ],
+                    "descriptionEn": "The infection control room consists of separate areas for washing and disinfecting instruments, drying, and preparing items for sterilization, two autoclaves for sterilizing dental instruments, handpieces, trays and cotton rolls."
+                },
+                {
+                    "id": "dhc-phantom-lab",
+                    "nameAr": "معمل المحاكاة",
+                    "nameEn": "Phantom Lab",
+                    "descriptionAr": "يحتوي معمل المحاكاة على 11 رأس محاكاة والأدوات اللازمة لتعليم المهارات الإكلينيكية الأساسية، مثل وضعية الجلوس السليمة، والإمساك بالأدوات، ونحت الأسنان، وغيرها.",
+                    "photos": [
+                        "lab-dhc-phantom-lab-1",
+                        "lab-dhc-phantom-lab-2"
+                    ],
+                    "descriptionEn": "The simulation lab contains 11 simulation heads and the tools needed to teach basic clinical skills such as correct sitting posture, instrument grip and tooth carving."
+                },
+                {
+                    "id": "dhc-hygiene-clinic",
+                    "nameAr": "عيادة صحة الفم والأسنان",
+                    "nameEn": "Dental Hygiene Clinic",
+                    "descriptionAr": "تتميز عيادة صحة الفم والأسنان بوجود 10 كراسي للأسنان، كل منها مجهز بوحدة تنظيف بالموجات فوق الصوتية، وبعضها يحتوي على كاميرات داخل الفم وشاشات للتشخيص داخل الفم.",
+                    "photos": [
+                        "lab-dhc-hygiene-clinic-1",
+                        "lab-dhc-hygiene-clinic-2",
+                        "lab-dhc-hygiene-clinic-3"
+                    ],
+                    "descriptionEn": "The dental hygiene clinic has 10 dental chairs, each equipped with an ultrasonic cleaning unit; some have intraoral cameras and monitors for intraoral diagnosis."
+                },
+                {
+                    "id": "dhc-pouring-room",
+                    "nameAr": "معمل الصب",
+                    "nameEn": "Pouring Room",
+                    "descriptionAr": "يحتوي معمل مواد الأسنان على آلة صب لصنع قوالب دراسية من الطبعات السنية المأخوذة خلال التدريب الإكلينيكي والعملي، كما تتوفر ماكينة تفريغ لتشكيل واقيات الفم الشخصية.",
+                    "photos": [
+                        "lab-dhc-pouring-room-1"
+                    ],
+                    "descriptionEn": "The dental materials lab has a casting machine for making study models from dental impressions taken during clinical and practical training, and a vacuum former for making personal mouthguards."
+                }
+            ]
+        },
+        "prog-rt": {
+            "labs": [
+                {
+                    "id": "rt-mechanical-ventilation",
+                    "nameAr": "معمل التنفس الالي",
+                    "descriptionAr": "يتضمن المعمل أحدث أجهزة التنفس الاصطناعي (Mechanical Ventilators) المماثلة لتلك المستخدمة في وحدات العناية المركزة (ICU) وأقسام الطوارئ.",
+                    "photos": [
+                        "lab-rt-mechanical-ventilation-1",
+                        "lab-rt-mechanical-ventilation-2",
+                        "lab-rt-mechanical-ventilation-3"
+                    ],
+                    "nameEn": "Mechanical Ventilation Lab",
+                    "descriptionEn": "The lab includes the latest mechanical ventilators similar to those used in intensive care units (ICU) and emergency departments."
+                },
+                {
+                    "id": "rt-simulation-lab",
+                    "nameAr": "معمل المحاكاة",
+                    "descriptionAr": "المعمل مجهز بدمى محاكاة طبية متطورة تُحاكي وظائف الرئة واستجابتها لمختلف أنواع الاعتلالات التنفسية، مما يتيح للطلاب التطبيق العملي للرعاية التنفسية في بيئة آمنة وتفاعلية.",
+                    "photos": [
+                        "lab-rt-simulation-lab-1",
+                        "lab-rt-simulation-lab-2",
+                        "lab-rt-simulation-lab-3",
+                        "lab-rt-simulation-lab-4",
+                        "lab-rt-simulation-lab-5"
+                    ],
+                    "nameEn": "Simulation Lab",
+                    "descriptionEn": "The lab is equipped with advanced medical simulation manikins that simulate lung function and their response to various respiratory conditions, allowing students to practice respiratory care in a safe, interactive environment."
+                }
+            ]
+        },
+        "prog-nmt": {
+            "labs": [
+                {
+                    "id": "nmt-gamma-camera",
+                    "nameAr": "جهاز الجاما كاميرا",
+                    "descriptionAr": "جهاز الجاما كاميرا لتدريب الطلاب على كيفية عمل فحوص الطب النووي المختلفة",
+                    "photos": [
+                        "lab-nmt-gamma-camera-1",
+                        "lab-nmt-gamma-camera-2"
+                    ],
+                    "nameEn": "Gamma Camera",
+                    "descriptionEn": "A gamma camera for training students on how different nuclear medicine examinations are performed."
+                },
+                {
+                    "id": "nmt-computer-workstations",
+                    "nameAr": "اجهزة الكمبيوتر الملحقة بجهاز الجاما كاميرا",
+                    "descriptionAr": "اجهزة الكمبيوتر الملحقة بجهاز الجاما كاميرا لتدريب الطلاب على كيفية تحليل وتقييم فحوص الطب النووي المختلفة",
+                    "photos": [
+                        "lab-nmt-computer-workstations-1"
+                    ],
+                    "nameEn": "Gamma Camera Workstations",
+                    "descriptionEn": "The computers attached to the gamma camera for training students to analyze and evaluate different nuclear medicine examinations."
+                },
+                {
+                    "id": "nmt-radiopharmacy",
+                    "nameAr": "جهاز التدريب على تحضير المواد المشعة",
+                    "descriptionAr": "جهاز التدريب على تحضير المواد المشعة للتدريب على كيفية تحضيرها بطريقة آمنة",
+                    "photos": [
+                        "lab-nmt-radiopharmacy-1"
+                    ],
+                    "nameEn": "Radiopharmacy Preparation Training Device",
+                    "descriptionEn": "A training device for preparing radioactive materials, used to train students to prepare them safely."
+                },
+                {
+                    "id": "nmt-dose-measurement",
+                    "nameAr": "اجهزة قياس وتحضير المواد المشعة",
+                    "descriptionAr": "اجهزة قياس وتحضير المواد المشعة المستخدمة لتدريب الطلبة على التحضير لفحوص الطب النووي المختلفة",
+                    "photos": [
+                        "lab-nmt-dose-measurement-1"
+                    ],
+                    "nameEn": "Radioactive Material Measurement and Preparation Devices",
+                    "descriptionEn": "Devices for measuring and preparing radioactive materials, used to train students to prepare for different nuclear medicine examinations."
+                }
+            ]
+        },
+        "prog-ems": {
+            "labs": [
+                {
+                    "id": "ems-field-equipment",
+                    "nameAr": "الأدوات والأجهزة الميدانية",
+                    "descriptionAr": "تُجهَّز مختبرات الخدمات الطبية الطارئة بالأدوات والأجهزة الميدانية المواكبة لسوق العمل.",
+                    "photos": [
+                        "lab-ems-field-equipment-1"
+                    ],
+                    "nameEn": "Field Equipment and Devices",
+                    "descriptionEn": "The Emergency Medical Services laboratories are equipped with field tools and devices that keep pace with the labor market."
+                },
+                {
+                    "id": "ems-high-fidelity-simulation",
+                    "nameAr": "محاكاة عالية الواقعية",
+                    "descriptionAr": "تتميّز مختبرات الخدمات الطبية الطارئة بمحاكاة عالية الواقعية لرفع الكفاءة الطبية للطلاب.",
+                    "photos": [
+                        "lab-ems-high-fidelity-simulation-1"
+                    ],
+                    "nameEn": "High-Fidelity Simulation",
+                    "descriptionEn": "The Emergency Medical Services laboratories feature high-fidelity simulation to raise students' medical competence."
+                }
+            ]
+        },
+        "prog-cls": {
+            "labs": [
+                {
+                    "id": "cls-histopathology",
+                    "nameAr": "مختبر الأنسجة المريضة و الخلايا",
+                    "nameEn": "Histopathology, and Cytology lab",
+                    "descriptionAr": "مختبرات علم الأنسجة والأنسجة المريضة وعلم الخلايا هي مختبرات متخصصة تركز على دراسة الخلايا والأنسجة في جسم الإنسان.",
+                    "photos": [
+                        "lab-cls-histopathology-1",
+                        "lab-cls-histopathology-2",
+                        "lab-cls-histopathology-3",
+                        "lab-cls-histopathology-4"
+                    ],
+                    "descriptionEn": "Histology, histopathology and cytology laboratories are specialized labs focused on studying cells and tissues in the human body."
+                },
+                {
+                    "id": "cls-clinical-biochemistry",
+                    "nameAr": "مختبر الكيمياء الحيوية السريرية",
+                    "nameEn": "Clinical Biochemistry lab",
+                    "descriptionAr": "مختبر الكيمياء الحيوية السريرية هي مختبرات متخصصة تركز على تحليل الدم وسوائل الجسم الأخرى لتقييم العلامات الحيوية و حدوث التغيرات الكيميائية المختلفة وتشخيص الأمراض ومراقبتها.",
+                    "photos": [
+                        "lab-cls-clinical-biochemistry-1",
+                        "lab-cls-clinical-biochemistry-2"
+                    ],
+                    "descriptionEn": "Clinical biochemistry laboratories are specialized labs focused on analyzing blood and other body fluids to assess biomarkers, detect chemical changes, and diagnose and monitor diseases."
+                },
+                {
+                    "id": "cls-microbiology",
+                    "nameAr": "مختبر الأحياء الدقيقة",
+                    "nameEn": "Microbiology lab",
+                    "descriptionAr": "يعنى بدراسة الأحياء الدقيقة و المايكروبات المسببة للأمراض، حيث يعد مختبر علم الأحياء الدقيقة بيئة تعليمية عملية و فيه يكتسب الطلبة مهارات عملية في التعامل مع الكائنات الحية الدقيقة و تزريعها",
+                    "photos": [
+                        "lab-cls-microbiology-1"
+                    ],
+                    "descriptionEn": "Concerned with the study of microorganisms and disease-causing microbes, the microbiology laboratory is a practical educational environment where students gain practical skills in handling and culturing microorganisms."
+                }
+            ]
+        },
+        "prog-hi": {
+            "layout": "wide",
+            "labs": [
+                {
+                    "id": "hi-computer-lab",
+                    "nameAr": "معمل الحاسب الآلي",
+                    "nameEn": "Computer lab",
+                    "descriptionAr": "تعد مختبرات الحاسب في قسم المعلوماتية الصحية بيئات تعليمية حديثة ومجهزة بالتقنيات اللازمة، تسهم في دعم الجانب التطبيقي للمقررات الدراسية وتنمية المهارات العملية لدى الطلبة. وتضم هذه المختبرات وسائل عرض تعليمية وبرمجيات متخصصة تعين الطلبة على تطبيق المعارف النظرية وفق متطلبات التخصص.",
+                    "photos": [
+                        "lab-hi-computer-lab-1",
+                        "lab-hi-computer-lab-2",
+                        "lab-hi-computer-lab-3",
+                        "lab-hi-computer-lab-4"
+                    ],
+                    "descriptionEn": "Computer laboratories in the Health Informatics Department are modern educational environments equipped with the necessary technologies. They support the practical side of courses and develop students' practical skills. The labs include teaching display equipment and specialized software that help students apply theoretical knowledge in line with the program's requirements."
+                }
+            ]
+        },
+        "college-nursing": {
+            "headingAr": "معامل كلية علوم التمريض",
+            "band": "paper",
+            "labs": [
+                {
+                    "id": "nur-medsurg",
+                    "nameAr": "معامل قسم التمريض الباطني والجراحي",
+                    "nameEn": "Medical-Surgical Nursing Laboratories",
+                    "descriptionAr": "توفر المعامل بيئة تدريبية لتنمية مهارات الطلاب في أساسيات التمريض والتقييم الصحي، ورعاية المرضى البالغين في الحالات الباطنية والجراحية والحرجة، بما يشمل تنفيذ الإجراءات التمريضية، ومكافحة العدوى، ومراقبة الحالات الحرجة، وتطبيق إجراءات دعم الحياة، وتعزيز تقديم رعاية آمنة وشاملة وفق معايير الجودة وسلامة المرضى.",
+                    "photos": [
+                        "lab-nur-medsurg-1",
+                        "lab-nur-medsurg-2",
+                        "lab-nur-medsurg-3"
+                    ],
+                    "descriptionEn": "The labs provide a training environment for developing students' skills in nursing fundamentals and health assessment, and in caring for adult patients in medical, surgical and critical cases. This includes performing nursing procedures, infection control, critical-case monitoring, applying life-support procedures, and promoting safe, comprehensive care in line with quality and patient-safety standards."
+                },
+                {
+                    "id": "nur-mch",
+                    "nameAr": "معمل تمريض الأمومة والطفولة",
+                    "nameEn": "Maternity and Child Nursing Laboratory",
+                    "descriptionAr": "يوفر المعمل بيئة تعليمية لتنمية مهارات الطلبة في رعاية الأم خلال الحمل والولادة وما بعد الولادة، وفحص الثدي والتثقيف بشأن وسائل تنظيم الأسرة، بالإضافة إلى رعاية حديثي الولادة والأطفال، وتقييم نموهم وتطورهم، والتعرف على أساليب التعامل مع الحالات المرضية والطوارئ الشائعة لديهم، وفق مبادئ الرعاية التمريضية الآمنة القائمة على الأدلة العلمية.",
+                    "photos": [
+                        "lab-nur-mch-1",
+                        "lab-nur-mch-2"
+                    ],
+                    "descriptionEn": "The lab provides an educational environment for developing students' skills in caring for the mother during pregnancy, childbirth and the postpartum period; breast examination and family-planning education; and newborn and child care, growth and development assessment, and handling common pediatric conditions and emergencies according to safe, evidence-based nursing care."
+                },
+                {
+                    "id": "nur-simulation",
+                    "nameAr": "معمل المحاكاة التمريضية",
+                    "nameEn": "Nursing Simulation Laboratory",
+                    "descriptionAr": "يوفر المعمل بيئة تعليمية وتدريبية متطورة تعتمد على تقنيات المحاكاة وسيناريوهات الحالات السريرية باستخدام أجهزة محاكاة المرضى، بهدف تنمية مهارات التفكير النقدي والحكم السريري واتخاذ القرار والعمل الجماعي، وتعزيز جاهزية الطلاب للممارسة التمريضية في البيئات السريرية. يخدم هذا المعمل جميع الأقسام، بما فيها قسم الإدارة والتعليم، وقسم الصحة النفسية وصحة المجتمع.",
+                    "photos": [
+                        "lab-nur-simulation-1",
+                        "lab-nur-simulation-2"
+                    ],
+                    "descriptionEn": "The lab provides an advanced educational and training environment based on simulation technologies and clinical case scenarios using patient simulators. It aims to develop critical thinking, clinical judgment, decision-making and teamwork skills and to enhance students' readiness for nursing practice in clinical settings. This laboratory serves all departments, including the Administration and Education Department and the Community and Mental Health Nursing Department.",
+                    "noteEn": "Note: this laboratory serves all departments, including Administration and Education and Community and Mental Health Nursing."
+                }
+            ],
+            "headingEn": "College of Nursing Sciences Laboratories"
+        }
+    }
+}

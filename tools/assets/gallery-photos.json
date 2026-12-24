@@ -1,0 +1,334 @@
+{
+    "widths": [
+        640,
+        1280
+    ],
+    "galleries": {
+        "unit-activities": [
+            {
+                "name": "student-activities-01",
+                "file": "1.jpg",
+                "sha256": "441f4a9d36b6b891a6fb49d65aeb9aac3f27be6d7b8a24ca460a19b83c639161",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360
+            },
+            {
+                "name": "student-activities-02",
+                "file": "2.jpg",
+                "sha256": "6f92e98f5a8d1f25605acd6e59ced6c01e715311a09929863b0927ab2979d61a",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360
+            },
+            {
+                "name": "student-activities-03",
+                "file": "3.jpg",
+                "sha256": "3251ed9adaea86090061fea1e9668913c0541769282ecf1b4c13e4b8dfe0cbf6",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360
+            },
+            {
+                "name": "student-activities-04",
+                "file": "4.jpg",
+                "sha256": "f597c918bdad6da3f7a12c2b2cae15f12725641872f9dbe662be02e5e8dfd4a6",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360
+            },
+            {
+                "name": "student-activities-05",
+                "file": "5.jpg",
+                "sha256": "391c051069ffc3b312005320cf9d4ad0783d5905ee02f0a367c0f1e61b1fd60a",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360
+            },
+            {
+                "name": "student-activities-06",
+                "file": "6.jpg",
+                "sha256": "964f69d5f0b909eb70cd20174c685f63276fa649ec0e3b1ac42b6a7862ae6a58",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360
+            },
+            {
+                "name": "student-activities-07",
+                "file": "7.jpg",
+                "sha256": "a6b7df51a8851f02560033d4787b6453bfc65b4ee366b415dc7d8bed59a9cb3c",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360
+            },
+            {
+                "name": "student-activities-08",
+                "file": "8.jpg",
+                "sha256": "52d70bcfe939ed251d29d23c9018ba47f1fc2fc1555d848132b08d57d6f3d44d",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360
+            },
+            {
+                "name": "student-activities-09",
+                "file": "9.jpg",
+                "sha256": "bbc3a98fd9c6cce84ff485b9c48b08fce921da685a6ce27eec71162c3d818ab3",
+                "width": 680,
+                "height": 383,
+                "smallWidth": 640,
+                "smallHeight": 360
+            },
+            {
+                "name": "student-activities-10",
+                "file": "10.jpg",
+                "sha256": "9e6ff5e90452292ff9210bc0d143e25ffe8c7ad6c5cea2edb567dc3a47a37dd4",
+                "width": 680,
+                "height": 383,
+                "smallWidth": 640,
+                "smallHeight": 360
+            },
+            {
+                "name": "student-activities-11",
+                "file": "11.jpg",
+                "sha256": "ae0ae2e942d0c9b217020122e719f0b17e01c30c1b8cb29a81aff365884c89e0",
+                "width": 544,
+                "height": 680,
+                "smallWidth": 512,
+                "smallHeight": 640
+            },
+            {
+                "name": "student-activities-12",
+                "file": "12.jpg",
+                "sha256": "4b0286c39774f8affc539da2d2d8fafeb7e5a569b7b4ed3dd22ff41e95be0da3",
+                "width": 544,
+                "height": 680,
+                "smallWidth": 512,
+                "smallHeight": 640
+            },
+            {
+                "name": "student-activities-13",
+                "file": "13.jpg",
+                "sha256": "da9219eb1cae494cc5646607a7adee326ae4c25977c61d948cfcfa8fb62cf320",
+                "width": 544,
+                "height": 680,
+                "smallWidth": 512,
+                "smallHeight": 640
+            },
+            {
+                "name": "student-activities-14",
+                "file": "14.jpg",
+                "sha256": "051cf2a7110d46a86429bd6bffbe27769d53b2f7b181d01edef3724846ac1836",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360
+            },
+            {
+                "name": "student-activities-15",
+                "file": "15.jpg",
+                "sha256": "c3117d6f9544eefbb8bcf69115adc91822817613d0c80ad5edd3bb5c4d9a6eff",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360
+            },
+            {
+                "name": "student-activities-16",
+                "file": "16.jpg",
+                "sha256": "6ec165abda4708e8075f9aade4c987b6ae355a5f6e908fcfc18912b9f1f0620d",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360
+            },
+            {
+                "name": "student-activities-17",
+                "file": "17.jpg",
+                "sha256": "00ce4e1745cf53e75f7445aafb34622ff93f4e672244356cc43430c59c9222df",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360
+            },
+            {
+                "name": "student-activities-18",
+                "file": "18.jpg",
+                "sha256": "cf52132f1308f702354940b3a4871f14e098b9e1f481918fe492df1c25924873",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360
+            },
+            {
+                "name": "student-activities-19",
+                "file": "19.jpg",
+                "sha256": "291c069e0e5605421b384d9b57dc1837da4a6718ce3c8e8da749b16a84aa317e",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360
+            },
+            {
+                "name": "student-activities-20",
+                "file": "20.jpg",
+                "sha256": "5975717fb0209e7ed347ee737eb74040e474d650460d4848e4bc40a3fbf3e2d1",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360
+            },
+            {
+                "name": "student-activities-21",
+                "file": "21.jpg",
+                "sha256": "b216308ad4c3b387e09ec4792342565a04c1ac3c83c1b2347b7c4959b59a4b4e",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360
+            },
+            {
+                "name": "student-activities-22",
+                "file": "22.jpg",
+                "sha256": "bf17fd32b8f780ba9fd7214436c038315e31a21c5c8e116176660b9861c5b3f3",
+                "width": 903,
+                "height": 1280,
+                "smallWidth": 451,
+                "smallHeight": 640
+            },
+            {
+                "name": "student-activities-23",
+                "file": "23.jpg",
+                "sha256": "12fe58dd693b8a6afdf69d1859e9a0a1d4bafaa1f8f75c83fd8aad8b6da7d779",
+                "width": 903,
+                "height": 1280,
+                "smallWidth": 451,
+                "smallHeight": 640
+            },
+            {
+                "name": "student-activities-24",
+                "file": "24.jpg",
+                "sha256": "18c18757d265ced14243461d58176d9d65a5d4cc0fb268cb60ded8b81bddcea6",
+                "width": 903,
+                "height": 1280,
+                "smallWidth": 451,
+                "smallHeight": 640
+            },
+            {
+                "name": "student-activities-25",
+                "file": "25.jpg",
+                "sha256": "7ccc2a25b62964dc67dcd4963051a72d158750b84f1ff06420a64f5e44cc8bbe",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360
+            },
+            {
+                "name": "student-activities-26",
+                "file": "26.jpg",
+                "sha256": "4433b3c1e9d05a678acac3021b3964ef3a5698312d5fb165576d21bad5d8898a",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360
+            },
+            {
+                "name": "student-activities-27",
+                "file": "27.jpg",
+                "sha256": "83c5c3d2f6e3d73661e8f69d278679f040c3b0f130c25d2fdcd3814148028856",
+                "width": 1024,
+                "height": 1280,
+                "smallWidth": 512,
+                "smallHeight": 640
+            },
+            {
+                "name": "student-activities-28",
+                "file": "28.jpg",
+                "sha256": "953a3d1a66652e8d22660dd8c9e543ac43e5ba9e2eb59a34c27738212050c6e4",
+                "width": 1024,
+                "height": 1280,
+                "smallWidth": 512,
+                "smallHeight": 640
+            },
+            {
+                "name": "student-activities-29",
+                "file": "29.jpg",
+                "sha256": "9ab5f57d44bac48d12cbbbe038c94191c73dcaa6ad9ff460de98ddcc6fdafaa8",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360
+            },
+            {
+                "name": "student-activities-30",
+                "file": "30.jpg",
+                "sha256": "704b556cf01e6654877379454cb6987a62506d97aff7461f7a811eb630806147",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360
+            },
+            {
+                "name": "student-activities-31",
+                "file": "31.jpg",
+                "sha256": "aa48adf7a26b57232a58b61d16afdd06a94ee3f2090ed8b9edc2ea8694328939",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360
+            },
+            {
+                "name": "student-activities-32",
+                "file": "32.jpg",
+                "sha256": "7f3353d001583aec66975227bb77ece0151de0f0e14adb7fc310b3b54254c053",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360
+            },
+            {
+                "name": "student-activities-33",
+                "file": "33.jpg",
+                "sha256": "82414d818719236bc198b264a7540db93f07a961047c1efaeb8d2feb10c57beb",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360
+            },
+            {
+                "name": "student-activities-34",
+                "file": "34.jpg",
+                "sha256": "3e74f36f8d6a798315c8fb8fd4a31f4817580c6d344087bfbab7ed8a4c27ccd9",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360
+            },
+            {
+                "name": "student-activities-35",
+                "file": "35.jpg",
+                "sha256": "ea90debefda02011e397b05df4e61ec2aa8d3642dcfb8078cb8989cd090e08dc",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360
+            },
+            {
+                "name": "student-activities-36",
+                "file": "36.jpg",
+                "sha256": "e6691129c15ea591413d9c16741b4d2518a06039bd502abe831697968e61c97f",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360
+            }
+        ]
+    }
+}

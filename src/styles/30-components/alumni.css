@@ -1,0 +1,248 @@
+
+
+.alumni-card {
+    min-inline-size: 0;
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+}
+
+.ac-head {
+    display: grid;
+    grid-template-columns: 96px minmax(0, 1fr);
+    gap: var(--space-4);
+    align-items: center;
+}
+
+.ac-avatar {
+    inline-size: 96px;
+    block-size: 96px;
+    overflow: hidden;
+    border-radius: var(--radius-md);
+    background: var(--paper-2);
+    box-shadow: inset 0 0 0 1px var(--line-soft);
+}
+
+.ac-avatar picture,
+.ac-avatar img {
+    display: block;
+    inline-size: 100%;
+    block-size: 100%;
+}
+
+.ac-avatar img {
+    object-position: 50% 36%;
+    object-fit: cover;
+}
+
+.ac-id {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    min-inline-size: 0;
+}
+
+.ac-name {
+    font-size: var(--fs-sub);
+    line-height: 1.4;
+    color: var(--sea);
+    text-wrap: balance;
+}
+
+.ac-role {
+    margin: 0;
+    color: var(--ink-soft);
+    font-size: var(--fs-sm);
+    line-height: 1.65;
+    text-wrap: pretty;
+}
+
+.ac-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-2) var(--space-3);
+    margin: 0;
+}
+
+.ac-program {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    color: var(--sky);
+    font-size: var(--fs-xs);
+    font-weight: 600;
+    line-height: 1.7;
+}
+
+.ac-program::before {
+    content: "";
+    flex: none;
+    inline-size: 6px;
+    block-size: 6px;
+    border-radius: 50%;
+    background: var(--light);
+}
+
+.ac-cohort {
+    display: inline-flex;
+    align-items: center;
+    padding-block: 1px;
+    padding-inline: var(--space-3);
+    border-radius: var(--radius-pill);
+    background: var(--paper-2);
+    color: var(--ink-soft);
+    font-size: var(--fs-xs);
+    font-weight: 600;
+    line-height: 1.8;
+}
+
+.ac-quote {
+    margin: 0;
+    color: var(--ink);
+    font-size: var(--fs-body);
+    line-height: 1.85;
+    text-wrap: pretty;
+}
+
+.ac-monogram {
+    display: grid;
+    place-items: center;
+    inline-size: 100%;
+    block-size: 100%;
+    container-type: inline-size;
+    background: color-mix(in srgb, var(--light-tint-3) 55%, var(--white));
+    color: var(--sea);
+}
+
+.ac-monogram b {
+    font-family: var(--ff-display);
+    font-weight: 700;
+    font-size: 46cqw;
+    line-height: 1;
+}
+
+
+.alumni-quote-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-5);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.alumni-quote-card {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+    padding: var(--space-5);
+}
+
+.alumni-quote-card .ac-quote {
+    max-inline-size: 560px;
+}
+
+@media (width <= 900px) {
+    .alumni-quote-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+.alumni-filter {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    margin: 0;
+    margin-block-end: var(--space-5);
+    padding: 0;
+    border: 0;
+}
+
+.alumni-filter label {
+    display: inline-flex;
+    align-items: center;
+    padding-block: 0.6rem;
+    padding-inline: 0.9rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-pill);
+    background: var(--white);
+    color: var(--sky);
+    font-size: var(--fs-sm);
+    font-weight: 600;
+    line-height: 1.7;
+    cursor: pointer;
+    transition:
+        background-color 0.25s var(--ease),
+        border-color 0.25s var(--ease),
+        color 0.25s var(--ease);
+}
+
+.alumni-filter label:hover {
+    background: var(--paper-2);
+    border-color: var(--line-2);
+    color: var(--sea);
+}
+
+.alumni-filter input:checked + label {
+    background: var(--sea);
+    border-color: var(--sea);
+    color: var(--white);
+}
+
+.alumni-filter input:focus-visible + label {
+    outline: 2px solid var(--sky);
+    outline-offset: 3px;
+}
+
+.alumni-stories:has(#alumni-filter-nuclear:checked) .alumni-quote-grid > li:not([data-program="nuclear"]),
+.alumni-stories:has(#alumni-filter-nursing:checked) .alumni-quote-grid > li:not([data-program="nursing"]),
+.alumni-stories:has(#alumni-filter-informatics:checked) .alumni-quote-grid > li:not([data-program="informatics"]),
+.alumni-stories:has(#alumni-filter-radiology:checked) .alumni-quote-grid > li:not([data-program="radiology"]),
+.alumni-stories:has(#alumni-filter-respiratory:checked) .alumni-quote-grid > li:not([data-program="respiratory"]),
+.alumni-stories:has(#alumni-filter-emergency:checked) .alumni-quote-grid > li:not([data-program="emergency"]) {
+    display: none;
+}
+
+
+.alumni-quote-grid.reveal {
+    transform: translateY(16px);
+    transition:
+        opacity 0.45s var(--ease-out),
+        transform 0.45s var(--ease-out);
+}
+
+
+.page-alumni main :is(a, summary):focus-visible {
+    outline-color: var(--sky);
+}
+
+
+.contact .contact-ext {
+    min-block-size: 0;
+    margin-block-start: calc(var(--space-1) * -1);
+    padding-inline-start: calc(40px + 0.7rem);
+    color: var(--ink-soft);
+    font-size: var(--fs-sm);
+    font-weight: 400;
+}
+
+
+@media print {
+    .alumni-filter {
+        display: none;
+    }
+
+    .alumni-quote-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .alumni-quote-grid > li {
+        display: block !important;
+    }
+
+    .alumni-card {
+        break-inside: avoid;
+    }
+}

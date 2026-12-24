@@ -1,0 +1,69 @@
+
+.quick-links {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-4);
+    margin: 0;
+}
+
+.quick-link {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    column-gap: var(--space-4);
+    padding: var(--space-5);
+    background: var(--paper);
+    border: 1px solid var(--line-soft);
+    border-radius: var(--radius-lg);
+    color: var(--ink);
+}
+
+.quick-link b {
+    grid-column: 1;
+    font-family: var(--ff-display);
+    font-weight: 700;
+    font-size: 1.05rem;
+    line-height: 1.5;
+    color: var(--sea);
+}
+
+.quick-link small {
+    grid-column: 1;
+    color: var(--ink-soft);
+    font-size: 0.85rem;
+    line-height: 1.65;
+}
+
+.quick-link .go {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: var(--radius-pill);
+    background: var(--white);
+    color: var(--sky);
+    transition:
+        background-color 0.3s var(--ease),
+        color 0.3s var(--ease);
+}
+
+.quick-link .go svg {
+    width: 12px;
+    height: 12px;
+}
+
+@media (width >= 820px) {
+    .quick-links {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (hover: hover) {
+    a.quick-link:hover .go {
+        background: var(--sky);
+        color: var(--white);
+    }
+}

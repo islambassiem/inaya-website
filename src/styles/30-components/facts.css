@@ -1,0 +1,48 @@
+
+.facts {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    gap: clamp(0.8rem, 1.4vw, 1.1rem);
+    margin: 0;
+}
+
+.fact {
+    display: grid;
+    grid-template-columns: 42px minmax(0, 1fr);
+    column-gap: 0.95rem;
+    align-items: start;
+    padding: 1.05rem 1.2rem;
+    background: var(--paper);
+    border: 1px solid var(--line-soft);
+    border-radius: var(--radius-md);
+}
+
+.fact-ico {
+    grid-row: 1 / span 2;
+    width: 42px;
+    height: 42px;
+    border-radius: 11px;
+    display: grid;
+    place-items: center;
+    background: var(--white);
+    color: var(--sky);
+    border: 1px solid var(--line);
+}
+
+.fact-ico svg {
+    width: 20px;
+    height: 20px;
+}
+
+.fact dt {
+    font-weight: 700;
+    color: var(--sea);
+    line-height: 1.5;
+}
+
+.fact dd {
+    margin: 0.2rem 0 0;
+    color: var(--ink-soft);
+    font-size: 0.95rem;
+    line-height: 1.7;
+}

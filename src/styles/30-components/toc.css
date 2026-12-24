@@ -1,0 +1,96 @@
+
+.toc {
+    position: sticky;
+    inset-block-start: calc(var(--header-h) + 18px);
+}
+
+.toc-box {
+    border: 1px solid var(--line);
+    border-radius: var(--radius-md);
+    background: var(--paper);
+    padding: 0.35rem 0;
+}
+
+.toc-box > summary {
+    display: none;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.85rem 1.1rem;
+    font-weight: 700;
+    color: var(--sea);
+    cursor: pointer;
+    list-style: none;
+    min-height: 24px;
+}
+
+.toc-box > summary::marker {
+    content: "";
+}
+
+.toc-box > summary::after {
+    content: "";
+    width: 11px;
+    height: 7px;
+    margin-inline-start: auto;
+    background: currentcolor;
+    clip-path: polygon(0 0, 100% 0, 50% 100%);
+    transition: transform 0.3s var(--ease);
+}
+
+.toc-box[open] > summary::after {
+    transform: rotate(180deg);
+}
+
+.toc ol {
+    display: grid;
+    gap: 0.1rem;
+    margin: 0;
+    padding: 0.4rem;
+    list-style: none;
+    counter-reset: none;
+}
+
+.toc a {
+    display: block;
+    overflow-wrap: anywhere;
+    padding: 0.5rem 0.85rem;
+    border-inline-start: 2px solid transparent;
+    border-radius: var(--radius-xs);
+    color: var(--ink-soft);
+    font-size: 0.92rem;
+    line-height: 1.5;
+    transition:
+        color 0.3s var(--ease),
+        border-color 0.3s var(--ease),
+        background-color 0.3s var(--ease);
+}
+
+.toc a:hover {
+    color: var(--sky);
+    background: var(--white);
+}
+
+.toc a[aria-current="location"] {
+    color: var(--sky);
+    border-inline-start-color: var(--light);
+    background: var(--white);
+    font-weight: 700;
+}
+
+@media (width <= 1080px) {
+    .toc {
+        position: static;
+    }
+
+    .toc-box > summary {
+        display: flex;
+    }
+
+    .toc-box {
+        padding: 0;
+    }
+
+    .toc-box > ol {
+        padding: 0.4rem 0.6rem 0.7rem;
+    }
+}

@@ -1,0 +1,109 @@
+
+[data-tpl="inner"]
+    main
+    :is(
+        h1,
+        h2,
+        h3,
+        h4,
+        .obj b,
+        .tile b,
+        .step-card b,
+        .link-card .lc-t,
+        .message-card .mc-who b,
+        .quick-link b,
+        .qf-link
+    ) {
+    font-family: var(--ff-display);
+}
+
+[data-tpl="inner"]
+    main
+    :is(
+        .link-card h3,
+        .link-card .lc-t,
+        .step-card :is(b, h3, h4),
+        .obj b,
+        .tile b,
+        .quick-facts h3,
+        .quick-link b,
+        .statement > h3,
+        .prose h3,
+        .contact h3,
+        .bank h3,
+        .leader-card :is(h2, h3),
+        .message-card .mc-who :is(b, h3)
+    ) {
+    font-size: var(--fs-sub);
+}
+
+[data-tpl="inner"] main .mv-pair:not(.mv-stack) .statement :is(h2, h3) {
+    font-size: var(--fs-sub);
+}
+
+[data-tpl="inner"] main .mv-stack .statement > :is(h2, h3) {
+    font-size: clamp(1.25rem, 1rem + 0.8vw, 1.5rem);
+}
+
+[data-tpl="inner"] main #units .link-cards-children .link-card h3 {
+    font-size: var(--fs-sub);
+}
+
+[data-tpl="inner"] main :is(.statement, .desc-card) {
+    font-size: var(--fs-lead);
+}
+
+[data-tpl="inner"] main :is(.statement > .prose, .checklist-cards .statement .checklist) {
+    font-size: var(--fs-body);
+}
+
+[data-tpl="inner"]
+    main
+    :is(
+        .link-card p,
+        .step-card p,
+        .step p,
+        .fact dd,
+        .facts-band .fact :is(dt, dd),
+        .leader-card .lc-link,
+        .gallery figcaption,
+        .table,
+        .toc a
+    ) {
+    font-size: var(--fs-sm);
+}
+
+[data-tpl="inner"] main :is(.obj, .bank dd) {
+    font-size: var(--fs-body);
+}
+
+.lb-cap {
+    font-size: var(--fs-sm);
+}
+
+[data-tpl="inner"]
+    main
+    :is(
+        .link-card .go,
+        .step-card .go,
+        .file small,
+        .bank dt,
+        .table caption,
+        .table .hijri,
+        .quick-link small,
+        .crumbs,
+        .eyebrow,
+        .step-n
+    ) {
+    font-size: var(--fs-xs);
+}
+
+[data-tpl="inner"] main .btn {
+    font-size: var(--fs-sm);
+}
+
+@media (width <= 620px) {
+    [data-tpl="inner"] main .table-stack td::before {
+        font-size: var(--fs-xs);
+    }
+}

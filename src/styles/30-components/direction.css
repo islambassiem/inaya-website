@@ -1,0 +1,56 @@
+
+:dir(ltr) svg:has(> use[href="#i-go"]),
+:dir(ltr) svg:has(> use[href="#i-arrow"]) {
+    transform: scaleX(-1);
+}
+
+:dir(ltr) .btn:hover .arrow {
+    transform: translateX(6px);
+}
+
+:dir(ltr) .feat:hover,
+:dir(ltr) .feat-list .feat:hover {
+    transform: translateX(8px);
+}
+
+:dir(ltr) .file:hover .go,
+:dir(ltr) .dd-link:hover .go,
+:dir(ltr) a.link-card:hover .go,
+:dir(ltr) a.tile:hover .go {
+    transform: translateX(4px);
+}
+
+:dir(ltr) .portal:hover .more .go {
+    transform: translateX(6px);
+}
+
+:dir(ltr) .lb-btn[data-lb-prev] svg {
+    transform: none;
+}
+
+:dir(ltr) .lb-btn[data-lb-next] svg {
+    transform: scaleX(-1);
+}
+
+:dir(ltr) .pl-progress > span {
+    transform-origin: 0 50%;
+}
+
+:dir(ltr) .preloader[data-variant="b"] :is(.lg-en, .lg-ar) {
+    clip-path: inset(0 100% 0 0);
+}
+
+:dir(ltr) .wcard::after {
+    --glare-x: -300%;
+    --glare-skew: 18deg;
+}
+
+:dir(ltr) .wa-fab {
+    inset-inline-end: auto;
+    left: calc(20px + env(safe-area-inset-left, 0px));
+}
+
+:dir(ltr) .tour-dock {
+    inset-inline-start: auto;
+    right: calc(20px + env(safe-area-inset-right, 0px));
+}

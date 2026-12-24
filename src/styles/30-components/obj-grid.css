@@ -1,0 +1,90 @@
+
+.obj-grid {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.obj {
+    position: relative;
+    padding: var(--space-6);
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-md);
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+.obj::before {
+    content: "";
+    display: block;
+    inline-size: 28px;
+    block-size: 3px;
+    margin-block-end: var(--space-4);
+    border-radius: 2px;
+    background: var(--light);
+    transition: background-color 0.3s var(--ease);
+}
+
+.obj b {
+    display: block;
+    margin-block-end: var(--space-2);
+    font-family: var(--ff-display);
+    font-weight: 700;
+    font-size: 1.05rem;
+    color: var(--sea);
+}
+
+.obj p {
+    color: var(--ink);
+    text-wrap: pretty;
+}
+
+@media (width <= 620px) {
+    .obj {
+        padding: var(--space-5);
+    }
+}
+
+.obj-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    column-gap: var(--space-7);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.obj-list > li {
+    display: grid;
+    grid-template-columns: 14px minmax(0, 1fr);
+    column-gap: var(--space-3);
+    padding-block: var(--space-4);
+    border-block-end: 1px solid var(--line-soft);
+    line-height: 1.8;
+}
+
+.obj-list > li::before {
+    content: "";
+    grid-row: 1 / span 2;
+    inline-size: 14px;
+    block-size: 2px;
+    margin-block-start: 0.9em;
+    border-radius: 2px;
+    background: var(--sky);
+}
+
+.obj-list > li > * {
+    grid-column: 2;
+}
+
+.obj-list p {
+    color: var(--ink);
+    text-wrap: pretty;
+}
+
+@media (width >= 821px) {
+    .obj-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}

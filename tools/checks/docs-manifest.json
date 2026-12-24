@@ -1,0 +1,707 @@
+{
+    "generated": "2026-11-01",
+    "docs": [
+        {
+            "path": "/assets/docs/clinical-training/internship-regulation.pdf",
+            "file": "public/assets/docs/clinical-training/internship-regulation.pdf",
+            "source": "client:Internship regulation -IMC (1).pdf",
+            "sha256": "c7bd42e2a126a67cc5fd1f1f66d1244b77670878609108c4af5086192c0bc1b8",
+            "bytes": 848926,
+            "format": "pdf",
+            "language": "ar"
+        },
+        {
+            "path": "/assets/docs/calendar/academic-calendar-261-bachelor.pdf",
+            "file": "public/assets/docs/calendar/academic-calendar-261-bachelor.pdf",
+            "source": "https://inaya.edu.sa/wp-content/uploads/261-Academic-Calendar-2026-2027.pdf",
+            "sha256": "4c2bb9d19ae77ca4b7d3e32fbf5f94a716646186c38588216fed5632ac06e13a",
+            "bytes": 122136,
+            "format": "pdf",
+            "language": "en"
+        },
+        {
+            "path": "/assets/docs/calendar/academic-calendar-261-master.pdf",
+            "file": "public/assets/docs/calendar/academic-calendar-261-master.pdf",
+            "source": "https://inaya.edu.sa/wp-content/uploads/261-Academic-Calendar-Master-Degree.pdf",
+            "sha256": "682fa22c5138ff78fc0fa591f2e62ebb1e1560a3afc9c0b28dbe237626b328a5",
+            "bytes": 740266,
+            "format": "pdf",
+            "language": "en"
+        },
+        {
+            "path": "/assets/docs/calendar/academic-calendar-262-bachelor.pdf",
+            "file": "public/assets/docs/calendar/academic-calendar-262-bachelor.pdf",
+            "source": "https://inaya.edu.sa/wp-content/uploads/262-Academic-Calendar-2026-2027.pdf",
+            "sha256": "a183d803d03d7e12c56555cba9659b9b3dbb42b98baf8d349e1af097a880c8e0",
+            "bytes": 226778,
+            "format": "pdf",
+            "language": "en"
+        },
+        {
+            "path": "/assets/docs/clinical-training/bmt-internship-rotation.docx",
+            "file": "public/assets/docs/clinical-training/bmt-internship-rotation.docx",
+            "source": "https://inaya.edu.sa/wp-content/uploads/2023/04/BMT-Internship-rotation.docx",
+            "sha256": "bda23e337b06b938ce07dca0abcc003083617dbeb60846c16c638ea8371e47c1",
+            "bytes": 42928,
+            "format": "docx",
+            "language": "en"
+        },
+        {
+            "path": "/assets/docs/clinical-training/dnt-internship.pdf",
+            "file": "public/assets/docs/clinical-training/dnt-internship.pdf",
+            "source": "https://inaya.edu.sa/wp-content/uploads/2023/04/DNT-Internship.pdf",
+            "sha256": "1b7d8670e31b81293dcfaa0357579d80b25f55c949ab2cd7d23e851e68cc98e4",
+            "bytes": 264099,
+            "format": "pdf",
+            "language": "en"
+        },
+        {
+            "path": "/assets/docs/clinical-training/emscc-internship-logbook.docx",
+            "file": "public/assets/docs/clinical-training/emscc-internship-logbook.docx",
+            "source": "https://inaya.edu.sa/wp-content/uploads/2023/04/internship-females-12-months-2017-2.docx",
+            "sha256": "c62b751067a26898d58daab5ee0ff61f8886e524fc68e6ad4874f1943bc950e1",
+            "bytes": 593808,
+            "format": "docx"
+        },
+        {
+            "path": "/assets/docs/clinical-training/internship-logbook-rad.pdf",
+            "file": "public/assets/docs/clinical-training/internship-logbook-rad.pdf",
+            "source": "https://inaya.edu.sa/wp-content/uploads/2023/04/Internship-Logbook-RAD_2018_19.pdf",
+            "sha256": "2be18016b49fef47c0448ab6b3421caff78e2aa42f14c9a366dac2f6284afd9e",
+            "bytes": 1985893,
+            "format": "pdf",
+            "language": "en"
+        },
+        {
+            "path": "/assets/docs/clinical-training/log-book-cls.docx",
+            "file": "public/assets/docs/clinical-training/log-book-cls.docx",
+            "source": "https://inaya.edu.sa/wp-content/uploads/2023/04/Log-book-CLS.docx",
+            "sha256": "f269b580c3e9dbaa4a7319cc3ffec4446b2849866c9009f678dbf1a5ca2d9949",
+            "bytes": 271968,
+            "format": "docx",
+            "language": "en"
+        },
+        {
+            "path": "/assets/docs/clinical-training/log-book-nmt-internship.pdf",
+            "file": "public/assets/docs/clinical-training/log-book-nmt-internship.pdf",
+            "source": "https://inaya.edu.sa/wp-content/uploads/2023/04/log-book-NMT-internship-1new.pdf",
+            "sha256": "3eb389d02d8784ddae73cd4959b2a29776d65ab2a585f1a2096bba308ae60055",
+            "bytes": 1112845,
+            "format": "pdf",
+            "language": "en"
+        },
+        {
+            "path": "/assets/docs/clinical-training/nur-internship-log-book.doc",
+            "file": "public/assets/docs/clinical-training/nur-internship-log-book.doc",
+            "source": "https://inaya.edu.sa/wp-content/uploads/2023/04/NUR-Internship-Log-Book.doc",
+            "sha256": "217cc2c46f1bf12116cbecc707bc212f33b6a663cef9c6fd696795c52aaee212",
+            "bytes": 2210304,
+            "format": "doc"
+        },
+        {
+            "path": "/assets/docs/finance/financial-charter-bs-programs.pdf",
+            "file": "public/assets/docs/finance/financial-charter-bs-programs.pdf",
+            "source": "https://inaya.edu.sa/wp-content/uploads/2026/07/FINANCIALCHARTER_BSPROGRAMS.pdf",
+            "sha256": "44d21de9a746c1e6b390bebfe95bdd83b27087797e8868b763ee1d3b24245cfc",
+            "bytes": 5137030,
+            "format": "pdf",
+            "language": "ar",
+            "sourceSha256": "09df00808c715fada62e7b58061a0df0e84ca07ff4e1d631b5a0174ae0962864",
+            "sourceBytes": 5138053
+        },
+        {
+            "path": "/assets/docs/finance/financial-charter-ms-programs.pdf",
+            "file": "public/assets/docs/finance/financial-charter-ms-programs.pdf",
+            "source": "https://inaya.edu.sa/wp-content/uploads/2026/07/FINANCIALCHARTER_MSPROGRAMS.pdf",
+            "sha256": "0756b99fd7ab4f494609c1f2c9db83011c743f42a13f4d79ed06a050c0a12669",
+            "bytes": 476109,
+            "format": "pdf",
+            "language": "ar"
+        },
+        {
+            "path": "/assets/docs/forms/admission-form.pdf",
+            "file": "public/assets/docs/forms/admission-form.pdf",
+            "source": "https://inaya.edu.sa/wp-content/uploads/2024/06/Admission-form.pdf",
+            "sha256": "3f4fac80d17131e532ca49244baa4d1bf38c9484035fb7e16c9b5d10b5068d8a",
+            "bytes": 918106,
+            "format": "pdf",
+            "language": "ar"
+        },
+        {
+            "path": "/assets/docs/forms/code-of-conduct-form.pdf",
+            "file": "public/assets/docs/forms/code-of-conduct-form.pdf",
+            "source": "https://inaya.edu.sa/wp-content/uploads/2024/06/Code-of-Conduct-Form.pdf",
+            "sha256": "434f470a4a4bddd7f776c7adaee205e54658563373ad8850d632a8c61c196936",
+            "bytes": 418567,
+            "format": "pdf",
+            "language": "ar"
+        },
+        {
+            "path": "/assets/docs/forms/course-withdrawal-form.pdf",
+            "file": "public/assets/docs/forms/course-withdrawal-form.pdf",
+            "source": "https://inaya.edu.sa/wp-content/uploads/2024/06/Course-Withdrawal-form.pdf",
+            "sha256": "5f557f8f216489110f1a1facba74ff6f89f86af5a40996bd71cfbf0f6516b2e2",
+            "bytes": 473204,
+            "format": "pdf",
+            "language": "ar"
+        },
+        {
+            "path": "/assets/docs/forms/information-modification-form.pdf",
+            "file": "public/assets/docs/forms/information-modification-form.pdf",
+            "source": "https://inaya.edu.sa/wp-content/uploads/2024/06/Information-Modification-form.pdf",
+            "sha256": "c4be7ced30781f5fa9c845d20e66a1ca1edd6c7affdd0c3d08ced06f2037c983",
+            "bytes": 245193,
+            "format": "pdf",
+            "language": "ar"
+        },
+        {
+            "path": "/assets/docs/forms/postponed-form.pdf",
+            "file": "public/assets/docs/forms/postponed-form.pdf",
+            "source": "https://inaya.edu.sa/wp-content/uploads/2024/06/Postponed-form.pdf",
+            "sha256": "3b4511bb64b84ebf336066be1305785f650e5f4b443d4755845191e8a0a456f1",
+            "bytes": 460013,
+            "format": "pdf",
+            "language": "ar"
+        },
+        {
+            "path": "/assets/docs/forms/registration-form.pdf",
+            "file": "public/assets/docs/forms/registration-form.pdf",
+            "source": "https://inaya.edu.sa/wp-content/uploads/2024/06/Registation-form.pdf",
+            "sha256": "95e62cdd1e792e45897b9e5c976b204f7148addcc74255627c1abbd9690d15ae",
+            "bytes": 434886,
+            "format": "pdf",
+            "language": "en"
+        },
+        {
+            "path": "/assets/docs/forms/semester-withdrawal-form.pdf",
+            "file": "public/assets/docs/forms/semester-withdrawal-form.pdf",
+            "source": "https://inaya.edu.sa/wp-content/uploads/2024/06/Semester-Withdrawal-form.pdf",
+            "sha256": "e71fc93ef58ebb5b219e1e9c129e7029dfc807b6a45927cb9c65130674091e6b",
+            "bytes": 415921,
+            "format": "pdf",
+            "language": "ar"
+        },
+        {
+            "path": "/assets/docs/forms/specialization-transfer-form.pdf",
+            "file": "public/assets/docs/forms/specialization-transfer-form.pdf",
+            "source": "https://inaya.edu.sa/wp-content/uploads/2024/06/Specialization-Transfer-form.pdf",
+            "sha256": "ff29af8e4cbe232a10aeec3906619f7d9f53a2b4bef1569fe7f4e9533a3544e5",
+            "bytes": 511593,
+            "format": "pdf",
+            "language": "en"
+        },
+        {
+            "path": "/assets/docs/research/research-output-2020-2024.pdf",
+            "file": "public/assets/docs/research/research-output-2020-2024.pdf",
+            "source": "client:تعديلات-الموقع-3/السنوات السابقة.pdf",
+            "sha256": "41dc09aed1b5c67f5e1c4b80fdd1f017e5ae24dad63f966a4cbd6089811baaf9",
+            "bytes": 745771,
+            "format": "pdf",
+            "language": "en"
+        },
+        {
+            "path": "/assets/docs/research/research-output-2024-2025.pdf",
+            "file": "public/assets/docs/research/research-output-2024-2025.pdf",
+            "source": "client:تعديلات-الموقع-3/2024-2025.pdf",
+            "sha256": "4556b037a73d75d89842e1a1f4c4551d63566d8ec03c6bf4222ce9eb7efe556b",
+            "bytes": 546283,
+            "format": "pdf",
+            "language": "en"
+        },
+        {
+            "path": "/assets/docs/research/research-output-2025-2026.pdf",
+            "file": "public/assets/docs/research/research-output-2025-2026.pdf",
+            "source": "client:تعديلات-الموقع-3/2025-2026.pdf",
+            "sha256": "ba6b6068e4e919b814d1e97c49412626897e52665cf827bd4b9067671b579cb6",
+            "bytes": 618020,
+            "format": "pdf",
+            "language": "en"
+        },
+        {
+            "path": "/assets/docs/study-plans/bmt-ar.pdf",
+            "file": "public/assets/docs/study-plans/bmt-ar.pdf",
+            "source": "client:study-plans/bmt-ar.pdf",
+            "sha256": "13574ea70979f277467b5e993e80e7015f4f04777d209e5a40cc78712d2aa908",
+            "bytes": 145174,
+            "format": "pdf",
+            "language": "ar",
+            "live": "https://inaya.edu.sa/wp-content/uploads/2024/03/BMT-AR.pdf"
+        },
+        {
+            "path": "/assets/docs/study-plans/bmt-en.pdf",
+            "file": "public/assets/docs/study-plans/bmt-en.pdf",
+            "source": "client:study-plans/bmt-en.pdf",
+            "sha256": "ef57b970a3241d6a2fd468172a018f1e18ff1405dc21f87faab5d1e5b778676d",
+            "bytes": 143142,
+            "format": "pdf",
+            "language": "en",
+            "live": "https://inaya.edu.sa/wp-content/uploads/2024/03/BMT-EN.pdf"
+        },
+        {
+            "path": "/assets/docs/study-plans/cls-ar.pdf",
+            "file": "public/assets/docs/study-plans/cls-ar.pdf",
+            "source": "client:study-plans/cls-ar.pdf",
+            "sha256": "c307fedae207c508c841ec72f359ce9562c2a4779ec49d0cfc16aa6bc5395980",
+            "bytes": 141272,
+            "format": "pdf",
+            "language": "ar",
+            "live": "https://inaya.edu.sa/wp-content/uploads/2024/03/CLS-AR.pdf"
+        },
+        {
+            "path": "/assets/docs/study-plans/cls-en.pdf",
+            "file": "public/assets/docs/study-plans/cls-en.pdf",
+            "source": "client:study-plans/cls-en.pdf",
+            "sha256": "e9871b5c141db1cb9303905af7ed0120169460c7eab15eb4d06569d8261c0b98",
+            "bytes": 143971,
+            "format": "pdf",
+            "language": "en",
+            "live": "https://inaya.edu.sa/wp-content/uploads/2024/03/CLS-EN.pdf"
+        },
+        {
+            "path": "/assets/docs/study-plans/dnt-ar.pdf",
+            "file": "public/assets/docs/study-plans/dnt-ar.pdf",
+            "source": "client:study-plans/dnt-ar.pdf",
+            "sha256": "f90f1a4d894da34032ab22e97d9c6d61419a56f2d9914761bde339034b2d77d5",
+            "bytes": 145745,
+            "format": "pdf",
+            "language": "ar",
+            "live": "https://inaya.edu.sa/wp-content/uploads/Study-Plan/DNT-AR.pdf"
+        },
+        {
+            "path": "/assets/docs/study-plans/dnt-en.pdf",
+            "file": "public/assets/docs/study-plans/dnt-en.pdf",
+            "source": "client:study-plans/dnt-en.pdf",
+            "sha256": "3e161f938a9145a0263525762d04c0184205b1010a0f31bf3d49a7c081ec303e",
+            "bytes": 143337,
+            "format": "pdf",
+            "language": "en",
+            "live": "https://inaya.edu.sa/wp-content/uploads/Study-Plan/DNT-EN.pdf"
+        },
+        {
+            "path": "/assets/docs/study-plans/ems-ar.pdf",
+            "file": "public/assets/docs/study-plans/ems-ar.pdf",
+            "source": "client:study-plans/ems-ar.pdf",
+            "sha256": "8a2eba2d815fdf40767cef21cc5133a4043f92c6a2044c3becca9e2ef3144459",
+            "bytes": 146226,
+            "format": "pdf",
+            "language": "ar",
+            "live": "https://inaya.edu.sa/wp-content/uploads/Study-Plan/EMS-AR.pdf"
+        },
+        {
+            "path": "/assets/docs/study-plans/ems-en.pdf",
+            "file": "public/assets/docs/study-plans/ems-en.pdf",
+            "source": "client:study-plans/ems-en.pdf",
+            "sha256": "bf2b46d4ea16558fc1efe99ce54e94d3f3528673b19a0b43f02ccd4a04d876bf",
+            "bytes": 143643,
+            "format": "pdf",
+            "language": "en",
+            "live": "https://inaya.edu.sa/wp-content/uploads/Study-Plan/EMS-EN.pdf"
+        },
+        {
+            "path": "/assets/docs/study-plans/grad-cls-clinical-chemistry-ar.pdf",
+            "file": "public/assets/docs/study-plans/grad-cls-clinical-chemistry-ar.pdf",
+            "source": "client:study-plans/grad-cls-clinical-chemistry-ar.pdf",
+            "sha256": "7e62c44bae936abb3f0afaec669b12fe7883bd03d1caf411ac0cd0f4a7006c35",
+            "bytes": 129359,
+            "format": "pdf",
+            "language": "ar"
+        },
+        {
+            "path": "/assets/docs/study-plans/grad-cls-clinical-chemistry-en.pdf",
+            "file": "public/assets/docs/study-plans/grad-cls-clinical-chemistry-en.pdf",
+            "source": "client:study-plans/grad-cls-clinical-chemistry-en.pdf",
+            "sha256": "03f2b79f20532c7df400c5c032d067d6e74215b1a0e9bdb31d5c3829d8a695a6",
+            "bytes": 130757,
+            "format": "pdf",
+            "language": "en"
+        },
+        {
+            "path": "/assets/docs/study-plans/grad-cls-clinical-microbiology-ar.pdf",
+            "file": "public/assets/docs/study-plans/grad-cls-clinical-microbiology-ar.pdf",
+            "source": "client:study-plans/grad-cls-clinical-microbiology-ar.pdf",
+            "sha256": "4f5d1ff3f4c3ed8233faa2fd1adc08f1901fc06d85f315b6ff4f8f8da0825154",
+            "bytes": 129265,
+            "format": "pdf",
+            "language": "ar"
+        },
+        {
+            "path": "/assets/docs/study-plans/grad-cls-clinical-microbiology-en.pdf",
+            "file": "public/assets/docs/study-plans/grad-cls-clinical-microbiology-en.pdf",
+            "source": "client:study-plans/grad-cls-clinical-microbiology-en.pdf",
+            "sha256": "c4e1a77b94d2e3dfeeb5d8334bb5a1fa076f431c47a19425c871a75eb7266abd",
+            "bytes": 130100,
+            "format": "pdf",
+            "language": "en"
+        },
+        {
+            "path": "/assets/docs/study-plans/grad-cls-hematology-ar.pdf",
+            "file": "public/assets/docs/study-plans/grad-cls-hematology-ar.pdf",
+            "source": "client:study-plans/grad-cls-hematology-ar.pdf",
+            "sha256": "c14dae20405cb30970b5af6abe3e15f2f7ca78cf445700126b6fb21e63551ad6",
+            "bytes": 129238,
+            "format": "pdf",
+            "language": "ar"
+        },
+        {
+            "path": "/assets/docs/study-plans/grad-cls-hematology-en.pdf",
+            "file": "public/assets/docs/study-plans/grad-cls-hematology-en.pdf",
+            "source": "client:study-plans/grad-cls-hematology-en.pdf",
+            "sha256": "02ca5f31b0856af80e5e28847a8c8c20f42ee5e5107ffd48db0af6830c8ab4b9",
+            "bytes": 130615,
+            "format": "pdf",
+            "language": "en"
+        },
+        {
+            "path": "/assets/docs/study-plans/grad-cls-infection-control-ar.pdf",
+            "file": "public/assets/docs/study-plans/grad-cls-infection-control-ar.pdf",
+            "source": "client:study-plans/grad-cls-infection-control-ar.pdf",
+            "sha256": "67f3e6ef42c369ed380b302fed8765048327bd46f187a412267013089871b062",
+            "bytes": 130710,
+            "format": "pdf",
+            "language": "ar"
+        },
+        {
+            "path": "/assets/docs/study-plans/grad-cls-infection-control-en.pdf",
+            "file": "public/assets/docs/study-plans/grad-cls-infection-control-en.pdf",
+            "source": "client:study-plans/grad-cls-infection-control-en.pdf",
+            "sha256": "93d64ee23f6fac92b1d2344636bef5aa4d130c5d5229229bd8e59c5a8d4bb69f",
+            "bytes": 130607,
+            "format": "pdf",
+            "language": "en"
+        },
+        {
+            "path": "/assets/docs/study-plans/grad-nmt-ar.pdf",
+            "file": "public/assets/docs/study-plans/grad-nmt-ar.pdf",
+            "source": "client:study-plans/grad-nmt-ar.pdf",
+            "sha256": "8f649f3c64daf437cfd2595b2df1029283040aa4eae0870588cfbd0f2b4bea90",
+            "bytes": 129859,
+            "format": "pdf",
+            "language": "ar"
+        },
+        {
+            "path": "/assets/docs/study-plans/grad-nmt-en.pdf",
+            "file": "public/assets/docs/study-plans/grad-nmt-en.pdf",
+            "source": "client:study-plans/grad-nmt-en.pdf",
+            "sha256": "5d858456deb02211f98553b1eafe5963b810fa84fe69278e4b3dd8f0bc72d75d",
+            "bytes": 127577,
+            "format": "pdf",
+            "language": "en"
+        },
+        {
+            "path": "/assets/docs/study-plans/grad-rt-ar.pdf",
+            "file": "public/assets/docs/study-plans/grad-rt-ar.pdf",
+            "source": "client:study-plans/grad-rt-ar.pdf",
+            "sha256": "48b8de4979ec17da30b4ff72e92357cd52cea5dcc854f7a5f9de76f4f91fc88e",
+            "bytes": 129884,
+            "format": "pdf",
+            "language": "ar"
+        },
+        {
+            "path": "/assets/docs/study-plans/grad-rt-en.pdf",
+            "file": "public/assets/docs/study-plans/grad-rt-en.pdf",
+            "source": "client:study-plans/grad-rt-en.pdf",
+            "sha256": "15def42852e9010284a40b7ad4066a65c9352a63ab4b88317b71cdc6afb5a7ba",
+            "bytes": 128484,
+            "format": "pdf",
+            "language": "en"
+        },
+        {
+            "path": "/assets/docs/study-plans/hinf-ar.pdf",
+            "file": "public/assets/docs/study-plans/hinf-ar.pdf",
+            "source": "client:study-plans/hinf-ar.pdf",
+            "sha256": "93bc9ff859b9f8fbfb150671bcbd3116410c4f62b9f33a87af3e0f3901676c8d",
+            "bytes": 142552,
+            "format": "pdf",
+            "language": "ar",
+            "live": "https://inaya.edu.sa/wp-content/uploads/Study-Plan/HINF-AR.pdf"
+        },
+        {
+            "path": "/assets/docs/study-plans/hinf-en.pdf",
+            "file": "public/assets/docs/study-plans/hinf-en.pdf",
+            "source": "client:study-plans/hinf-en.pdf",
+            "sha256": "69000768efb94687b38ca2bc08c126e12f980cfb1c14d225a47eab06b8fdfdae",
+            "bytes": 144500,
+            "format": "pdf",
+            "language": "en",
+            "live": "https://inaya.edu.sa/wp-content/uploads/Study-Plan/HINF-EN.pdf"
+        },
+        {
+            "path": "/assets/docs/study-plans/hsa-ar.pdf",
+            "file": "public/assets/docs/study-plans/hsa-ar.pdf",
+            "source": "client:study-plans/hsa-ar.pdf",
+            "sha256": "d8d714bc75152fbb1606671970fcf56c5b8ffa7dfb7d2df552fa616de969b80f",
+            "bytes": 142691,
+            "format": "pdf",
+            "language": "ar",
+            "live": "https://inaya.edu.sa/wp-content/uploads/Study-Plan/HSA-AR.pdf"
+        },
+        {
+            "path": "/assets/docs/study-plans/hsa-en.pdf",
+            "file": "public/assets/docs/study-plans/hsa-en.pdf",
+            "source": "client:study-plans/hsa-en.pdf",
+            "sha256": "921ae7379f482057287a55adfc6f06d941ee34d0acb992b7957aeb584aa186a4",
+            "bytes": 143855,
+            "format": "pdf",
+            "language": "en",
+            "live": "https://inaya.edu.sa/wp-content/uploads/Study-Plan/HSA-EN.pdf"
+        },
+        {
+            "path": "/assets/docs/study-plans/nmt-ar.pdf",
+            "file": "public/assets/docs/study-plans/nmt-ar.pdf",
+            "source": "client:study-plans/nmt-ar.pdf",
+            "sha256": "bed4a21586d38f47209c65927c5f1a82c3a84cde715f157195e5622ebb5b8e3f",
+            "bytes": 144639,
+            "format": "pdf",
+            "language": "ar",
+            "live": "https://inaya.edu.sa/wp-content/uploads//Study-Plan/NMT-AR.pdf"
+        },
+        {
+            "path": "/assets/docs/study-plans/nmt-en.pdf",
+            "file": "public/assets/docs/study-plans/nmt-en.pdf",
+            "source": "client:study-plans/nmt-en.pdf",
+            "sha256": "dd81d24567dd902b042756217fd05d76d6e9f9fde1ec51e78d24b0b77455b323",
+            "bytes": 143243,
+            "format": "pdf",
+            "language": "en",
+            "live": "https://inaya.edu.sa/wp-content/uploads/Study-Plan/NMT-EN.pdf"
+        },
+        {
+            "path": "/assets/docs/study-plans/nur-ar.pdf",
+            "file": "public/assets/docs/study-plans/nur-ar.pdf",
+            "source": "client:study-plans/nur-ar.pdf",
+            "sha256": "b58c0125b2fdd20eae5813c0b72834673e3e32f5ceb1f077f9117e14ab21290a",
+            "bytes": 145475,
+            "format": "pdf",
+            "language": "ar",
+            "live": "https://inaya.edu.sa/wp-content/uploads/2024/03/NUR-AR.pdf"
+        },
+        {
+            "path": "/assets/docs/study-plans/nur-en.pdf",
+            "file": "public/assets/docs/study-plans/nur-en.pdf",
+            "source": "client:study-plans/nur-en.pdf",
+            "sha256": "b3b7f9f906f72ea65ed071a8f5e614fa9eea941e9d002f2fb1be006ae4dd5863",
+            "bytes": 143787,
+            "format": "pdf",
+            "language": "en",
+            "live": "https://inaya.edu.sa/wp-content/uploads/2024/03/NUR-EN.pdf"
+        },
+        {
+            "path": "/assets/docs/study-plans/rad-ar.pdf",
+            "file": "public/assets/docs/study-plans/rad-ar.pdf",
+            "source": "client:study-plans/rad-ar.pdf",
+            "sha256": "d98a350940300570f3e14fd1e3a7f77e8591a46b59da934e35ff340b981e2e52",
+            "bytes": 145832,
+            "format": "pdf",
+            "language": "ar",
+            "live": "https://inaya.edu.sa/wp-content/uploads/Study-Plan/RAD-AR.pdf"
+        },
+        {
+            "path": "/assets/docs/study-plans/rad-en.pdf",
+            "file": "public/assets/docs/study-plans/rad-en.pdf",
+            "source": "client:study-plans/rad-en.pdf",
+            "sha256": "7e2465b2670a7131514e746665bb07472b38653f2a189aed796c802a3499896e",
+            "bytes": 145992,
+            "format": "pdf",
+            "language": "en",
+            "live": "https://inaya.edu.sa/wp-content/uploads/Study-Plan/RAD-EN.pdf"
+        },
+        {
+            "path": "/assets/docs/study-plans/rts-ar.pdf",
+            "file": "public/assets/docs/study-plans/rts-ar.pdf",
+            "source": "client:study-plans/rts-ar.pdf",
+            "sha256": "e866e5412dbf4646bde25105c16cb87f6f3e28b2f0af5d54f11e3a611ac63a21",
+            "bytes": 146029,
+            "format": "pdf",
+            "language": "ar",
+            "live": "https://inaya.edu.sa/wp-content/uploads/2024/03/RTS-AR.pdf"
+        },
+        {
+            "path": "/assets/docs/study-plans/rts-en.pdf",
+            "file": "public/assets/docs/study-plans/rts-en.pdf",
+            "source": "client:study-plans/rts-en.pdf",
+            "sha256": "ea513b3f791847dc614f2c1243728c0a7d443de4c80819ff07ee43254b4eeb6a",
+            "bytes": 143766,
+            "format": "pdf",
+            "language": "en",
+            "live": "https://inaya.edu.sa/wp-content/uploads/2024/03/RTS-EN.pdf"
+        }
+    ],
+    "images": [
+        {
+            "path": "/assets/images/accreditations/ahpgs-biomedical-technology.jpg",
+            "file": "public/assets/images/accreditations/ahpgs-biomedical-technology.jpg",
+            "source": "https://inaya.edu.sa/wp-content/uploads/2022/12/Certificate_BT-354x500-1.jpg",
+            "sha256": "b2e7cccb8e0b1fcfdd763bcaffe637460358245b0c3fd2380b1dd9a649d915ad",
+            "bytes": 23131,
+            "format": "jpeg",
+            "width": 354,
+            "height": 500,
+            "sourceSha256": "98784f5165fe1739ec644d3ced8cbc2cb2a901b3369043f11a9e9ddeaae40f6b",
+            "sourceBytes": 23192
+        },
+        {
+            "path": "/assets/images/accreditations/ahpgs-clinical-laboratory-sciences.jpg",
+            "file": "public/assets/images/accreditations/ahpgs-clinical-laboratory-sciences.jpg",
+            "source": "https://inaya.edu.sa/wp-content/uploads/2022/12/Certificate_CLS-354x500-1.jpg",
+            "sha256": "f0a0eab0fd24bd4ce0d3c7a04ef89df711d7ce4f02100d83ba02c4586146a685",
+            "bytes": 23682,
+            "format": "jpeg",
+            "width": 354,
+            "height": 500,
+            "sourceSha256": "d332d44c826272f02b4134d110cc40869038534a5a36482d0f0d46cfa9922244",
+            "sourceBytes": 23743
+        },
+        {
+            "path": "/assets/images/accreditations/ahpgs-dental-health-care.jpg",
+            "file": "public/assets/images/accreditations/ahpgs-dental-health-care.jpg",
+            "source": "https://inaya.edu.sa/wp-content/uploads/2024/06/Certificate_DHC.jpg",
+            "sha256": "ccbdb2a61cdafae2698d7c9b816d0f5f4870a7154dde4f99dc6447c354d20c17",
+            "bytes": 25630,
+            "format": "jpeg",
+            "width": 276,
+            "height": 400,
+            "sourceSha256": "9490fbba2839b59d02d75d57837997a63c238fd13e858cafc5182ef458db4dd3",
+            "sourceBytes": 25666
+        },
+        {
+            "path": "/assets/images/accreditations/ahpgs-emergency-medical-services.jpg",
+            "file": "public/assets/images/accreditations/ahpgs-emergency-medical-services.jpg",
+            "source": "https://inaya.edu.sa/wp-content/uploads/2022/12/Certificate_ES-354x500-1.jpg",
+            "sha256": "3d52b994c2f950a44f56753b30e540fc188eeba49e9c24a62c56ab4bac491e39",
+            "bytes": 24560,
+            "format": "jpeg",
+            "width": 354,
+            "height": 500,
+            "sourceSha256": "1d46e6288a935d6bb1dbbfe3a9051abe4c0e76654ba5ef667701f9cdd28eafcb",
+            "sourceBytes": 24621
+        },
+        {
+            "path": "/assets/images/accreditations/ahpgs-health-administration.jpg",
+            "file": "public/assets/images/accreditations/ahpgs-health-administration.jpg",
+            "source": "https://inaya.edu.sa/wp-content/uploads/2024/06/Certificate_Health_Administration.jpg",
+            "sha256": "7ae7634b68f3dd4da372e6976bc554445b5299bbc7bb6653c3975dc80b94bee4",
+            "bytes": 27030,
+            "format": "jpeg",
+            "width": 276,
+            "height": 400,
+            "sourceSha256": "a301a93990a9b0668e9bdc7b4625ce00da9849b9c8332c1c3cc8acafa2ae2b7d",
+            "sourceBytes": 27066
+        },
+        {
+            "path": "/assets/images/accreditations/ahpgs-health-informatics.jpg",
+            "file": "public/assets/images/accreditations/ahpgs-health-informatics.jpg",
+            "source": "https://inaya.edu.sa/wp-content/uploads/2024/06/Certificate_Health_Informatics.jpg",
+            "sha256": "84abe4cb4ca211f487b4fcc2f881b3fab62d56e7c9599361566a96efc7871472",
+            "bytes": 27371,
+            "format": "jpeg",
+            "width": 276,
+            "height": 400,
+            "sourceSha256": "a9b3d915ad7c920b60687d2306aab4532ac2dfec147d7a7dd614a29cfe51c0f1",
+            "sourceBytes": 27407
+        },
+        {
+            "path": "/assets/images/accreditations/ahpgs-nuclear-medicine-technology.jpg",
+            "file": "public/assets/images/accreditations/ahpgs-nuclear-medicine-technology.jpg",
+            "source": "https://inaya.edu.sa/wp-content/uploads/2022/12/Certificate_NMT-354x500-1.jpg",
+            "sha256": "29d4014d729eef23816b91536f27ebda29b345de09a7e65d4c45b722dd6911a0",
+            "bytes": 23696,
+            "format": "jpeg",
+            "width": 354,
+            "height": 500,
+            "sourceSha256": "73d2c6df730e14e1d5966bb09366c716a44fd674856ff027d5bcea491455efe0",
+            "sourceBytes": 23757
+        },
+        {
+            "path": "/assets/images/accreditations/ahpgs-nursing.jpg",
+            "file": "public/assets/images/accreditations/ahpgs-nursing.jpg",
+            "source": "https://inaya.edu.sa/wp-content/uploads/2024/06/Certificate_Nursing.jpg",
+            "sha256": "05327cf4d10e6a25fde6931553784389ddf34239a48fd681493ea79215a4f47b",
+            "bytes": 27080,
+            "format": "jpeg",
+            "width": 276,
+            "height": 400,
+            "sourceSha256": "4ac5e89abf81831da6cfb7d2225a962c180da24d3c0a4d47db9ab6748cbdeca5",
+            "sourceBytes": 27116
+        },
+        {
+            "path": "/assets/images/accreditations/ahpgs-radiological-sciences.jpg",
+            "file": "public/assets/images/accreditations/ahpgs-radiological-sciences.jpg",
+            "source": "https://inaya.edu.sa/wp-content/uploads/2024/06/Certificate_Radiological_Sciences.jpg",
+            "sha256": "e54f065b60f1f729732ccd94dd4c3bbc9a63021b32d9e582ed9dc24873cd4bce",
+            "bytes": 27695,
+            "format": "jpeg",
+            "width": 276,
+            "height": 400,
+            "sourceSha256": "0c29e973fc48a850bb952f6431e273493e8cff4834b4f1caad294ca2198b95f4",
+            "sourceBytes": 27731
+        },
+        {
+            "path": "/assets/images/accreditations/ahpgs-respiratory-therapy.jpg",
+            "file": "public/assets/images/accreditations/ahpgs-respiratory-therapy.jpg",
+            "source": "https://inaya.edu.sa/wp-content/uploads/2022/12/Certificate_RT-354x500-1.jpg",
+            "sha256": "424416417fdb988826a56b7b7a625d90f01bbcb383765db152a4f3edea2a11a5",
+            "bytes": 22977,
+            "format": "jpeg",
+            "width": 354,
+            "height": 500,
+            "sourceSha256": "aa10a45e0212be5476456de9ad7079c67c7c8b52f547ab582da9cf229744cb2e",
+            "sourceBytes": 23038
+        },
+        {
+            "path": "/assets/images/accreditations/ncaaa-full-accreditation.jpg",
+            "file": "public/assets/images/accreditations/ncaaa-full-accreditation.jpg",
+            "source": "https://inaya.edu.sa/wp-content/uploads/2022/12/Full-Accreditation-768x542-1.jpg",
+            "sha256": "97a72c9d8e3075ec140a0a84f134fec6ad440972fda19eb42837f84759e44758",
+            "bytes": 39948,
+            "format": "jpeg",
+            "width": 768,
+            "height": 542,
+            "sourceSha256": "5b7c76765455c647d5d0281d15d023b02fc33debf436434869ea386d278113e9",
+            "sourceBytes": 40009
+        },
+        {
+            "path": "/assets/images/clinical-training/clinical-training-banner.png",
+            "file": "public/assets/images/clinical-training/clinical-training-banner.png",
+            "source": "https://inaya.edu.sa/wp-content/uploads/2023/04/Clinical-Training-and-Internship-banner.png",
+            "sha256": "00bde0a7819ceb358023cd2e2b67aebf8073d0a2d73f2e64ad7c02410b5d7b66",
+            "bytes": 538642,
+            "format": "png",
+            "width": 1428,
+            "height": 855
+        },
+        {
+            "path": "/assets/images/leadership/dean-of-colleges.jpg",
+            "file": "public/assets/images/leadership/dean-of-colleges.jpg",
+            "source": "https://inaya.edu.sa/wp-content/uploads/2024/03/IMG_7267-scaled.jpg",
+            "sha256": "dc2979a7f508eda03867eb77bffafe633eb226a1cf9a1170e724ce371d91ca21",
+            "bytes": 366431,
+            "format": "jpeg",
+            "width": 1920,
+            "height": 2560,
+            "sourceSha256": "87b6d338dc05488c9dfb423d0a20371ed852c47c641ac5b07f70a93c20f783a9",
+            "sourceBytes": 377353
+        },
+        {
+            "path": "/assets/images/leadership/dean-of-his.jpeg",
+            "file": "public/assets/images/leadership/dean-of-his.jpeg",
+            "source": "https://inaya.edu.sa/wp-content/uploads/2024/05/Abdulaziz-Alhamidi.jpeg",
+            "sha256": "9ee559f2c4732e0cbb23a4c2e63a21aef4ebe092169c2c6bafcc6e73e1039dac",
+            "bytes": 86092,
+            "format": "jpeg",
+            "width": 995,
+            "height": 1280
+        },
+        {
+            "path": "/assets/images/leadership/dean-of-nursing.jpg",
+            "file": "public/assets/images/leadership/dean-of-nursing.jpg",
+            "source": "https://inaya.edu.sa/wp-content/uploads/2024/03/Dr.-Almoqbel-Photo-March-2024.jpg",
+            "sha256": "ed437436d74376e37c5324022e3737d6d4b27d62ebd4839588d9ba18c4ca9d44",
+            "bytes": 172303,
+            "format": "jpeg",
+            "width": 1049,
+            "height": 1156,
+            "sourceSha256": "7f7c4d9ad38eb88c69d59cd6f8d3ad6c8c7778eb0704788c0c6136a28161bf18",
+            "sourceBytes": 172507
+        }
+    ]
+}

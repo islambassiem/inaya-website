@@ -1,0 +1,52 @@
+
+.portal-banner {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    padding: var(--space-8);
+    background: var(--plate-navy);
+    color: var(--white);
+    border-radius: var(--radius-lg);
+}
+
+.portal-banner h2,
+.portal-banner h3 {
+    color: var(--white);
+}
+
+.portal-banner p {
+    margin-block-start: var(--space-3);
+    max-inline-size: 58ch;
+    color: var(--on-dark-82);
+    line-height: 1.85;
+}
+
+.portal-banner .pb-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-4);
+    margin-block-start: var(--space-5);
+}
+
+.portal-banner .pb-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--on-dark-90);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    transition: color 0.3s var(--ease);
+}
+
+.portal-banner .pb-link svg {
+    width: 14px;
+    height: 14px;
+}
+
+@media (hover: hover) {
+    .portal-banner .pb-link:hover {
+        color: var(--white);
+    }
+}

@@ -1,0 +1,137 @@
+
+.files {
+    display: grid;
+    gap: 0.65rem;
+    margin: 0;
+}
+
+.files-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-4);
+}
+
+.files-grid > li {
+    display: grid;
+}
+
+@media (width <= 820px) {
+    .files-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.file {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    padding: 0.95rem 1.15rem;
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-md);
+    color: var(--ink);
+    font-weight: 600;
+    min-height: 44px;
+}
+
+.file-ico {
+    width: 40px;
+    height: 40px;
+    flex: none;
+    border-radius: 11px;
+    display: grid;
+    place-items: center;
+    background: var(--paper-2);
+    color: var(--sky);
+}
+
+.file-ico svg {
+    width: 20px;
+    height: 20px;
+}
+
+.file small {
+    display: block;
+    color: var(--ink-soft);
+    font-weight: 400;
+    font-size: 0.8rem;
+    margin-block-start: 0.15rem;
+}
+
+.file .go {
+    margin-inline-start: auto;
+    flex: none;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: var(--paper);
+    color: var(--sky);
+    transition:
+        background-color 0.3s var(--ease),
+        color 0.3s var(--ease),
+        transform 0.3s var(--ease);
+}
+
+.file:hover .go {
+    background: var(--sky);
+    color: var(--white);
+    transform: translateX(-4px);
+}
+
+.file .go svg {
+    width: 12px;
+    height: 12px;
+}
+
+.file .go.go-dl {
+    align-self: center;
+    justify-content: center;
+    gap: 0;
+    margin-block-start: 0;
+    padding: 0;
+    width: 38px;
+    height: 38px;
+}
+
+.file .go.go-dl svg {
+    flex: none;
+    width: 22px;
+    height: 22px;
+    stroke-width: 2;
+}
+
+.file:hover .go-dl {
+    transform: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .file:hover .go-dl {
+        translate: 0 2px;
+    }
+}
+
+.files-empty {
+    padding: 1.1rem 1.25rem;
+    border: 1px dashed var(--line-2);
+    border-radius: var(--radius-md);
+    color: var(--ink-soft);
+    background: var(--paper);
+}
+
+@media (width <= 620px) {
+    .files-grid {
+        gap: var(--space-2);
+    }
+
+    .file {
+        padding-block: 0.65rem;
+    }
+}
+
+@media (width < 420px) {
+    .file {
+        gap: 0.65rem;
+        padding-inline: 0.85rem;
+    }
+}

@@ -1,0 +1,112 @@
+<!-- @layout -->
+
+<!-- prettier-ignore -->
+<main id="main-content" tabindex="-1">
+    <!-- @include partials/page-hero.html -->
+    <section class="section band-white" id="services" aria-labelledby="services-h">
+        <div class="wrap">
+            <header class="sec-head">
+                <div class="t">
+                    <h2 id="services-h">خدمات الشؤون الأكاديمية والطلابية</h2>
+                </div>
+            </header>
+            <!-- @children -->
+            <ul class="link-cards">
+                <li>
+                    <a
+                        class="link-card link-card-row"
+                        href="https://medgate.inaya.edu.sa"
+                        rel="noopener noreferrer"
+                    >
+                        <span class="lc-t">البوابة الإلكترونية</span>
+                        <span class="sr-only">(موقع خارجي)</span>
+                        <span class="go" aria-hidden="true"
+                            ><svg viewBox="0 0 24 24" fill="none"><use href="#i-external" /></svg
+                        ></span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </section>
+    <section class="section band-paper" id="requests" aria-labelledby="requests-h">
+        <div class="wrap">
+            <header class="sec-head">
+                <div class="t">
+                    <h2 id="requests-h">الطلبات الإلكترونية</h2>
+                </div>
+            </header>
+            <ul class="tile-grid tile-grid-text">
+                <li>
+                    <a
+                        class="tile tile--link"
+                        href="https://docs.google.com/forms/d/e/1FAIpQLSd3ktVz6oMAm2KA69SPMxwjzBVzLNqwkFN-ko8Gn9z9g5ZdwA/viewform"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <span class="tile-ico" aria-hidden="true"
+                            ><svg viewBox="0 0 24 24" fill="none"><use href="#i-clipboard-check" /></svg
+                        ></span>
+                        <b>طلب رفع الحرمان</b>
+                        <span class="sr-only">(موقع خارجي)</span>
+                        <span class="go" aria-hidden="true"
+                            ><svg viewBox="0 0 24 24" fill="none"><use href="#i-external" /></svg
+                        ></span>
+                    </a>
+                </li>
+                <li>
+                    <a
+                        class="tile tile--link"
+                        href="https://docs.google.com/forms/d/e/1FAIpQLSdYUmLHZmB1FymqSwPeDIPLyrq2r0C5XFpw6oifi2eOFw9Meg/viewform"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <span class="tile-ico" aria-hidden="true"
+                            ><svg viewBox="0 0 24 24" fill="none"><use href="#i-calendar" /></svg
+                        ></span>
+                        <b>طلب عقد اختبار بديل للطلاب</b>
+                        <span class="sr-only">(موقع خارجي)</span>
+                        <span class="go" aria-hidden="true"
+                            ><svg viewBox="0 0 24 24" fill="none"><use href="#i-external" /></svg
+                        ></span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </section>
+    <!-- @include partials/endings/academic-hub.html -->
+    <script type="application/ld+json" data-page-graph>
+        [
+            {
+                "@type": "ItemList",
+                "@id": "#services",
+                "name": "خدمات الشؤون الأكاديمية والطلابية",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "الإرشاد الأكاديمي",
+                        "url": "/academic-affairs/academic-advising/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "التقويم الأكاديمي",
+                        "url": "/academic-affairs/academic-calendar/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 3,
+                        "name": "القبول والتسجيل",
+                        "url": "/academic-affairs/admission/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 4,
+                        "name": "الرسوم الدراسية",
+                        "url": "/academic-affairs/tuition/"
+                    }
+                ]
+            }
+        ]
+    </script>
+</main>

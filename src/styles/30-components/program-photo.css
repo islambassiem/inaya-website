@@ -1,0 +1,67 @@
+
+[data-tpl="inner"] .program-photo {
+    margin: 0 0 var(--space-6);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-card);
+}
+
+[data-tpl="inner"] .program-photo img {
+    display: block;
+    inline-size: 100%;
+    block-size: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+}
+
+@media (width <= 767px) {
+    [data-tpl="inner"] .program-photo img {
+        aspect-ratio: 4 / 5;
+    }
+}
+
+[data-tpl="inner"] #objectives > .wrap:has(> .program-photo) > .desc-card {
+    max-inline-size: none;
+}
+
+[data-tpl="inner"] #objectives > .wrap > .desc-card + .obj-grid {
+    margin-block-start: var(--space-5);
+}
+
+@media (width >= 1080px) {
+    [data-tpl="inner"] #objectives > .wrap:has(> .program-photo) {
+        display: grid;
+        grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+        column-gap: var(--space-7);
+        align-items: start;
+    }
+
+    [data-tpl="inner"] #objectives > .wrap:has(> .program-photo) > .sec-head {
+        grid-column: 1 / -1;
+    }
+
+    [data-tpl="inner"] #objectives > .wrap > .program-photo {
+        margin: 0;
+        position: sticky;
+        inset-block-start: calc(var(--header-h, 80px) + var(--space-5));
+    }
+
+    [data-tpl="inner"] #objectives > .wrap:has(> .program-photo) > .desc-card {
+        grid-column: 2;
+        grid-row: 2;
+    }
+
+    [data-tpl="inner"] #objectives > .wrap:has(> .desc-card) > .program-photo {
+        grid-column: 1;
+        grid-row: 2 / span 2;
+    }
+
+    [data-tpl="inner"] #objectives > .wrap:has(> .desc-card) > .obj-grid {
+        grid-column: 2;
+        grid-row: 3;
+    }
+
+    #objectives > .wrap:has(> .program-photo) .obj-grid {
+        --cols: 2;
+    }
+}

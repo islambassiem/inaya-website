@@ -1,0 +1,178 @@
+
+html[lang="en"] {
+    --fs-xs: 0.9375rem;
+    --fs-sm: 1.0625rem;
+    --fs-body: 1.25rem;
+    --fs-lead: 1.375rem;
+    --fs-sub: 1.375rem;
+    --fs-h2: clamp(1.65rem, 3.1vw, 2.45rem);
+    --fs-h3: clamp(1.5rem, 1.2rem + 1.4vw, 2.3rem);
+}
+
+html[lang="en"],
+html[lang="en"] body {
+    font-family: var(--ff-en);
+}
+
+html[lang="en"] h1,
+html[lang="en"] h2,
+html[lang="en"] h3,
+html[lang="en"] h4,
+html[lang="en"] h5,
+html[lang="en"] h6 {
+    font-family: var(--ff-en-display);
+    font-weight: 400;
+}
+
+html[lang="en"]
+    [data-tpl="inner"]
+    main
+    :is(h4, .obj b, .tile b, .step-card b, .link-card .lc-t, .message-card .mc-who b, .quick-link b, .qf-link) {
+    font-family: var(--ff-en-display);
+    font-weight: 400;
+}
+
+html[lang="en"] .prose p,
+html[lang="en"] .prose li,
+html[lang="en"] .lead,
+html[lang="en"] .lead-p,
+html[lang="en"] .ph-lead,
+html[lang="en"] .hero-sub,
+html[lang="en"] .statement p,
+html[lang="en"] .desc-card p {
+    font-size: 1.375rem;
+    line-height: 1.65;
+    letter-spacing: 0.005em;
+}
+
+html[lang="en"] .prose p,
+html[lang="en"] .prose li,
+html[lang="en"] .lead,
+html[lang="en"] .lead-p,
+html[lang="en"] .desc-card p {
+    color: var(--ink);
+}
+
+html[lang="en"] .prose,
+html[lang="en"] .lead,
+html[lang="en"] .lead-p,
+html[lang="en"] .overview-split > .prose {
+    max-inline-size: 65ch;
+}
+
+html[lang="en"] .desc-card-wide,
+html[lang="en"] .statement-desc,
+html[lang="en"] .message-card .prose {
+    max-inline-size: none;
+}
+
+
+html[lang="en"] main :where(p:not(.eyebrow)) {
+    font-size: max(1.25rem, 1em);
+}
+
+html[lang="en"] [data-tpl="inner"] main :is(.sec-head .t p, .fin-lead, .notice p) {
+    font-size: 1.375rem;
+    line-height: 1.65;
+}
+
+html[lang="en"]
+    [data-tpl="inner"]
+    main
+    :is(
+        .step p,
+        .obj-list p,
+        .checklist li,
+        .link-card p,
+        .fin-card p:not(.fin-sub),
+        .file > span:not(.file-ico, .go),
+        .qf-link > span:not(.qf-ico, .go),
+        .gallery figcaption,
+        .ac-role,
+        .lab-note,
+        .photo-grid-more p,
+        .contact-line > span:not(.ci),
+        .form-state p,
+        .unit-empty
+    ) {
+    font-size: 1.25rem;
+    line-height: 1.6;
+}
+
+html[lang="en"] .fac-slide .fac-name {
+    font-size: 1.25rem;
+}
+
+html[lang="en"] strong,
+html[lang="en"] b {
+    font-weight: 700;
+}
+
+html[lang="en"] em,
+html[lang="en"] i {
+    font-style: italic;
+}
+
+html[lang="en"] .nav-primary {
+    gap: 0;
+}
+
+html[lang="en"] .nav-primary .nav-link {
+    padding-inline: 0.3rem;
+    font-size: 1.1875rem;
+    letter-spacing: 0;
+}
+
+html[lang="en"] .dd-link .t b,
+html[lang="en"] .mega-link {
+    font-size: 1.125rem;
+}
+
+html[lang="en"] .foot-col a {
+    font-size: 1.0625rem;
+}
+
+html[lang="en"] :is(.foot-bottom p, .tour-card-p) {
+    font-size: 0.9375rem;
+}
+
+html[lang="en"] .btn,
+html[lang="en"] .header-cta,
+html[lang="en"] .nav-link,
+html[lang="en"] .mega-head,
+html[lang="en"] .mega-link,
+html[lang="en"] .m-head,
+html[lang="en"] .dd-link .t b,
+html[lang="en"] .nav-tour,
+html[lang="en"] .pill,
+html[lang="en"] .eyebrow,
+html[lang="en"] .foot-h {
+    font-weight: 400;
+    letter-spacing: 0.04em;
+}
+
+html[lang="en"] .num,
+html[lang="en"] .iban,
+html[lang="en"] [data-num] {
+    font-family: "Bona_Nova_SC", "Centaur Fallback", serif;
+    font-variant-numeric: lining-nums tabular-nums;
+    letter-spacing: 0.02em;
+}
+
+html[lang="en"] [data-tpl="inner"] main h1 {
+    font-family: var(--ff-en-display);
+    font-weight: 700;
+}
+
+html[lang="en"] [data-tpl="inner"] main h2 {
+    font-family: var(--ff-en-display);
+    font-size: clamp(1.75rem, 1.1rem + 2.2vw, 2.9rem);
+    font-weight: 700;
+    line-height: 1.35;
+}
+
+html[lang="en"] [data-tpl="inner"] main h3 {
+    font-family: var(--ff-en-display);
+    font-size: clamp(1.25rem, 0.95rem + 0.8vw, 1.6rem);
+    font-weight: 400;
+}

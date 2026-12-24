@@ -1,0 +1,75 @@
+
+.wcard {
+    position: relative;
+    overflow: hidden;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: clamp(1.4rem, 2.2vw, 1.8rem) clamp(1.1rem, 1.8vw, 1.5rem);
+    text-align: center;
+    box-shadow: var(--shadow-card);
+}
+
+.why-cards .wcard {
+    transition:
+        opacity 0.8s var(--ease-out),
+        transform 0.6s var(--ease-out),
+        box-shadow 0.6s var(--ease-out),
+        border-color 0.4s var(--ease);
+    transition-delay: var(--s-delay, 0s);
+}
+
+.wcard::after {
+    --glare-x: 300%;
+    --glare-skew: -18deg;
+
+    content: "";
+    position: absolute;
+    top: -60%;
+    bottom: -60%;
+    inset-inline-end: -80%;
+    width: 60%;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        var(--glare-sea) 36%,
+        var(--glare-light) 50%,
+        var(--glare-sea) 64%,
+        transparent
+    );
+    transform: skewX(var(--glare-skew));
+    opacity: 0;
+    pointer-events: none;
+}
+
+.wcard:hover::after {
+    animation: wcard-glare 1.05s var(--ease-out);
+}
+
+@keyframes wcard-glare {
+    0% {
+        opacity: 0;
+        transform: translateX(0) skewX(var(--glare-skew));
+    }
+
+    10% {
+        opacity: 1;
+    }
+
+    90% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0;
+        transform: translateX(var(--glare-x)) skewX(var(--glare-skew));
+    }
+}
+
+.wcard h3 {
+    font-size: 1.12rem;
+    line-height: 1.45;
+    color: var(--sea);
+    margin-top: 1.15rem;
+    text-wrap: balance;
+}

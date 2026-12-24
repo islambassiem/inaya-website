@@ -1,0 +1,134 @@
+
+html[data-preloader="a"] {
+    --pl-surface: var(--white);
+    --pl-ink: var(--ink);
+}
+
+html[data-preloader="b"] {
+    --pl-surface: var(--dark);
+    --pl-ink: var(--crest-fill);
+}
+
+html[data-preloader]:not([data-preloader-state])::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: var(--z-preloader);
+    background: var(--pl-surface);
+    animation: pl-failsafe 0.4s 6.5s both;
+}
+
+.preloader {
+    position: fixed;
+    inset: 0;
+    z-index: var(--z-preloader);
+    display: grid;
+    place-items: center;
+    background: var(--pl-surface);
+    animation: pl-failsafe 0.4s 6.5s both;
+}
+
+.preloader.is-open {
+    background: transparent;
+}
+
+@keyframes pl-failsafe {
+    to {
+        opacity: 0;
+        visibility: hidden;
+    }
+}
+
+.pl-stage {
+    position: relative;
+    display: grid;
+    justify-items: center;
+    gap: var(--space-6);
+}
+
+.pl-logo {
+    display: block;
+    inline-size: min(82vw, 540px);
+    block-size: auto;
+    overflow: visible;
+}
+
+.pl-logo :is(.lg-en, .lg-ar) {
+    fill: var(--pl-ink);
+}
+
+.pl-logo :is(.lg-crest, .lg-hand, .lg-en, .lg-en > path, .lg-ar),
+.pl-hole {
+    transform-box: fill-box;
+    transform-origin: 50% 50%;
+}
+
+.pl-contour {
+    fill: none;
+    stroke: var(--plate-navy);
+    stroke-width: 1.4;
+    stroke-linejoin: round;
+}
+
+.pl-nib {
+    fill: var(--light);
+}
+
+.pl-progress {
+    inline-size: min(40vw, 180px);
+    block-size: 1px;
+    background: var(--line-2);
+    overflow: hidden;
+}
+
+.pl-progress > span {
+    display: block;
+    block-size: 100%;
+    background: var(--sky);
+    transform: scaleX(0);
+    transform-origin: 100% 50%;
+}
+
+.pl-edge {
+    position: absolute;
+    inset-inline: 0;
+    inset-block-start: calc(100% - 1px);
+    display: block;
+    inline-size: 100%;
+    block-size: var(--edge);
+    fill: var(--pl-surface);
+}
+
+.preloader[data-variant="b"] :is(.lg-en, .lg-ar) {
+    clip-path: inset(0 0 0 100%);
+}
+
+.preloader[data-variant="b"] .lg-carve {
+    clip-path: inset(100% 0 0 0);
+}
+
+.preloader[data-variant="b"] .lg-hand {
+    opacity: 0;
+}
+
+.pl-glow {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(60vmin circle at 50% 50%, var(--dark-2), transparent);
+}
+
+.pl-aperture {
+    position: absolute;
+    inset: 0;
+    inline-size: 100%;
+    block-size: 100%;
+    overflow: visible;
+    fill: var(--pl-surface);
+}
+
+@media print {
+    html[data-preloader]::before,
+    .preloader {
+        display: none;
+    }
+}

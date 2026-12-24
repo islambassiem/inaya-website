@@ -1,0 +1,91 @@
+
+.facts-band {
+    padding: var(--space-6) var(--space-7);
+    background: var(--dark);
+    color: var(--white);
+    border-radius: var(--radius-lg);
+}
+
+.facts-band dl {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
+    margin: 0;
+}
+
+.facts-band .fact {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-1);
+    padding-block: var(--space-2);
+    padding-inline: var(--space-5);
+    background: none;
+    border: 0;
+    border-radius: 0;
+}
+
+.facts-band .fact:first-child {
+    padding-inline-start: 0;
+}
+
+.facts-band .fact + .fact {
+    border-inline-start: 1px solid var(--line-on-dark);
+}
+
+.facts-band .fact .num {
+    order: -1;
+    font-family: var(--ff-display);
+    font-weight: 700;
+    font-size: clamp(1.8rem, 3.4vw, 2.8rem);
+    line-height: 1.15;
+    color: var(--white);
+}
+
+.facts-band .fact dt,
+.facts-band .fact dd {
+    margin: 0;
+    color: var(--on-dark-82);
+    font-size: 0.95rem;
+    font-weight: 400;
+    line-height: 1.65;
+}
+
+@media (width <= 700px) {
+    .facts-band {
+        padding: var(--space-6) var(--space-5);
+    }
+
+    .facts-band .fact {
+        padding-inline: 0;
+        padding-block: var(--space-3);
+    }
+
+    .facts-band .fact + .fact {
+        border-inline-start: 0;
+        border-block-start: 1px solid var(--line-on-dark);
+    }
+}
+
+[data-tpl="inner"] .overview-split > .facts-band {
+    align-self: stretch;
+    display: grid;
+    align-content: center;
+    padding: var(--space-5) var(--space-6);
+}
+
+[data-tpl="inner"] .overview-split .facts-band .fact {
+    padding-inline: 0;
+    padding-block: var(--space-4);
+}
+
+[data-tpl="inner"] .overview-split .facts-band .fact + .fact {
+    border-inline-start: 0;
+    border-block-start: 1px solid var(--line-on-dark);
+}
+
+[data-tpl="inner"] .overview-split:has(> .facts-band) {
+    align-items: stretch;
+}
+
+[data-tpl="inner"] .overview-split .facts-band .fact .num {
+    font-size: clamp(1.6rem, 2.6vw, 2.2rem);
+}

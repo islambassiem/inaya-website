@@ -1,0 +1,27 @@
+{
+  "name": "inaya-medical-colleges-site",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Static Arabic (RTL) website for Inaya Medical Colleges (كليات العناية الطبية)",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node tools/build.mjs --env=production",
+    "build:staging": "node tools/build.mjs --env=staging",
+    "dev": "node tools/serve.mjs --watch",
+    "serve": "node tools/serve.mjs",
+    "lint": "html-validate \"dist/**/*.html\" && stylelint \"src/styles/**/*.css\" && node tools/checks/rtl-audit.mjs && node tools/checks/dir-parity.mjs",
+    "lang:parity": "node tools/checks/lang-parity.mjs --require=all"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.13.0",
+    "@playwright/test": "1.63.0",
+    "html-validate": "11.16.2",
+    "lighthouse": "13.5.0",
+    "prettier": "3.9.9",
+    "stylelint": "17.16.0",
+    "stylelint-config-standard": "40.0.0"
+  }
+}

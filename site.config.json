@@ -1,0 +1,38 @@
+{
+    "SITE_URL": "https://inaya.edu.sa",
+    "siteName": "كليات العناية الطبية",
+    "locale": "ar",
+    "dir": "rtl",
+    "features": {
+        "english": true
+    },
+    "variants": {
+        "apply": "c",
+        "faculty": "a"
+    },
+    "env": {
+        "default": "production",
+        "production": {
+            "noindex": false,
+            "robots": "allow"
+        },
+        "staging": {
+            "noindex": true,
+            "robots": "disallow"
+        }
+    },
+    "organization": {
+        "name": "كليات العناية الطبية",
+        "alternateName": "Inaya Medical Colleges",
+        "foundingDate": "2011",
+        "addressLocality": "الرياض",
+        "addressCountry": "SA",
+        "telephone": "920001103",
+        "email": "info@inaya.edu.sa",
+        "logo": "/assets/images/brand/logo-on-dark.png",
+        "sameAs": ["https://www.instagram.com/inayauniv/", "https://x.com/Inayacolleges"],
+        "en": {
+            "addressLocality": "Riyadh"
+        }
+    }
+}

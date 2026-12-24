@@ -1,0 +1,239 @@
+<!-- @layout -->
+
+<!-- prettier-ignore -->
+<main id="main-content" tabindex="-1">
+    <!-- @include partials/page-hero.html -->
+    <section class="section band-white" id="channels">
+        <div class="wrap">
+            <header class="sec-head">
+                <div class="t">
+                    <h2 id="channels-h">بيانات التواصل</h2>
+                </div>
+            </header>
+            <div class="contact-grid" data-stagger>
+                <article class="contact">
+                    <h3>الهاتف</h3>
+                    <a href="tel:920001103"
+                        ><span class="ci" aria-hidden="true"
+                            ><svg viewBox="0 0 24 24" fill="none"><use href="#i-phone" /></svg
+                        ></span>
+                        <span class="num" dir="ltr">920001103</span></a
+                    >
+                </article>
+                <article class="contact">
+                    <h3>البريد الإلكتروني</h3>
+                    <a href="mailto:info@inaya.edu.sa"
+                        ><span class="ci" aria-hidden="true"
+                            ><svg viewBox="0 0 24 24" fill="none"><use href="#i-mail" /></svg
+                        ></span>
+                        <span dir="ltr">info@inaya.edu.sa</span></a
+                    >
+                </article>
+                <article class="contact">
+                    <h3>Instagram</h3>
+                    <a href="https://www.instagram.com/inayauniv/" rel="noopener noreferrer"
+                        ><span class="ci" aria-hidden="true"
+                            ><svg viewBox="0 0 24 24" fill="none"><use href="#i-instagram" /></svg
+                        ></span>
+                        <span lang="en" dir="ltr">inayauniv</span>
+                        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" aria-hidden="true">
+                            <use href="#i-external" /></svg
+                        ><span class="sr-only">(موقع خارجي)</span></a
+                    >
+                </article>
+                <article class="contact">
+                    <h3>X</h3>
+                    <a href="https://x.com/Inayacolleges" rel="noopener noreferrer"
+                        ><span class="ci" aria-hidden="true"
+                            ><svg viewBox="0 0 24 24" fill="none"><use href="#i-x" /></svg
+                        ></span>
+                        <span lang="en" dir="ltr">Inayacolleges</span>
+                        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" aria-hidden="true">
+                            <use href="#i-external" /></svg
+                        ><span class="sr-only">(موقع خارجي)</span></a
+                    >
+                </article>
+                <article class="contact">
+                    <h3>TikTok</h3>
+                    <a href="https://www.tiktok.com/@inayamedicalcollege" rel="noopener noreferrer"
+                        ><span class="ci" aria-hidden="true"
+                            ><svg viewBox="0 0 24 24" fill="none"><use href="#i-tiktok" /></svg
+                        ></span>
+                        <span lang="en" dir="ltr">inayamedicalcollege</span>
+                        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" aria-hidden="true">
+                            <use href="#i-external" /></svg
+                        ><span class="sr-only">(موقع خارجي)</span></a
+                    >
+                </article>
+                <article class="contact" id="address">
+                    <h3>العنوان</h3>
+                    <p class="contact-line">
+                        <span class="ci" aria-hidden="true"
+                            ><svg viewBox="0 0 24 24" fill="none"><use href="#i-map-pin" /></svg
+                        ></span>
+                        <span>الرياض، المملكة العربية السعودية</span>
+                    </p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="section band-paper" id="enquiries" aria-labelledby="enquiries-h">
+        <div class="wrap">
+            <header class="sec-head">
+                <div class="t">
+                    <h2 id="enquiries-h">استفسارات</h2>
+                    <p>أرسل استفسارك وسيتواصل معك فريق الكليات.</p>
+                </div>
+            </header>
+            <noscript
+                ><p class="form-noscript">
+                    نموذج الاستفسارات يتطلب تفعيل JavaScript. يمكنك التواصل معنا على الرقم 920001103 أو عبر
+                    info@inaya.edu.sa.
+                </p></noscript
+            >
+            <form
+                class="enquiry"
+                id="enquiry-form"
+                novalidate
+                hidden
+                aria-labelledby="enquiries-h"
+                data-err-required="هذا الحقل مطلوب."
+                data-err-email="أدخل بريدًا إلكترونيًا صحيحًا."
+                data-err-mobile="أدخل رقم جوال سعوديًا صحيحًا مثل 05XXXXXXXX."
+                data-err-type="اختر نوع الاستفسار."
+                data-err-consent="يلزم الموافقة لإرسال الاستفسار."
+                data-busy="جارٍ الإرسال…"
+            >
+                <p class="form-summary" role="alert" tabindex="-1" hidden>يرجى تصحيح الحقول المظللة.</p>
+                <fieldset class="form-fields">
+                    <legend class="sr-only">استفسارات</legend>
+                    <div class="form-grid">
+                        <div class="field">
+                            <label for="eq-name">الاسم الكامل</label>
+                            <input
+                                id="eq-name"
+                                name="name"
+                                type="text"
+                                autocomplete="name"
+                                required
+                                aria-describedby="eq-name-err"
+                            />
+                            <p class="field-err" id="eq-name-err" hidden></p>
+                        </div>
+                        <div class="field">
+                            <label for="eq-email">البريد الإلكتروني</label>
+                            <input
+                                id="eq-email"
+                                name="email"
+                                type="email"
+                                autocomplete="email"
+                                dir="ltr"
+                                required
+                                aria-describedby="eq-email-err"
+                            />
+                            <p class="field-err" id="eq-email-err" hidden></p>
+                        </div>
+                        <div class="field">
+                            <label for="eq-mobile">رقم الجوال</label>
+                            <input
+                                id="eq-mobile"
+                                name="mobile"
+                                type="tel"
+                                inputmode="tel"
+                                autocomplete="tel"
+                                dir="ltr"
+                                placeholder="05XXXXXXXX"
+                                required
+                                aria-describedby="eq-mobile-err"
+                            />
+                            <p class="field-err" id="eq-mobile-err" hidden></p>
+                        </div>
+                        <div class="field">
+                            <label for="eq-type">نوع الاستفسار</label>
+                            <select id="eq-type" name="type" required aria-describedby="eq-type-err">
+                                <option value="">اختر نوع الاستفسار</option>
+                                <option value="admission">القبول والتسجيل</option>
+                                <option value="tuition">الرسوم الدراسية</option>
+                                <option value="academic">الشؤون الأكاديمية</option>
+                                <option value="other">أخرى</option>
+                            </select>
+                            <p class="field-err" id="eq-type-err" hidden></p>
+                        </div>
+                        <div class="field field-wide">
+                            <label for="eq-message">الرسالة</label>
+                            <textarea
+                                id="eq-message"
+                                name="message"
+                                rows="5"
+                                required
+                                aria-describedby="eq-message-err"
+                            ></textarea>
+                            <p class="field-err" id="eq-message-err" hidden></p>
+                        </div>
+                        <div class="field field-wide field-check">
+                            <input
+                                id="eq-consent"
+                                name="consent"
+                                type="checkbox"
+                                required
+                                aria-describedby="eq-consent-err"
+                            />
+                            <label for="eq-consent">أوافق على استخدام بياناتي للرد على استفساري فقط.</label>
+                            <p class="field-err" id="eq-consent-err" hidden></p>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary form-submit">إرسال الاستفسار</button>
+                </fieldset>
+                <div class="form-state form-ok" role="status" tabindex="-1" hidden>
+                    <h3>تم استلام استفسارك</h3>
+                    <p>
+                        شكرًا لتواصلك مع كليات العناية الطبية. سنرد عليك عبر البريد الإلكتروني أو الجوال في أقرب
+                        وقت.
+                    </p>
+                </div>
+                <div class="form-state form-fail" role="alert" tabindex="-1" hidden>
+                    <h3>تعذّر إرسال الاستفسار</h3>
+                    <p>حدث خطأ أثناء الإرسال. حاول مرة أخرى، أو تواصل معنا مباشرة:</p>
+                    <p class="form-fallback">
+                        <a href="tel:920001103"><span class="num" dir="ltr">920001103</span></a>
+                        ·
+                        <a href="mailto:info@inaya.edu.sa" dir="ltr">info@inaya.edu.sa</a>
+                    </p>
+                    <button type="button" class="btn btn-outline" data-retry>إعادة المحاولة</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <section class="section band-white" id="location" aria-labelledby="location-h">
+        <div class="wrap">
+            <header class="sec-head">
+                <div class="t">
+                    <h2 id="location-h">الموقع</h2>
+                    <p>الرياض، المملكة العربية السعودية</p>
+                </div>
+            </header>
+            <div class="map-frame">
+                <iframe
+                    src="https://www.google.com/maps/embed?origin=mfe&amp;pb=!1m3!2m1!1s24.8640988,46.5835763!6i16!3m1!1sar!5m1!1sar"
+                    title="خريطة موقع كليات العناية الطبية"
+                    loading="lazy"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"
+                    allowfullscreen
+                ></iframe>
+            </div>
+            <p class="map-open">
+                <a
+                    class="btn btn-outline"
+                    href="https://goo.gl/maps/quvFeKtxeBQfN3b48"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    ><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="#i-map-pin" /></svg>فتح
+                    في خرائط Google<span class="sr-only"> (موقع خارجي)</span></a
+                >
+            </p>
+        </div>
+    </section>
+</main>

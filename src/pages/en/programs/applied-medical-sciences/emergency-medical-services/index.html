@@ -1,0 +1,121 @@
+<!-- @layout -->
+
+<!-- prettier-ignore -->
+<main id="main-content" tabindex="-1">
+    <!-- @include partials/page-hero.html -->
+    <section class="section band-white" id="overview" aria-labelledby="overview-h">
+        <div class="wrap">
+            <header class="sec-head">
+                <div class="t">
+                    <h2 id="overview-h">Program Description</h2>
+                </div>
+            </header>
+            <div class="overview-split">
+                <div class="prose desc-card">
+                    <p>
+                        The program is one of the specialized programs that prepares qualified professionals in
+                        emergency medical services by developing the knowledge and skills needed to manage
+                        injuries, critical cases and health emergencies. It awards the bachelor's degree after
+                        completing the courses and the internship year, and offers qualification opportunities
+                        for graduates of health diplomas.
+                    </p>
+                </div>
+                <div class="program-aside">
+                    <aside class="quick-facts" id="study-plan" aria-labelledby="study-plan-h">
+                        <h3 id="study-plan-h">Study Plans</h3>
+                        <ul class="qf-list">
+                            <li class="qf-files">{{planFiles:prog-ems}}</li>
+                        </ul>
+                    </aside>
+                    <aside class="accred-box" id="accreditation" aria-labelledby="accreditation-h">
+                        <h3 id="accreditation-h">Accreditation</h3>
+                        <a class="qf-link" href="/en/about/accreditations/#ahpgs">
+                            <span class="qf-ico" aria-hidden="true"
+                                ><svg viewBox="0 0 24 24" fill="none"><use href="#i-shield-check" /></svg
+                            ></span>
+                            <span>AHPGS Program Accreditation</span>
+                            <span class="go" aria-hidden="true"
+                                ><svg viewBox="0 0 12 12" fill="none"><use href="#i-go" /></svg
+                            ></span>
+                        </a>
+                    </aside>
+                    <!-- @apply aside -->
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section band-paper" id="objectives" aria-labelledby="objectives-h">
+        <div class="wrap">
+            <header class="sec-head">
+                <div class="t">
+                    <h2 id="objectives-h">Program Objectives</h2>
+                </div>
+            </header>
+            <!-- @program-photo prog-ems -->
+            <ol class="obj-grid">
+                <li class="obj">
+                    <p>To develop emergency response skills.</p>
+                </li>
+                <li class="obj">
+                    <p>To strengthen practical and field training.</p>
+                </li>
+                <li class="obj">
+                    <p>To support the quality of critical care.</p>
+                </li>
+                <li class="obj">
+                    <p>To meet the needs of the health sector.</p>
+                </li>
+                <li class="obj">
+                    <p>
+                        To promote a culture of scientific research and increase the program's research
+                        contribution.
+                    </p>
+                </li>
+                <li class="obj">
+                    <p>
+                        To build effective strategic partnerships through communication and cooperation with
+                        various health institutions in the Kingdom of Saudi Arabia.
+                    </p>
+                </li>
+            </ol>
+        </div>
+    </section>
+    <section class="section band-white" id="team" aria-labelledby="faculty">
+        <div class="wrap">
+            <header class="sec-head">
+                <div class="t">
+                    <h2 id="faculty">Faculty</h2>
+                </div>
+            </header>
+            <!-- @coordinator prog-ems -->
+            <!-- @faculty prog-ems -->
+        </div>
+    </section>
+    <!-- @labs prog-ems -->
+    <!-- @apply band -->
+    <!-- @include partials/en/endings/program.html -->
+    <script type="application/ld+json" data-page-graph>
+        [
+            {
+                "@type": "EducationalOccupationalProgram",
+                "@id": "#program",
+                "name": "Emergency Medical Services",
+                "alternateName": ["Emergency Medical Services", "EMS"],
+                "provider": "#college",
+                "educationalCredentialAwarded": "Bachelor's Degree",
+                "offers": {
+                    "@type": "Offer",
+                    "name": "Academic Program per Semester",
+                    "price": 27500,
+                    "priceCurrency": "SAR"
+                }
+            },
+            {
+                "@type": "CollegeOrUniversity",
+                "@id": "#college",
+                "name": "College of Applied Medical Sciences",
+                "parentOrganization": "#org"
+            }
+        ]
+    </script>
+</main>

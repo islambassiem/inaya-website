@@ -1,0 +1,1165 @@
+<!-- @layout -->
+
+<!-- prettier-ignore -->
+<main id="main-content" tabindex="-1">
+    <section class="page-hero page-hero-compact" aria-labelledby="page-title">
+        <div class="wrap ph-inner">
+            <!-- @breadcrumbs -->
+            <p class="eyebrow on-dark" data-hero>وثائق داخلية — تُبنى في وضع staging فقط</p>
+            <h1 id="page-title" data-hero>مكتبة المكوّنات</h1>
+            <p class="ph-sub" data-hero>
+                كل مكوّن في حالاته: الافتراضية، والتركيز، والفتح، والفراغ، والمحتوى الطويل، والشاشة الصغيرة.
+            </p>
+        </div>
+    </section>
+
+    <section class="section" aria-label="مكوّنات الواجهة">
+        <div class="wrap doc">
+            <!-- @toc -->
+            <div class="doc-body">
+                <section class="sg-sec" id="sg-prose" aria-labelledby="sg-prose-h">
+                    <h2 id="sg-prose-h">C-04 · النثر (prose)</h2>
+                    <p class="sg-note">
+                        إيقاع الفقرات والقوائم والعناوين الفرعية؛ عرض السطر الأقصى 68ch كما في الخطة.
+                    </p>
+                    <div class="prose">
+                        <p>
+                            فقرة توضيحية قصيرة تعرض ارتفاع السطر المريح للنص العربي (1.85)، ومحاذاة البداية،
+                            وعرض السطر المحدود. تظهر حالة التركيز عند الانتقال بالمفاتيح إلى الرابط التالي:
+                            <a href="#sg-files-h">قائمة الملفات</a>.
+                        </p>
+                        <h3>عنوان فرعي داخل النثر</h3>
+                        <ul>
+                            <li>عنصر قائمة أول يحمل نقطة بلون السمة.</li>
+                            <li>عنصر قائمة ثانٍ يحافظ على اتجاه القراءة من اليمين.</li>
+                        </ul>
+                        <ol>
+                            <li>خطوة مرقّمة أولى.</li>
+                            <li>خطوة مرقّمة ثانية.</li>
+                        </ol>
+                        <blockquote>اقتباس قصير لإظهار الحد الجانبي المنطقي.</blockquote>
+                        <p>
+                            حالة المحتوى الطويل: نص متصل لعدة أسطر يوضح انسياب الفقرة وعدم تجاوز العرض المحدد،
+                            مع بقاء علامات الترقيم والأرقام في مواضعها الصحيحة داخل الاتجاه من اليمين إلى
+                            اليسار. تعاد هذه الفقرة لتمثيل نص أطول في الاختبار البصري والطباعة. تعاد هذه الفقرة
+                            لتمثيل نص أطول في الاختبار البصري والطباعة. تعاد هذه الفقرة لتمثيل نص أطول في
+                            الاختبار البصري والطباعة.
+                        </p>
+                    </div>
+                </section>
+
+                <section class="sg-sec" id="sg-facts" aria-labelledby="sg-facts-h">
+                    <h2 id="sg-facts-h">C-05 · حقائق أساسية (facts)</h2>
+                    <dl class="facts">
+                        <div class="fact">
+                            <span class="fact-ico" aria-hidden="true"
+                                ><svg viewBox="0 0 24 24" fill="none"><use href="#i-portal" /></svg
+                            ></span>
+                            <dt>الدرجة</dt>
+                            <dd>بكالوريوس</dd>
+                        </div>
+                        <div class="fact">
+                            <span class="fact-ico" aria-hidden="true"
+                                ><svg viewBox="0 0 24 24" fill="none"><use href="#i-calendar" /></svg
+                            ></span>
+                            <dt>المدة</dt>
+                            <dd>أربع سنوات دراسية إضافة إلى سنة الامتياز</dd>
+                        </div>
+                        <div class="fact">
+                            <span class="fact-ico" aria-hidden="true"
+                                ><svg viewBox="0 0 24 24" fill="none"><use href="#i-check" /></svg
+                            ></span>
+                            <dt>لغة الدراسة</dt>
+                            <dd>الإنجليزية</dd>
+                        </div>
+                        <div class="fact">
+                            <span class="fact-ico" aria-hidden="true"
+                                ><svg viewBox="0 0 24 24" fill="none"><use href="#i-mail" /></svg
+                            ></span>
+                            <dt>حالة المحتوى الطويل</dt>
+                            <dd>
+                                قيمة طويلة لاختبار التفاف النص داخل البطاقة مع بقاء الأيقونة في مكانها، وتبقى
+                                المسافة بين السطر والسطر مريحة للقراءة.
+                            </dd>
+                        </div>
+                    </dl>
+                </section>
+
+                <section class="sg-sec" id="sg-toc" aria-labelledby="sg-toc-h">
+                    <h2 id="sg-toc-h">C-06 · فهرس الصفحة (toc)</h2>
+                    <p class="sg-note">
+                        النسخة الحيّة أعلى الصفحة: لاصقة على الشاشات ≥ 1081px، وتصبح تفاصيل «في هذه الصفحة» أسفل
+                        ذلك. يضيف scroll-spy السمة aria-current="location" للرابط في القسم المعروض.
+                    </p>
+                    <div class="sg-static sg-split">
+                        <nav class="toc" aria-label="نموذج ثابت للفهرس">
+                            <details class="toc-box" open>
+                                <summary>في هذه الصفحة</summary>
+                                <ol>
+                                    <li>
+                                        <a href="#sg-facts-h" aria-current="location">C-05 · حقائق أساسية</a>
+                                    </li>
+                                    <li><a href="#sg-toc-h">C-06 · فهرس الصفحة</a></li>
+                                </ol>
+                            </details>
+                        </nav>
+                        <div class="notice notice-info" role="note">
+                            <span class="notice-ico" aria-hidden="true"
+                                ><svg viewBox="0 0 24 24" fill="none"><use href="#i-check" /></svg
+                            ></span>
+                            <p>حالة الفتح: التفاصيل مفتوحة افتراضيًا لتعمل دون JavaScript.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="sg-sec" id="sg-table" aria-labelledby="sg-table-h">
+                    <h2 id="sg-table-h">C-08 · الجداول (table)</h2>
+                    <p class="sg-note">
+                        منطقة تمرير موسومة وقابلة للتركيز، ترويسة نطاق، أول عمود لاصق، وصفوف متناوبة.
+                    </p>
+                    <div class="table-scroll" role="region" aria-label="نموذج جدول قابل للتمرير" tabindex="0">
+                        <table class="table">
+                            <caption>
+                                جدول توضيحي — بيانات تجريبية لاختبار التمرير والصفوف المتناوبة
+                            </caption>
+                            <thead>
+                                <tr>
+                                    <th scope="col">البرنامج</th>
+                                    <th scope="col">الدرجة</th>
+                                    <th scope="col">المدة</th>
+                                    <th scope="col">الرسوم لكل فصل</th>
+                                    <th scope="col">ملاحظات</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <th scope="row">برنامج ألف</th>
+                                    <td>بكالوريوس</td>
+                                    <td>٤ سنوات + امتياز</td>
+                                    <td>27,500 ر.س</td>
+                                    <td>قيمة طويلة لاختبار التمرير والتفاف النص داخل الخلية.</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">برنامج باء</th>
+                                    <td>بكالوريوس</td>
+                                    <td>٤ سنوات + امتياز</td>
+                                    <td>27,500 ر.س</td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">برنامج جيم</th>
+                                    <td>بكالوريوس</td>
+                                    <td>٤ سنوات</td>
+                                    <td>20,000 ر.س</td>
+                                    <td>—</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p class="sg-note">حالة الشاشة الصغيرة: الجدول القابل للتكديس يُعاد إلى بطاقات موسومة.</p>
+                    <div class="table-scroll" role="region" aria-label="نموذج جدول متكدس" tabindex="0">
+                        <table class="table table-stack">
+                            <caption class="sr-only">
+                                نموذج جدول متكدس — بيانات تجريبية
+                            </caption>
+                            <thead>
+                                <tr>
+                                    <th scope="col">البند</th>
+                                    <th scope="col">القيمة</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <th scope="row">الرسوم</th>
+                                    <td data-label="التفصيل">27,500 ر.س لكل فصل دراسي</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">الدفعة الأولى</th>
+                                    <td data-label="التفصيل">تُسدد قبل بداية الفصل</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <section class="sg-sec" id="sg-files" aria-labelledby="sg-files-h">
+                    <h2 id="sg-files-h">C-09 · قائمة الملفات (files)</h2>
+                    <ul class="files">
+                        <li>
+                            <a class="file" href="/_styleguide/sample.pdf"
+                                ><span class="file-ico" aria-hidden="true"
+                                    ><svg viewBox="0 0 24 24" fill="none"><use href="#i-pdf" /></svg
+                                ></span>
+                                <span>تحميل عربي <small>PDF · عربي · 1 ك.ب</small></span>
+                                <span class="go go-dl" aria-hidden="true"
+                                    ><svg viewBox="0 0 24 24" fill="none"><use href="#i-download" /></svg
+                                ></span>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="file" href="/_styleguide/sample-en.pdf" hreflang="en"
+                                ><span class="file-ico" aria-hidden="true"
+                                    ><svg viewBox="0 0 24 24" fill="none"><use href="#i-pdf" /></svg
+                                ></span>
+                                <span>English <small>PDF · English · 1 KB</small></span>
+                                <span class="go go-dl" aria-hidden="true"
+                                    ><svg viewBox="0 0 24 24" fill="none"><use href="#i-download" /></svg
+                                ></span>
+                            </a>
+                        </li>
+                    </ul>
+                    <p class="files-empty">حالة الفراغ: لا توجد ملفات متاحة بعد.</p>
+                </section>
+
+                <section class="sg-sec" id="sg-steps" aria-labelledby="sg-steps-h">
+                    <h2 id="sg-steps-h">C-10 · الخطوات (steps)</h2>
+                    <p class="sg-note">ست خطوات → ٣×٢ → مسار رأسي يعيد استخدام سكة القوائم.</p>
+                    <ol class="steps" data-stagger>
+                        <li class="step">
+                            <span class="step-n num" aria-hidden="true">01</span>
+                            <svg class="step-ico" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <use href="#i-portal" />
+                            </svg>
+                            <p>التقديم عبر البوابة الإلكترونية.</p>
+                        </li>
+                        <li class="step">
+                            <span class="step-n num" aria-hidden="true">02</span>
+                            <svg class="step-ico" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <use href="#i-pdf" />
+                            </svg>
+                            <p>رفع المستندات المطلوبة.</p>
+                        </li>
+                        <li class="step">
+                            <span class="step-n num" aria-hidden="true">03</span>
+                            <svg class="step-ico" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <use href="#i-check" />
+                            </svg>
+                            <p>مراجعة الطلب والموافقة.</p>
+                        </li>
+                        <li class="step">
+                            <span class="step-n num" aria-hidden="true">04</span>
+                            <svg class="step-ico" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <use href="#i-copy" />
+                            </svg>
+                            <p>سداد الرسوم الدراسية.</p>
+                        </li>
+                        <li class="step">
+                            <span class="step-n num" aria-hidden="true">05</span>
+                            <svg class="step-ico" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <use href="#i-calendar" />
+                            </svg>
+                            <p>تأكيد التسجيل في المقررات.</p>
+                        </li>
+                        <li class="step">
+                            <span class="step-n num" aria-hidden="true">06</span>
+                            <svg class="step-ico" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <use href="#i-check" />
+                            </svg>
+                            <p>بدء الدراسة واستلام الجدول.</p>
+                        </li>
+                    </ol>
+                </section>
+
+                <section class="sg-sec" id="sg-bank" aria-labelledby="sg-bank-h">
+                    <h2 id="sg-bank-h">C-11 · بطاقة بنكية (bank)</h2>
+                    <p class="sg-note">قيمة توضيحية؛ النسخ ينزع المسافات ويعلن النتيجة عبر aria-live.</p>
+                    <article class="bank">
+                        <h3>مثال توضيحي — بطاقة بنكية</h3>
+                        <dl>
+                            <dt>رقم الحساب</dt>
+                            <dd class="num" dir="ltr">2091642819950</dd>
+                            <dt>الآيبان</dt>
+                            <dd class="num" dir="ltr">SA1520000002091642819950</dd>
+                        </dl>
+                        <button class="btn btn-outline" type="button" data-copy="SA1520000002091642819950">
+                            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="#i-copy" /></svg>
+                            <span data-copy-label>نسخ رقم الآيبان</span>
+                        </button>
+                        <p class="sr-only" aria-live="polite" data-copy-status></p>
+                    </article>
+                </section>
+
+                <section class="sg-sec" id="sg-gallery" aria-labelledby="sg-gallery-h">
+                    <h2 id="sg-gallery-h">C-12 · المعرض وعارض الشهادات (gallery)</h2>
+                    <p class="sg-note">
+                        الارتباطات تعمل دون JavaScript؛ وعند توفرها تُفتح في نافذة حوار أصلية مع السابق والتالي
+                        والإغلاق، ويعود التركيز إلى الرابط بعد الإغلاق.
+                    </p>
+                    <div class="gallery">
+                        <figure class="cert-wide">
+                            <a class="cert" href="/assets/images/home/campus-exterior.jpg">
+                                <img
+                                    src="/assets/images/home/campus-exterior.jpg"
+                                    width="1536"
+                                    height="1024"
+                                    alt="نموذج صورة شهادة — مبنى الكليات"
+                                    loading="lazy"
+                                    decoding="async"
+                                />
+                            </a>
+                            <figcaption>جهة الاعتماد — نموذج توضيحي أول</figcaption>
+                        </figure>
+                        <figure>
+                            <a class="cert" href="/assets/images/home/lab-interior.jpg">
+                                <img
+                                    src="/assets/images/home/lab-interior.jpg"
+                                    width="896"
+                                    height="1280"
+                                    alt="نموذج صورة شهادة — مختبر"
+                                    loading="lazy"
+                                    decoding="async"
+                                />
+                            </a>
+                            <figcaption>
+                                جهة الاعتماد — نموذج توضيحي ثانٍ بنص طويل لاختبار التفاف التسمية
+                            </figcaption>
+                        </figure>
+                        <figure class="cert-wide">
+                            <a class="cert" href="/assets/images/home/students.jpg">
+                                <img
+                                    src="/assets/images/home/students.jpg"
+                                    width="1280"
+                                    height="714"
+                                    alt="نموذج صورة شهادة — طلاب"
+                                    loading="lazy"
+                                    decoding="async"
+                                />
+                            </a>
+                            <figcaption>جهة الاعتماد — نموذج توضيحي ثالث</figcaption>
+                        </figure>
+                    </div>
+                </section>
+
+                <section class="sg-sec" id="sg-profile" aria-labelledby="sg-profile-h">
+                    <h2 id="sg-profile-h">C-13 · ملف القيادة (profile)</h2>
+                    <div class="profile">
+                        <div class="profile-media">
+                            <img
+                                src="/assets/images/home/students.jpg"
+                                width="1280"
+                                height="714"
+                                alt="صورة توضيحية لملف قيادي"
+                                loading="lazy"
+                                decoding="async"
+                            />
+                        </div>
+                        <div>
+                            <span class="eyebrow">المسمى الوظيفي</span>
+                            <h3>الاسم في ملف القيادة</h3>
+                            <div class="prose">
+                                <p>كلمة توضيحية قصيرة تعرض النص داخل المكوّن مع إيقاع النثر المشترك.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="profile profile-reverse">
+                        <div class="profile-media">
+                            <img
+                                src="/assets/images/home/lab-interior.jpg"
+                                width="896"
+                                height="1280"
+                                alt="صورة توضيحية ثانية لملف قيادي"
+                                loading="lazy"
+                                decoding="async"
+                            />
+                        </div>
+                        <div>
+                            <span class="eyebrow">المسمى الوظيفي</span>
+                            <h3>الترتيب المعكوس</h3>
+                            <div class="prose">
+                                <p>تبديل جهة الصورة دون خصائص فيزيائية، عبر ترتيب العناصر فقط.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="sg-sec" id="sg-notice" aria-labelledby="sg-notice-h">
+                    <h2 id="sg-notice-h">C-14 · الملاحظات (notice)</h2>
+                    <div class="sg-split">
+                        <aside class="notice" role="note">
+                            <span class="notice-ico" aria-hidden="true"
+                                ><svg viewBox="0 0 24 24" fill="none"><use href="#i-check" /></svg
+                            ></span>
+                            <p>ملاحظة افتراضية قصيرة.</p>
+                        </aside>
+                        <aside class="notice notice-info" role="note">
+                            <span class="notice-ico" aria-hidden="true"
+                                ><svg viewBox="0 0 24 24" fill="none"><use href="#i-mail" /></svg
+                            ></span>
+                            <p>تتطلب هذه الخدمة تسجيل الدخول.</p>
+                        </aside>
+                        <aside class="notice notice-warn" role="note">
+                            <span class="notice-ico" aria-hidden="true"
+                                ><svg viewBox="0 0 24 24" fill="none"><use href="#i-pdf" /></svg
+                            ></span>
+                            <p>لا يوجد خطة دراسية</p>
+                        </aside>
+                    </div>
+                </section>
+
+                <section class="sg-sec" id="sg-contact" aria-labelledby="sg-contact-h">
+                    <h2 id="sg-contact-h">C-15 · بطاقات التواصل (contact)</h2>
+                    <div class="contact-grid">
+                        <article class="contact">
+                            <h3>الهاتف</h3>
+                            <a href="tel:920001103"
+                                ><span class="ci" aria-hidden="true"
+                                    ><svg viewBox="0 0 24 24" fill="none"><use href="#i-phone" /></svg
+                                ></span>
+                                <span class="num" dir="ltr">920001103</span></a
+                            >
+                        </article>
+                        <article class="contact">
+                            <h3>البريد الإلكتروني</h3>
+                            <a href="mailto:info@inaya.edu.sa"
+                                ><span class="ci" aria-hidden="true"
+                                    ><svg viewBox="0 0 24 24" fill="none"><use href="#i-mail" /></svg
+                                ></span>
+                                <span dir="ltr">info@inaya.edu.sa</span></a
+                            >
+                        </article>
+                        <article class="contact">
+                            <h3>حساب خارجي</h3>
+                            <a href="https://www.instagram.com/inayauniv/" rel="noopener noreferrer"
+                                ><span class="ci" aria-hidden="true"
+                                    ><svg viewBox="0 0 24 24" fill="none"><use href="#i-instagram" /></svg
+                                ></span>
+                                <span>Instagram</span>
+                                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                    <use href="#i-external" /></svg
+                                ><span class="sr-only">(موقع خارجي)</span></a
+                            >
+                        </article>
+                    </div>
+                </section>
+
+                <section class="sg-sec" id="sg-siblings" aria-labelledby="sg-siblings-h">
+                    <h2 id="sg-siblings-h">C-16 · التنقل بين الشقيقات (siblings)</h2>
+                    <p class="sg-note">
+                        الشكل أدناه ثابت للعرض؛ والتوجيه <code>@siblings</code> يولّد المثل نفسه من السجل على
+                        <a href="/_styleguide/demo/program-a/">صفحات العرض التجريبية</a> ويوسم الصفحة الحالية.
+                    </p>
+                    <nav class="siblings" aria-label="برامج الكلية">
+                        <ul class="link-cards">
+                            <li>
+                                <a class="link-card" href="/_styleguide/demo/program-a/"
+                                    ><h3>برنامج ألف</h3>
+                                    <p>ملخّص تجريبي للبطاقة الأولى.</p>
+                                    <span class="go" aria-hidden="true"
+                                        ><svg viewBox="0 0 12 12" fill="none"><use href="#i-go" /></svg
+                                    ></span>
+                                </a>
+                            </li>
+                            <li>
+                                <div class="link-card is-current" aria-current="page">
+                                    <h3>برنامج باء</h3>
+                                    <p>الصفحة الحالية موسومة بسمة aria-current.</p>
+                                    <span class="go" aria-hidden="true"
+                                        ><svg viewBox="0 0 12 12" fill="none"><use href="#i-go" /></svg
+                                    ></span>
+                                </div>
+                            </li>
+                        </ul>
+                    </nav>
+                </section>
+
+                <section class="sg-sec" id="sg-children" aria-labelledby="sg-children-h">
+                    <h2 id="sg-children-h">C-17 · بطاقات الأبناء (link-cards)</h2>
+                    <p class="sg-note">
+                        التوجيه <code>@children</code> يبني هذه البطاقات من عنوان كل صفحة وملخصها:
+                        <a href="/_styleguide/demo/">العرض الحيّ</a>.
+                    </p>
+                    <ul class="link-cards">
+                        <li>
+                            <a class="link-card" href="/_styleguide/demo/program-a/"
+                                ><h3>برنامج ألف</h3>
+                                <p>برنامج تجريبي أول يستعرض التنقل بين الشقيقات وفهرس أقسام الصفحة.</p>
+                                <span class="go" aria-hidden="true"
+                                    ><svg viewBox="0 0 12 12" fill="none"><use href="#i-go" /></svg
+                                ></span>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="link-card" href="/_styleguide/demo/program-b/"
+                                ><h3>برنامج باء</h3>
+                                <p>برنامج تجريبي ثانٍ يظهر في قائمة الشقيقات مع وسم الصفحة الحالية.</p>
+                                <span class="go" aria-hidden="true"
+                                    ><svg viewBox="0 0 12 12" fill="none"><use href="#i-go" /></svg
+                                ></span>
+                            </a>
+                        </li>
+                    </ul>
+                </section>
+
+                <section class="sg-sec" id="sg-calendar" aria-labelledby="sg-calendar-h">
+                    <h2 id="sg-calendar-h">C-18 · التقويم (calendar)</h2>
+                    <div class="table-scroll" role="region" aria-label="نموذج جدول التقويم" tabindex="0">
+                        <table class="table">
+                            <caption>
+                                جدول توضيحي — تواريخ ميلادية بوسم time، وهجري كما يرد في المصدر
+                            </caption>
+                            <thead>
+                                <tr>
+                                    <th scope="col">الحدث</th>
+                                    <th scope="col">من</th>
+                                    <th scope="col">إلى</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <th scope="row">بداية الفصل الأول</th>
+                                    <td>
+                                        <time datetime="2026-08-30">30 أغسطس 2026</time>
+                                        <span class="hijri">17 ربيع الأول 1448هـ (مثال)</span>
+                                    </td>
+                                    <td>—</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">الاختبارات النهائية</th>
+                                    <td><time datetime="2026-12-13">13 ديسمبر 2026</time></td>
+                                    <td><time datetime="2026-12-24">24 ديسمبر 2026</time></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <section class="sg-sec" id="sg-external" aria-labelledby="sg-external-h">
+                    <h2 id="sg-external-h">C-19 · مؤشر الرابط الخارجي (external)</h2>
+                    <p class="sg-note">
+                        رابطان خارجيان بالشكلين المستخدمين في الموقع: أيقونة مع نص بديل
+                        <span lang="en">sr-only</span> عند فتح الرابط في نفس النافذة (الشكل المعتمد في الرأس
+                        والتذييل)، والنص البديل وحده كما في بطاقات التواصل.
+                    </p>
+                    <p>
+                        <a
+                            class="ext-demo"
+                            href="https://www.instagram.com/inayauniv/"
+                            rel="noopener noreferrer"
+                            >Instagram
+                            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <use href="#i-external" /></svg
+                            ><span class="sr-only">(موقع خارجي)</span></a
+                        >
+                    </p>
+                </section>
+
+                <section class="sg-sec" id="sg-notfound" aria-labelledby="sg-notfound-h">
+                    <h2 id="sg-notfound-h">C-20 · صفحة 404</h2>
+                    <p class="sg-note">
+                        مكوّن جاهز في <a href="/404.html">صفحة 404</a> (خارج الإنتاج غير مضمن في الأدلة).
+                    </p>
+                </section>
+
+                <section class="sg-sec" id="sg-statement" aria-labelledby="sg-statement-h">
+                    <h2 id="sg-statement-h">C-21 · بطاقة التصريح (statement)</h2>
+                    <p class="sg-note">
+                        نص قصير مهم بحجم قراءة كبير: نسخة كحلية مع شبح الشعار عند نهاية السطر، ونسخة ورقية بشريط
+                        ٤ بكسل على بداية السطر.
+                    </p>
+                    <div class="sg-split">
+                        <div class="statement statement-navy">
+                            <p>جملة قصيرة ومؤكدة في بطاقة كحلية.</p>
+                        </div>
+                        <div class="statement statement-paper">
+                            <p>فقرة أولى توضح الحالة الورقية مع شريط السمة على جهة البداية.</p>
+                            <p>فقرة ثانية لاختبار المسافة بين الفقرات داخل البطاقة نفسها.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="sg-sec" id="sg-obj" aria-labelledby="sg-obj-h">
+                    <h2 id="sg-obj-h">C-22 · شبكة الأهداف (obj-grid)</h2>
+                    <p class="sg-note">
+                        بطاقات الأهداف بلا أرقام (مجموعة لا تسلسل): شريط لون قصير أعلى البطاقة، وحدّ رفيع، وسطح
+                        مسطّح في السكون. عند التحويم يميل السطح إلى لون فاتح ويتحول الشريط إلى الأزرق.
+                    </p>
+                    <ol class="obj-grid">
+                        <li class="obj">
+                            <b>هدف أول</b>
+                            <p>وصف قصير للهدف الأول.</p>
+                        </li>
+                        <li class="obj">
+                            <b>هدف ثانٍ</b>
+                            <p>وصف أطول قليلًا للهدف الثاني لاختبار التفاف الأسطر داخل البطاقة.</p>
+                        </li>
+                        <li class="obj">
+                            <b>هدف ثالث</b>
+                            <p>وصف قصير.</p>
+                        </li>
+                        <li class="obj">
+                            <b>هدف رابع</b>
+                            <p>وصف قصير للهدف الرابع.</p>
+                        </li>
+                    </ol>
+                </section>
+
+                <section class="sg-sec" id="sg-tiles" aria-labelledby="sg-tiles-h">
+                    <h2 id="sg-tiles-h">C-23 · شبكة البلاطات (tiles)</h2>
+                    <p class="sg-note">
+                        رقاقة أيقونة ٤٨ بكسل مع وسم بارز؛ السطح يتبع الشريط — ورقي على الأبيض وأبيض على الورقي —
+                        والبلاطة الرابطة تلف البطاقة كاملة مع رقاقة .go.
+                    </p>
+                    <div class="band-white">
+                        <ul class="tile-grid">
+                            <li class="tile">
+                                <span class="tile-ico" aria-hidden="true"
+                                    ><svg viewBox="0 0 24 24" fill="none"><use href="#i-microscope" /></svg
+                                ></span>
+                                <b>مهمة أولى</b>
+                            </li>
+                            <li class="tile">
+                                <span class="tile-ico" aria-hidden="true"
+                                    ><svg viewBox="0 0 24 24" fill="none"><use href="#i-flask" /></svg
+                                ></span>
+                                <b>مهمة ثانية بعنوان أطول قليلًا</b>
+                            </li>
+                            <li class="tile">
+                                <span class="tile-ico" aria-hidden="true"
+                                    ><svg viewBox="0 0 24 24" fill="none"><use href="#i-users" /></svg
+                                ></span>
+                                <b>مهمة ثالثة</b>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="band-paper">
+                        <ul class="tile-grid">
+                            <li>
+                                <a class="tile tile--link" href="/_styleguide/demo/program-a/">
+                                    <span class="tile-ico" aria-hidden="true"
+                                        ><svg viewBox="0 0 24 24" fill="none"><use href="#i-book-open" /></svg
+                                    ></span>
+                                    <b>بلاطة رابط</b>
+                                    <span class="go" aria-hidden="true"
+                                        ><svg viewBox="0 0 12 12" fill="none"><use href="#i-go" /></svg
+                                    ></span>
+                                </a>
+                            </li>
+                            <li>
+                                <a class="tile tile--link" href="/_styleguide/demo/program-b/">
+                                    <span class="tile-ico" aria-hidden="true"
+                                        ><svg viewBox="0 0 24 24" fill="none">
+                                            <use href="#i-clipboard-check" /></svg
+                                    ></span>
+                                    <b>بلاطة رابط ثانية</b>
+                                    <span class="go" aria-hidden="true"
+                                        ><svg viewBox="0 0 12 12" fill="none"><use href="#i-go" /></svg
+                                    ></span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+
+                <section class="sg-sec" id="sg-facts-band" aria-labelledby="sg-facts-band-h">
+                    <h2 id="sg-facts-band-h">C-24 · شريط الحقائق (facts-band)</h2>
+                    <p class="sg-note">
+                        شريط كحلي مستدير من ٢ إلى ٤ عناصر: القيمة كبيرة بيضاء (.num) والوسم بلون --on-dark-82،
+                        والفواصل بخط --line-on-dark.
+                    </p>
+                    <div class="stack">
+                        <div class="facts-band">
+                            <dl>
+                                <div class="fact">
+                                    <dt>سنة التأسيس</dt>
+                                    <dd class="num">2011</dd>
+                                </div>
+                                <div class="fact">
+                                    <dt>المقر</dt>
+                                    <dd class="num">الرياض</dd>
+                                </div>
+                            </dl>
+                        </div>
+                        <div class="facts-band">
+                            <dl>
+                                <div class="fact">
+                                    <dt>الحد الأدنى للمعدل التراكمي</dt>
+                                    <dd class="num">2.75</dd>
+                                </div>
+                                <div class="fact">
+                                    <dt>آيلتس</dt>
+                                    <dd class="num">5.5</dd>
+                                </div>
+                                <div class="fact">
+                                    <dt>توفل iBT</dt>
+                                    <dd class="num">55</dd>
+                                </div>
+                                <div class="fact">
+                                    <dt>ستيب</dt>
+                                    <dd class="num">70</dd>
+                                </div>
+                            </dl>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="sg-sec" id="sg-feature-split" aria-labelledby="sg-feature-split-h">
+                    <h2 id="sg-feature-split-h">C-25 · الانقسام البارز (feature-split)</h2>
+                    <p class="sg-note">
+                        نمط about-grid في الرئيسية معمّمًا: صورة وبطاقة محتوى متداخلة معها، ونسخة معكوسة، وعمود
+                        واحد ≤ ١٠٨٠ بكسل.
+                    </p>
+                    <div class="stack">
+                        <div class="feature-split">
+                            <div class="fs-media">
+                                <img
+                                    src="/assets/images/home/students.jpg"
+                                    width="1280"
+                                    height="714"
+                                    alt="نموذج صورة للانقسام البارز"
+                                    loading="lazy"
+                                    decoding="async"
+                                />
+                            </div>
+                            <div class="fs-card">
+                                <h3>بطاقة المحتوى</h3>
+                                <p>فقرة قصيرة تشرح المحتوى المتداخل مع الصورة.</p>
+                            </div>
+                        </div>
+                        <div class="feature-split feature-split-reverse">
+                            <div class="fs-media">
+                                <img
+                                    src="/assets/images/home/campus-exterior.jpg"
+                                    width="1536"
+                                    height="1024"
+                                    alt="نموذج صورة للانقسام المعكوس"
+                                    loading="lazy"
+                                    decoding="async"
+                                />
+                            </div>
+                            <div class="fs-card">
+                                <h3>الترتيب المعكوس</h3>
+                                <p>تبديل جهة الصورة والبطاقة دون خصائص فيزيائية.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="sg-sec" id="sg-quick-links" aria-labelledby="sg-quick-links-h">
+                    <h2 id="sg-quick-links-h">C-26 · الروابط السريعة (quick-links)</h2>
+                    <p class="sg-note">
+                        ثلاث بطاقات مدمجة: عنوان بارز وسطر وصفي ورقاقة .go؛ ثلاثة أعمدة ≥ ٨٢٠ بكسل وعمود واحد
+                        دون ذلك.
+                    </p>
+                    <ul class="quick-links">
+                        <li>
+                            <a class="quick-link" href="/about/">
+                                <b>الرؤية والرسالة</b>
+                                <small>هويتنا وتوجهاتنا الأكاديمية</small>
+                                <span class="go" aria-hidden="true"
+                                    ><svg viewBox="0 0 12 12" fill="none"><use href="#i-go" /></svg
+                                ></span>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="quick-link" href="/about/accreditations/">
+                                <b>الاعتمادات الرسمية</b>
+                                <small>الجودة والاعتماد الأكاديمي</small>
+                                <span class="go" aria-hidden="true"
+                                    ><svg viewBox="0 0 12 12" fill="none"><use href="#i-go" /></svg
+                                ></span>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="quick-link" href="/about/leadership/">
+                                <b>الإدارة</b>
+                                <small>القيادة والهيكل التنظيمي</small>
+                                <span class="go" aria-hidden="true"
+                                    ><svg viewBox="0 0 12 12" fill="none"><use href="#i-go" /></svg
+                                ></span>
+                            </a>
+                        </li>
+                    </ul>
+                </section>
+
+                <section class="sg-sec" id="sg-next-steps" aria-labelledby="sg-next-steps-h">
+                    <h2 id="sg-next-steps-h">C-27 · الخطوات التالية (next-steps)</h2>
+                    <p class="sg-note">
+                        النهاية الخاصة بكل صفحة بدل الدعوة العامة: قسم بشريط ورقي ورأس .sec-head ومن ٢ إلى ٤
+                        بطاقات خطوة. الملخص مقصوص عند سطرين بصريًا، والنص الكامل يبقى في DOM. هذا القسم للعرض في
+                        staging فقط.
+                    </p>
+                    <section class="section band-paper next-steps" data-ending="demo">
+                        <div class="sec-head">
+                            <div class="t">
+                                <h3>خطواتك التالية</h3>
+                            </div>
+                        </div>
+                        <ul class="steps-row">
+                            <li>
+                                <a class="step-card" href="/academic-affairs/admission/">
+                                    <span class="sc-ico" aria-hidden="true"
+                                        ><svg viewBox="0 0 24 24" fill="none">
+                                            <use href="#i-clipboard-check" /></svg
+                                    ></span>
+                                    <b>القبول والتسجيل</b>
+                                    <p>
+                                        ملخص طويل لاختبار القص عند سطرين مع بقاء النص الكامل داخل الصفحة لمحركات
+                                        البحث وقارئات الشاشة، ثم يظهر القص البصري هنا.
+                                    </p>
+                                    <span class="go" aria-hidden="true"
+                                        ><svg viewBox="0 0 12 12" fill="none"><use href="#i-go" /></svg
+                                    ></span>
+                                </a>
+                            </li>
+                            <li>
+                                <a class="step-card" href="/academic-affairs/tuition/">
+                                    <span class="sc-ico" aria-hidden="true"
+                                        ><svg viewBox="0 0 24 24" fill="none"><use href="#i-credit-card" /></svg
+                                    ></span>
+                                    <b>الرسوم الدراسية</b>
+                                    <span class="go" aria-hidden="true"
+                                        ><svg viewBox="0 0 12 12" fill="none"><use href="#i-go" /></svg
+                                    ></span>
+                                </a>
+                            </li>
+                            <li>
+                                <a class="step-card" href="/programs/study-plans/">
+                                    <span class="sc-ico" aria-hidden="true"
+                                        ><svg viewBox="0 0 24 24" fill="none"><use href="#i-file-text" /></svg
+                                    ></span>
+                                    <b>الخطط الدراسية</b>
+                                    <p>ملخص قصير.</p>
+                                    <span class="go" aria-hidden="true"
+                                        ><svg viewBox="0 0 12 12" fill="none"><use href="#i-go" /></svg
+                                    ></span>
+                                </a>
+                            </li>
+                            <li>
+                                <a class="step-card" href="/academic-affairs/academic-calendar/">
+                                    <span class="sc-ico" aria-hidden="true"
+                                        ><svg viewBox="0 0 24 24" fill="none">
+                                            <use href="#i-calendar-star" /></svg
+                                    ></span>
+                                    <b>التقويم الأكاديمي</b>
+                                    <span class="go" aria-hidden="true"
+                                        ><svg viewBox="0 0 12 12" fill="none"><use href="#i-go" /></svg
+                                    ></span>
+                                </a>
+                            </li>
+                        </ul>
+                    </section>
+                </section>
+
+                <section class="sg-sec" id="sg-portal-banner" aria-labelledby="sg-portal-banner-h">
+                    <h2 id="sg-portal-banner-h">C-28 · لافتة البوابة (portal-banner)</h2>
+                    <p class="sg-note">
+                        لافتة كحلية مستديرة بشبح الشعار، وزر أساسي وروابط ثانوية. تستخدم عناوين صفحة المكتبة
+                        ونصوص أزرارها دون تكرار الجملة الوصفية.
+                    </p>
+                    <div class="portal-banner">
+                        <h3>بوابة المكتبة</h3>
+                        <div class="pb-actions">
+                            <a
+                                class="btn btn-primary"
+                                href="https://imc.portal.medad.com/ar/"
+                                rel="noopener noreferrer"
+                                >بوابة المكتبة<svg
+                                    viewBox="0 0 24 24"
+                                    width="14"
+                                    height="14"
+                                    fill="none"
+                                    aria-hidden="true"
+                                >
+                                    <use href="#i-external" /></svg
+                                ><span class="sr-only">(موقع خارجي)</span></a
+                            >
+                            <a
+                                class="pb-link"
+                                href="https://www.proquest.com/?accountid=197171"
+                                rel="noopener noreferrer"
+                                >قاعدة بيانات بروكويست<svg
+                                    viewBox="0 0 24 24"
+                                    width="14"
+                                    height="14"
+                                    fill="none"
+                                    aria-hidden="true"
+                                >
+                                    <use href="#i-external" /></svg
+                                ><span class="sr-only">(موقع خارجي)</span></a
+                            >
+                            <a class="pb-link" href="/contact/">اتصل بنا</a>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="sg-sec" id="sg-board" aria-labelledby="sg-board-h">
+                    <h2 id="sg-board-h">C-29 · مجلس القيادة (board)</h2>
+                    <p class="sg-note">
+                        ثلاث بطاقات بورتريه موحّدة ٤:٥، ثم بطاقات الكلمة على سطح أبيض مع صورة دائرية ٧٢ بكسل
+                        وعلامة اقتباس زخرفية بلون --light.
+                    </p>
+                    <ul class="board">
+                        <li class="leader-card">
+                            <div class="lc-media">
+                                <img
+                                    src="/assets/images/leadership/dean-of-colleges-400x500.jpg"
+                                    width="400"
+                                    height="500"
+                                    alt="نموذج بورتريه قيادي أول"
+                                    loading="lazy"
+                                    decoding="async"
+                                />
+                            </div>
+                            <div class="lc-body">
+                                <h3>الاسم الأول</h3>
+                                <span class="eyebrow">المسمى الوظيفي الأول</span>
+                                <a class="lc-link" href="#sg-board-h"
+                                    >اقرأ الكلمة<svg viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                                        <use href="#i-go" /></svg
+                                ></a>
+                            </div>
+                        </li>
+                        <li class="leader-card">
+                            <div class="lc-media">
+                                <img
+                                    src="/assets/images/leadership/dean-of-nursing-400x500.jpg"
+                                    width="400"
+                                    height="500"
+                                    alt="نموذج بورتريه قيادي ثانٍ"
+                                    loading="lazy"
+                                    decoding="async"
+                                />
+                            </div>
+                            <div class="lc-body">
+                                <h3>الاسم الثاني</h3>
+                                <span class="eyebrow">المسمى الوظيفي الثاني</span>
+                                <a class="lc-link" href="#sg-board-h"
+                                    >اقرأ الكلمة<svg viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                                        <use href="#i-go" /></svg
+                                ></a>
+                            </div>
+                        </li>
+                        <li class="leader-card">
+                            <div class="lc-media">
+                                <img
+                                    src="/assets/images/leadership/dean-of-his-400x500.jpg"
+                                    width="400"
+                                    height="500"
+                                    alt="نموذج بورتريه قيادي ثالث"
+                                    loading="lazy"
+                                    decoding="async"
+                                />
+                            </div>
+                            <div class="lc-body">
+                                <h3>الاسم الثالث</h3>
+                                <span class="eyebrow">المسمى الوظيفي الثالث</span>
+                                <a class="lc-link" href="#sg-board-h"
+                                    >اقرأ الكلمة<svg viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                                        <use href="#i-go" /></svg
+                                ></a>
+                            </div>
+                        </li>
+                    </ul>
+                    <div class="message-card">
+                        <div class="mc-head">
+                            <img
+                                class="mc-avatar"
+                                src="/assets/images/leadership/dean-of-colleges-400x500.jpg"
+                                width="400"
+                                height="500"
+                                alt="نموذج صورة دائرية لبطاقة الكلمة"
+                                loading="lazy"
+                                decoding="async"
+                            />
+                            <span class="mc-who">
+                                <b>الاسم الأول</b>
+                                <span class="eyebrow">المسمى الوظيفي الأول</span>
+                            </span>
+                        </div>
+                        <div class="prose">
+                            <p>
+                                فقرة توضيحية لبطاقة الكلمة تعرض النص مع الصورة الدائرية والاسم والمسمى، وتستخدم
+                                إيقاع النثر المشترك.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="sg-sec" id="sg-card-grid" aria-labelledby="sg-card-grid-h">
+                    <h2 id="sg-card-grid-h">C-33 / C-34 · شبكات البطاقات المتوازنة والتحويم الموحّد</h2>
+                    <p class="sg-note">
+                        عدد الأعمدة يتبع عدد العناصر: ٤ أو ٣ أو ٢ × ٢، ويتوسّط الصف الأخير القصير. سبع بلاطات
+                        تظهر ٤ + ٣ على سطح المكتب. كل بطاقة تشترك في تحويم واحد: لون فاتح وحدّ أزرق وظل ضيق ورفع
+                        ٣ بكسل (يُلغى الرفع مع تقليل الحركة).
+                    </p>
+                    <div class="band-white">
+                        <ul class="tile-grid">
+                            <li class="tile">
+                                <span class="tile-ico" aria-hidden="true"
+                                    ><svg viewBox="0 0 24 24" fill="none"><use href="#i-microscope" /></svg
+                                ></span>
+                                <b>بلاطة أولى</b>
+                            </li>
+                            <li class="tile">
+                                <span class="tile-ico" aria-hidden="true"
+                                    ><svg viewBox="0 0 24 24" fill="none"><use href="#i-flask" /></svg
+                                ></span>
+                                <b>بلاطة ثانية</b>
+                            </li>
+                            <li class="tile">
+                                <span class="tile-ico" aria-hidden="true"
+                                    ><svg viewBox="0 0 24 24" fill="none"><use href="#i-chart" /></svg
+                                ></span>
+                                <b>بلاطة ثالثة</b>
+                            </li>
+                            <li class="tile">
+                                <span class="tile-ico" aria-hidden="true"
+                                    ><svg viewBox="0 0 24 24" fill="none"><use href="#i-heart-hand" /></svg
+                                ></span>
+                                <b>بلاطة رابعة</b>
+                            </li>
+                            <li class="tile">
+                                <span class="tile-ico" aria-hidden="true"
+                                    ><svg viewBox="0 0 24 24" fill="none"><use href="#i-users" /></svg
+                                ></span>
+                                <b>بلاطة خامسة</b>
+                            </li>
+                            <li class="tile">
+                                <span class="tile-ico" aria-hidden="true"
+                                    ><svg viewBox="0 0 24 24" fill="none"><use href="#i-trophy" /></svg
+                                ></span>
+                                <b>بلاطة سادسة</b>
+                            </li>
+                            <li class="tile">
+                                <span class="tile-ico" aria-hidden="true"
+                                    ><svg viewBox="0 0 24 24" fill="none"><use href="#i-calendar-star" /></svg
+                                ></span>
+                                <b>بلاطة سابعة</b>
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+
+                <section class="sg-sec" id="sg-mv-pair" aria-labelledby="sg-mv-pair-h">
+                    <h2 id="sg-mv-pair-h">C-31 · الرؤية والرسالة (mv-pair)</h2>
+                    <p class="sg-note">
+                        «رؤيتنا» بطاقة كحلية قصيرة و«رسالتنا» بطاقة ورقية من فقرتين: عمودان .9fr / 1.1fr، وعمود
+                        واحد ≤ ٨٢٠ بكسل.
+                    </p>
+                    <div class="mv-pair">
+                        <div class="statement statement-navy">
+                            <h3>رؤيتنا</h3>
+                            <p>جملة واحدة قصيرة ومؤكدة.</p>
+                        </div>
+                        <div class="statement statement-paper">
+                            <h3>رسالتنا</h3>
+                            <p>الفقرة الأولى من الرسالة بنص توضيحي.</p>
+                            <p>الفقرة الثانية من الرسالة بنص توضيحي.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="sg-sec" id="sg-checklist" aria-labelledby="sg-checklist-h">
+                    <h2 id="sg-checklist-h">C-32 · قائمة التحقق (checklist)</h2>
+                    <p class="sg-note">
+                        نقاط بأيقونة shield-check في عمودين ≥ ٨٢٠ بكسل، للشروط والمستندات المطلوبة.
+                    </p>
+                    <ul class="checklist">
+                        <li>
+                            <svg class="cl-ico" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <use href="#i-shield-check" />
+                            </svg>
+                            <span>شرط أول للقبول.</span>
+                        </li>
+                        <li>
+                            <svg class="cl-ico" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <use href="#i-shield-check" />
+                            </svg>
+                            <span>شرط ثانٍ للقبول.</span>
+                        </li>
+                        <li>
+                            <svg class="cl-ico" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <use href="#i-shield-check" />
+                            </svg>
+                            <span>مستند أول مطلوب.</span>
+                        </li>
+                        <li>
+                            <svg class="cl-ico" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <use href="#i-shield-check" />
+                            </svg>
+                            <span>مستند ثانٍ مطلوب.</span>
+                        </li>
+                        <li>
+                            <svg class="cl-ico" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <use href="#i-shield-check" />
+                            </svg>
+                            <span>بند أطول لاختبار التفاف السطر داخل عمودين.</span>
+                        </li>
+                        <li>
+                            <svg class="cl-ico" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <use href="#i-shield-check" />
+                            </svg>
+                            <span>بند أخير.</span>
+                        </li>
+                    </ul>
+                </section>
+
+                <section class="sg-sec" id="sg-feat" aria-labelledby="sg-feat-h">
+                    <h2 id="sg-feat-h">تحديث صفوف الميزات (.feat)</h2>
+                    <p class="sg-note">
+                        على الصفحات الداخلية تكتسب صفوف الرئيسية الموروثة حدًّا ١ بكسل وسطحًا ورقيًا لتقرأ
+                        كبطاقات؛ الرئيسية دون تغيير.
+                    </p>
+                    <div class="feat-list">
+                        <div class="feat">
+                            <span class="fi" aria-hidden="true"
+                                ><svg viewBox="0 0 24 24" fill="none"><use href="#i-check" /></svg
+                            ></span>
+                            <div><b>صف ميزة أول</b></div>
+                        </div>
+                        <a class="feat" href="/_styleguide/demo/program-b/">
+                            <span class="fi" aria-hidden="true"
+                                ><svg viewBox="0 0 24 24" fill="none"><use href="#i-go" /></svg
+                            ></span>
+                            <div><b>صف ميزة رابط</b></div>
+                        </a>
+                    </div>
+                </section>
+
+                <section class="sg-sec" id="sg-preloader" aria-labelledby="sg-preloader-h">
+                    <h2 id="sg-preloader-h">الشاشة الافتتاحية (C-37 · preloader)</h2>
+                    <p class="sg-note">
+                        تظهر مرة واحدة في كل جلسة تبويب على أول صفحة يفتحها الزائر، وتنتهي عند اكتمال تحميل
+                        الصفحة (بحد أقصى ٤ ثوانٍ). أي نقرة أو ضغطة مفتاح أو تمرير تنهيها فورًا، ولا تظهر مع
+                        تفضيل تقليل الحركة ولا في المتصفحات الآلية. النسخة المعتمدة تُضبط في DEFAULT_VARIANT
+                        داخل preloader.js.
+                    </p>
+                    <p class="sg-note">
+                        أ — «حبر وضوء»: يُرسم إطار الدرع ثم يمتلئ، ويُكتب الاسم العربي من اليمين إلى اليسار
+                        وتصعد حروف الاسم الإنجليزي، ثم ترتفع الستارة البيضاء بحافة الموقع المنحنية. ب — «بوابة
+                        الدرع»: يظهر الدرع في المنتصف وتضيء شرائحه مع تقدّم التحميل، ثم يعود إلى مكانه ويتكشّف
+                        الاسم منه، ويصبح الدرع نافذة تتسع حتى يظهر الموقع.
+                    </p>
+                    <p>
+                        <a class="btn btn-outline" href="/?preloader=a">معاينة النسخة أ</a>
+                        <a class="btn btn-outline" href="/?preloader=b">معاينة النسخة ب</a>
+                    </p>
+                </section>
+
+                <section class="sg-sec" id="sg-review-variants" aria-labelledby="sg-review-variants-h">
+                    <h2 id="sg-review-variants-h">بنية المراجعة (variants + art photo)</h2>
+                    <p class="sg-note">
+                        اختبار بنية الصفحة: الصورة تُبنى من مدخل art في tools/assets/client-photos.json عبر التوجيه
+                        @art-photo، وموضع زر التقديم يُعرض في وضع staging عبر ?apply=a…d. الإنتاج لا يحمل أياً
+                        من هذه العلامات.
+                    </p>
+                    <div class="sg-static" id="sg-review-variants-art">
+                        <!-- @art-photo why-1 -->
+                    </div>
+                    <!-- @apply hero -->
+                    <!-- @apply aside -->
+                    <!-- @apply band -->
+                </section>
+
+                <section class="sg-sec" id="sg-final" aria-labelledby="sg-final-h">
+                    <h2 id="sg-final-h">الرئيسية · الدعوة الختامية (.final)</h2>
+                    <p class="sg-note">
+                        تظهر الدعوة العامة على الصفحة الرئيسية وحدها؛ الصفحات الداخلية تنتهي بنهايات .next-steps
+                        الخاصة بالمحتوى.
+                    </p>
+                    <!-- @include partials/chrome/final-cta.html -->
+                </section>
+            </div>
+        </div>
+    </section>
+</main>

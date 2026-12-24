@@ -1,0 +1,50 @@
+
+[data-tpl="inner"] .desc-card {
+    max-inline-size: 76ch;
+    padding: var(--space-6);
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+}
+
+[data-tpl="inner"] .desc-card::before {
+    content: "";
+    display: block;
+    inline-size: 28px;
+    block-size: 3px;
+    margin-block-end: var(--space-4);
+    border-radius: 2px;
+    background: var(--light);
+}
+
+[data-tpl="inner"] .desc-card p {
+    color: var(--ink);
+    text-wrap: pretty;
+}
+
+[data-tpl="inner"] .band-paper .desc-card {
+    background: var(--white);
+}
+
+[data-tpl="inner"] .overview-split > .desc-card {
+    max-inline-size: none;
+    font-size: var(--fs-lead);
+}
+
+[data-tpl="inner"] .desc-card-wide {
+    max-inline-size: none;
+    font-size: var(--fs-lead);
+}
+
+@media (width <= 620px) {
+    [data-tpl="inner"] .desc-card {
+        padding: var(--space-5);
+    }
+}
+
+[data-tpl="inner"] .desc-card .desc-lead {
+    margin-block-end: var(--space-3);
+    color: var(--sea);
+    font-weight: 700;
+    text-wrap: balance;
+}

@@ -1,0 +1,142 @@
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-6);
+    margin: 0;
+}
+
+.leader-card {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+}
+
+.leader-card .lc-media {
+    margin: 0;
+}
+
+.leader-card .lc-media img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+}
+
+.leader-card .lc-body {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    padding: var(--space-5);
+}
+
+.leader-card h2,
+.leader-card h3 {
+    font-size: 1.15rem;
+}
+
+.leader-card .lc-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-block-start: auto;
+    padding-block-start: var(--space-2);
+    color: var(--sky);
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+
+.leader-card .lc-link svg {
+    width: 12px;
+    height: 12px;
+}
+
+.message-card {
+    position: relative;
+    padding: var(--space-5) var(--space-6);
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+}
+
+.message-card + .message-card {
+    margin-block-start: var(--space-5);
+}
+
+.message-card::before {
+    content: "\201D";
+    display: block;
+    margin-block-end: var(--space-1);
+    font-family: var(--ff-display);
+    font-size: 3.2rem;
+    line-height: 0.6;
+    color: var(--light);
+}
+
+.message-card .mc-head {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+}
+
+.message-card .mc-head picture {
+    display: contents;
+}
+
+.message-card .mc-avatar {
+    flex: none;
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.message-card .mc-who {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+}
+
+.message-card .mc-who b,
+.message-card .mc-who h3 {
+    font-family: var(--ff-display);
+    font-size: 1.05rem;
+    color: var(--sea);
+}
+
+.message-card .prose {
+    margin-block-start: var(--space-4);
+    max-inline-size: none;
+}
+
+@media (width <= 900px) {
+    .board {
+        grid-template-columns: minmax(0, 25rem);
+        justify-content: center;
+        gap: var(--space-5);
+    }
+}
+
+@media (width <= 620px) {
+    .leader-card .lc-body {
+        padding: var(--space-4) var(--space-5);
+    }
+
+    .message-card {
+        padding: var(--space-4) var(--space-5);
+    }
+
+    .message-card + .message-card {
+        margin-block-start: var(--space-4);
+    }
+
+    .message-card::before {
+        margin-block-end: var(--space-1);
+        font-size: 2.4rem;
+        line-height: 0.5;
+    }
+}

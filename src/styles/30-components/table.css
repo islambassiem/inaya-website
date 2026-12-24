@@ -1,0 +1,175 @@
+
+.table-scroll {
+    position: relative;
+    overflow-x: auto;
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-md);
+    scrollbar-width: thin;
+}
+
+.table-scroll:has(> .table[dir="ltr"]) {
+    direction: ltr;
+}
+
+.table-scroll:focus-visible {
+    outline: 2px solid var(--light);
+    outline-offset: 3px;
+}
+
+.table {
+    width: 100%;
+    min-width: 680px;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.table caption {
+    text-align: start;
+    padding: 1rem 1.2rem 0.35rem;
+    color: var(--ink-soft);
+    font-size: 0.85rem;
+}
+
+.table th,
+.table td {
+    padding: 0.75rem 1rem;
+    text-align: start;
+    vertical-align: top;
+    border-block-end: 1px solid var(--line);
+}
+
+.table thead th {
+    background: var(--paper-2);
+    color: var(--sea);
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.table tbody tr {
+    background: var(--white);
+    transition: background-color 0.25s var(--ease);
+}
+
+.table tbody tr:nth-child(even) {
+    background: var(--paper);
+}
+
+.table tbody tr:hover {
+    background: var(--paper-2);
+}
+
+.table th[scope="row"] {
+    position: sticky;
+    inset-inline-start: 0;
+    z-index: 1;
+    background: var(--white);
+    font-weight: 700;
+    color: var(--sea);
+    white-space: nowrap;
+}
+
+.table tbody tr:nth-child(even) th[scope="row"] {
+    background: var(--paper);
+}
+
+.table time {
+    font-weight: 700;
+    color: var(--sea);
+    white-space: nowrap;
+}
+
+.table .hijri {
+    display: block;
+    color: var(--ink-soft);
+    font-size: 0.85rem;
+}
+
+@media (width <= 620px) {
+    .table thead th {
+        padding-block: 0.375rem;
+    }
+
+    .table th,
+    .table td {
+        padding-block: 0.375rem;
+    }
+
+    .table caption {
+        padding-block-start: 0.6rem;
+    }
+}
+
+@media (width <= 520px) {
+    .table-stack {
+        min-width: 0;
+    }
+
+    .table-stack thead {
+        display: none;
+    }
+
+    .table-stack tbody,
+    .table-stack tr,
+    .table-stack th,
+    .table-stack td {
+        display: block;
+        inline-size: 100%;
+    }
+
+    .table-stack tbody tr {
+        border: 1px solid var(--line);
+        border-radius: var(--radius-sm);
+        margin-block: 0.6rem;
+        overflow: clip;
+    }
+
+    .table-stack tbody tr:nth-child(even) {
+        background: var(--white);
+    }
+
+    .table-stack tbody tr:nth-child(even) th[scope="row"] {
+        background: var(--paper-2);
+    }
+
+    .table-stack th[scope="row"] {
+        position: static;
+        background: var(--paper-2);
+        white-space: normal;
+    }
+
+    .table-stack td {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+        gap: 0.6rem;
+        border-block-end: 1px solid var(--line-soft);
+    }
+
+    .table-stack td::before {
+        content: attr(data-label);
+        font-weight: 700;
+        color: var(--sea);
+        font-size: 0.85rem;
+    }
+}
+
+@media (width <= 520px) {
+    .table-stack[dir="ltr"] td {
+        display: block;
+    }
+
+    .table-stack[dir="ltr"] td::before {
+        display: block;
+    }
+}
+
+@media (width <= 520px) {
+    .table-stack.table-text td {
+        display: block;
+    }
+
+    .table-stack.table-text td::before {
+        content: none;
+    }
+}

@@ -1,0 +1,134 @@
+
+.site-footer {
+    background: var(--footer-bg);
+    color: var(--white);
+    padding-block: clamp(56px, 8vw, 88px) calc(2rem + 68px);
+    position: relative;
+    overflow: hidden;
+}
+
+.foot-grid {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr 1fr 1fr;
+    gap: 2.5rem;
+    position: relative;
+    padding-bottom: 3rem;
+    border-bottom: 1px solid var(--line-on-dark);
+}
+
+.foot-brand img {
+    height: 44px;
+    width: auto;
+    margin-bottom: 1.4rem;
+}
+
+.foot-brand picture {
+    display: contents;
+}
+
+.foot-contact {
+    margin-top: 1.6rem;
+    display: grid;
+    gap: 0.7rem;
+    font-style: normal;
+}
+
+.foot-contact a,
+.foot-contact span {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    color: var(--on-dark-70);
+    font-size: 0.92rem;
+}
+
+.foot-contact svg {
+    width: 16px;
+    height: 16px;
+    color: var(--light);
+    flex-shrink: 0;
+}
+
+.foot-col .foot-h {
+    font-family: var(--ff-body);
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: var(--light);
+    letter-spacing: 0.04em;
+    margin-bottom: 1.2rem;
+}
+
+.foot-col a {
+    display: block;
+    color: var(--on-dark-70);
+    padding: 0.4rem 0;
+    font-size: 0.95rem;
+    transition:
+        color 0.3s,
+        padding-inline 0.3s;
+}
+
+.foot-col a:hover {
+    color: var(--white);
+    padding-inline-start: 0.4rem;
+}
+
+.foot-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    padding-top: 2rem;
+    flex-wrap: wrap;
+    position: relative;
+}
+
+.foot-bottom p {
+    color: var(--on-dark-50);
+    font-size: 0.86rem;
+}
+
+.socials {
+    display: flex;
+    gap: 0.7rem;
+}
+
+.socials a {
+    width: 40px;
+    height: 40px;
+    border-radius: 11px;
+    border: 1px solid var(--line-on-dark);
+    display: grid;
+    place-items: center;
+    color: var(--on-dark-75);
+    transition: all 0.35s var(--ease);
+}
+
+.socials a:hover {
+    background: var(--light);
+    color: var(--dark);
+    border-color: var(--light);
+    transform: translateY(-3px);
+}
+
+.socials svg {
+    width: 17px;
+    height: 17px;
+}
+
+@media (width <= 820px) {
+    .foot-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 2rem;
+    }
+
+    .foot-brand {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (width <= 520px) {
+    .foot-grid {
+        grid-template-columns: 1fr;
+    }
+}

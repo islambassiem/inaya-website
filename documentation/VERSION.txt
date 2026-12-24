@@ -1,0 +1,10 @@
+package   inaya-site-2026-12-17-248523b
+commit    248523b2267755f84c2f85cc5ac7161facd295ba
+built     2026-12-17T14:59:03.034Z
+env       production
+site      https://inaya.edu.sa/
+documents 104 (51 Arabic + 51 English index pages, 2 404 pages)
+files     1426 in site/ (97249272 bytes)
+source    1623 files in source/ (94636473 bytes)
+sitemap   102 URL(s)
+node      v24.22.1

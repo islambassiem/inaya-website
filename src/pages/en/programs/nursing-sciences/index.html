@@ -1,0 +1,135 @@
+<!-- @layout -->
+
+<!-- prettier-ignore -->
+<main id="main-content" tabindex="-1">
+    <!-- @include partials/page-hero.html -->
+    <section class="section band-white" id="overview" aria-labelledby="overview-h">
+        <div class="wrap">
+            <header class="sec-head">
+                <div class="t">
+                    <h2 id="overview-h">College Description</h2>
+                </div>
+            </header>
+            <div class="overview-split">
+                <div class="statement statement-paper">
+                    <p>
+                        The College of Nursing Sciences was established in 2011 as one of the academic
+                        departments of Inaya Medical Colleges and developed until it became an independent,
+                        integrated college with four academic departments in 2022. The College awards the
+                        bachelor's degree in General Nursing through an academic program that combines
+                        theoretical education with practical and applied training, and contributes to preparing
+                        qualified nursing cadres in accordance with professional standards, with a focus on the
+                        quality of education and academic accreditation and on expanding graduate studies and
+                        scientific research to meet the needs of the Kingdom's health sector.
+                    </p>
+                </div>
+                <div class="facts-band">
+                    <dl>
+                        <div class="fact">
+                            <dt>Year Founded</dt>
+                            <dd class="num">2011 · 2022</dd>
+                        </div>
+                        <div class="fact">
+                            <dt>Number of Programs</dt>
+                            <dd class="num">{{childCount}}</dd>
+                        </div>
+                    </dl>
+                </div>
+            </div>
+            <!-- @program-photo college-nursing -->
+        </div>
+    </section>
+    <section class="section band-paper" id="departments" aria-labelledby="departments-h">
+        <div class="wrap">
+            <header class="sec-head">
+                <div class="t">
+                    <h2 id="departments-h">Academic Departments</h2>
+                </div>
+            </header>
+            <div class="prose">
+                <p>The College has four main academic departments:</p>
+            </div>
+            <!-- @children -->
+        </div>
+    </section>
+    <!-- @labs college-nursing -->
+    <section class="section band-white" id="team" aria-labelledby="faculty">
+        <div class="wrap">
+            <header class="sec-head">
+                <div class="t">
+                    <h2 id="faculty">Faculty</h2>
+                </div>
+            </header>
+            <!-- @coordinator college-nursing -->
+            <!-- @faculty college-nursing -->
+        </div>
+    </section>
+    <section class="section band-white" id="study-plan" aria-labelledby="study-plan-h">
+        <div class="wrap">
+            <header class="sec-head">
+                <div class="t">
+                    <h2 id="study-plan-h">Study Plan</h2>
+                </div>
+            </header>
+            <div class="plan">{{planFiles:college-nursing}}</div>
+        </div>
+    </section>
+    <!-- @apply band -->
+    <!-- @include partials/en/endings/college.html -->
+    <script type="application/ld+json" data-page-graph>
+        [
+            {
+                "@type": "CollegeOrUniversity",
+                "@id": "#college",
+                "name": "College of Nursing Sciences",
+                "foundingDate": "2022",
+                "parentOrganization": "#org"
+            },
+            {
+                "@type": "ItemList",
+                "@id": "#departments",
+                "name": "Academic Departments",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "Nursing Administration and Education",
+                        "url": "/en/programs/nursing-sciences/nursing-administration-education/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "Medical-Surgical Nursing",
+                        "url": "/en/programs/nursing-sciences/medical-surgical-nursing/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 3,
+                        "name": "Community and Mental Health Nursing",
+                        "url": "/en/programs/nursing-sciences/community-mental-health-nursing/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 4,
+                        "name": "Maternity and Child Nursing",
+                        "url": "/en/programs/nursing-sciences/maternity-child-nursing/"
+                    }
+                ]
+            },
+            {
+                "@type": "EducationalOccupationalProgram",
+                "@id": "#program",
+                "name": "General Nursing",
+                "alternateName": ["Nursing", "BSN"],
+                "provider": "#college",
+                "educationalCredentialAwarded": "Bachelor's Degree",
+                "offers": {
+                    "@type": "Offer",
+                    "name": "Academic Program per Semester",
+                    "price": 27500,
+                    "priceCurrency": "SAR"
+                }
+            }
+        ]
+    </script>
+</main>

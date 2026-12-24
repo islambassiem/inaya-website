@@ -1,0 +1,494 @@
+{
+    "nav": [
+        {
+            "group": "about",
+            "label": { "ar": "عن كليات العناية", "en": "About Inaya" },
+            "links": [
+                {
+                    "href": "/about/#who-we-are",
+                    "title": { "ar": "من نحن", "en": "About Us" },
+                    "sub": { "ar": "هويتنا وتوجهاتنا الأكاديمية", "en": "Our identity and academic direction" }
+                },
+                {
+                    "href": "/about/accreditations/",
+                    "title": { "ar": "الاعتمادات الأكاديمية", "en": "Academic Accreditations" },
+                    "sub": { "ar": "الجودة والاعتماد الأكاديمي", "en": "Quality and academic accreditation" }
+                },
+                {
+                    "href": "/about/leadership/",
+                    "title": { "ar": "الإدارة", "en": "Leadership" },
+                    "sub": { "ar": "القيادة والهيكل الإداري", "en": "Leadership and organizational structure" }
+                }
+            ]
+        },
+        {
+            "group": "programs",
+            "label": { "ar": "الكليات والبرامج", "en": "Colleges & Programs" },
+            "links": [
+                {
+                    "key": "cfy",
+                    "href": "/programs/common-first-year/",
+                    "title": {
+                        "ar": "السنة الأولى المشتركة والعلوم الطبية الأساسية",
+                        "en": "Common First Year & Basic Medical Sciences"
+                    },
+                    "shortTitle": { "ar": "السنة الأولى المشتركة", "en": "Common First Year" },
+                    "sub": { "ar": "تخدم البرامج الجامعية", "en": "Serves undergraduate programs" },
+                    "icon": "#i-users"
+                },
+                {
+                    "key": "ams",
+                    "href": "/programs/applied-medical-sciences/",
+                    "title": { "ar": "كلية العلوم الطبية التطبيقية", "en": "College of Applied Medical Sciences" },
+                    "mobileAria": {
+                        "ar": "برامج كلية العلوم الطبية التطبيقية",
+                        "en": "Programs of the College of Applied Medical Sciences"
+                    },
+                    "links": [
+                        {
+                            "href": "/programs/applied-medical-sciences/nuclear-medicine-technology/",
+                            "title": { "ar": "تقنيات الطب النووي", "en": "Nuclear Medicine Technologies" }
+                        },
+                        {
+                            "href": "/programs/applied-medical-sciences/clinical-laboratory-sciences/",
+                            "title": { "ar": "علوم المختبرات الإكلينيكية", "en": "Clinical Laboratory Sciences" }
+                        },
+                        {
+                            "href": "/programs/applied-medical-sciences/biomedical-technology/",
+                            "title": { "ar": "التقنية الطبية الحيوية", "en": "Biomedical Technology" }
+                        },
+                        {
+                            "href": "/programs/applied-medical-sciences/respiratory-therapy/",
+                            "title": { "ar": "العلاج التنفسي", "en": "Respiratory Therapy" }
+                        },
+                        {
+                            "href": "/programs/applied-medical-sciences/dental-health-care/",
+                            "title": { "ar": "صحة الفم والأسنان", "en": "Dental Health Care" }
+                        },
+                        {
+                            "href": "/programs/applied-medical-sciences/emergency-medical-services/",
+                            "title": { "ar": "الخدمات الطبية الطارئة", "en": "Emergency Medical Services" }
+                        },
+                        {
+                            "href": "/programs/applied-medical-sciences/radiological-sciences/",
+                            "title": { "ar": "العلوم الإشعاعية", "en": "Radiological Sciences" }
+                        }
+                    ],
+                    "icon": "#i-microscope",
+                    "photo": "prog-cls-d"
+                },
+                {
+                    "key": "his",
+                    "href": "/programs/health-information-systems/",
+                    "title": { "ar": "كلية نظم المعلومات الصحية", "en": "College of Health Information Systems" },
+                    "mobileAria": {
+                        "ar": "برامج كلية نظم المعلومات الصحية",
+                        "en": "Programs of the College of Health Information Systems"
+                    },
+                    "links": [
+                        {
+                            "href": "/programs/health-information-systems/health-informatics/",
+                            "title": { "ar": "المعلوماتية الصحية", "en": "Health Informatics" }
+                        },
+                        {
+                            "href": "/programs/health-information-systems/health-administration/",
+                            "title": { "ar": "الإدارة الصحية", "en": "Health Administration" }
+                        }
+                    ],
+                    "icon": "#i-chart",
+                    "photo": "prog-hi-d"
+                },
+                {
+                    "key": "nur",
+                    "href": "/programs/nursing-sciences/",
+                    "title": { "ar": "كلية علوم التمريض", "en": "College of Nursing Sciences" },
+                    "mobileAria": {
+                        "ar": "برامج كلية علوم التمريض",
+                        "en": "Programs of the College of Nursing Sciences"
+                    },
+                    "links": [
+                        {
+                            "href": "/programs/nursing-sciences/",
+                            "title": { "ar": "التمريض العام", "en": "General Nursing" }
+                        }
+                    ],
+                    "icon": "#i-heart-hand",
+                    "photo": "prog-medsurg-d"
+                },
+                {
+                    "key": "grad",
+                    "href": "/programs/graduate-programs/",
+                    "title": { "ar": "الدراسات العليا", "en": "Graduate Programs" },
+                    "mobileAria": { "ar": "برامج الدراسات العليا", "en": "Graduate Programs list" },
+                    "links": [
+                        {
+                            "href": "/programs/graduate-programs/msc-clinical-laboratory-sciences/",
+                            "title": {
+                                "ar": "ماجستير العلوم في علوم المختبرات الإكلينيكية",
+                                "en": "Master of Science in Clinical Laboratory Sciences"
+                            },
+                            "icon": "#i-flask",
+                            "tracks": [
+                                { "ar": "مكافحة العدوى والوقاية منها", "en": "Infection Prevention and Control" },
+                                { "ar": "علم الأحياء الدقيقة السريري", "en": "Clinical Microbiology" },
+                                { "ar": "الكيمياء السريرية", "en": "Clinical Chemistry" },
+                                { "ar": "علم أمراض الدم", "en": "Hematology" }
+                            ]
+                        },
+                        {
+                            "href": "/programs/graduate-programs/msc-nuclear-medicine-technology/",
+                            "title": {
+                                "ar": "ماجستير العلوم في تقنيات الطب النووي",
+                                "en": "Master of Science in Nuclear Medicine Technology"
+                            },
+                            "icon": "#i-microscope"
+                        },
+                        {
+                            "href": "/programs/graduate-programs/msc-respiratory-therapy/",
+                            "title": {
+                                "ar": "ماجستير العلوم في العلاج التنفسي",
+                                "en": "Master of Science in Respiratory Therapy"
+                            },
+                            "icon": "#i-heart-hand"
+                        }
+                    ]
+                }
+            ],
+            "mega": {
+                "undergraduate": {
+                    "heading": { "ar": "البرامج الجامعية", "en": "Undergraduate Programs" },
+                    "allHref": "/programs/",
+                    "allAria": { "ar": "كل البرامج", "en": "All programs" },
+                    "collegeKeys": ["ams", "his", "nur"],
+                    "moreLabel": { "ar": "اعرف المزيد", "en": "Learn More" }
+                },
+                "graduate": {
+                    "heading": { "ar": "الدراسات العليا", "en": "Graduate Programs" },
+                    "allHref": "/programs/graduate-programs/",
+                    "allAria": { "ar": "كل برامج الدراسات العليا", "en": "All graduate programs" },
+                    "programKey": "grad"
+                },
+                "firstYearKey": "cfy"
+            }
+        },
+        {
+            "group": "academic",
+            "label": { "ar": "الشؤون الأكاديمية والطلابية", "en": "Academic and Student Affairs" },
+            "links": [
+                {
+                    "href": "/academic-affairs/",
+                    "title": { "ar": "الشؤون الأكاديمية والطلابية", "en": "Academic and Student Affairs" }
+                },
+                {
+                    "href": "/academic-affairs/academic-advising/",
+                    "title": { "ar": "الإرشاد الأكاديمي", "en": "Academic Advising" }
+                },
+                {
+                    "href": "/academic-affairs/academic-calendar/",
+                    "title": { "ar": "التقويم الأكاديمي", "en": "Academic Calendar" },
+                    "sub": { "ar": "المواعيد والفصول الدراسية", "en": "Dates and semesters" }
+                },
+                {
+                    "href": "/academic-affairs/admission/",
+                    "title": { "ar": "القبول والتسجيل", "en": "Admission and Registration" }
+                },
+                {
+                    "href": "https://medgate.inaya.edu.sa",
+                    "rel": "noopener noreferrer",
+                    "external": true,
+                    "title": { "ar": "البوابة الإلكترونية", "en": "E-Portal" }
+                },
+                { "href": "/academic-affairs/tuition/", "title": { "ar": "الرسوم الدراسية", "en": "Tuition" } }
+            ]
+        },
+        {
+            "group": "units",
+            "label": { "ar": "الوحدات", "en": "Units" },
+            "links": [
+                {
+                    "href": "/units/alumni/",
+                    "title": { "ar": "وحدة الخريجين والإرشاد المهني", "en": "Alumni and Career Guidance Unit" }
+                },
+                {
+                    "href": "/units/student-activities/",
+                    "title": { "ar": "وحدة النشاط الطلابي", "en": "Student Activities Unit" }
+                },
+                {
+                    "href": "/units/clinical-training/",
+                    "title": {
+                        "ar": "وحدة التدريب الإكلينيكي والامتياز",
+                        "en": "Internship & Clinical Training Unit (ICTU)"
+                    }
+                },
+                {
+                    "href": "/units/professional-development/",
+                    "title": { "ar": "وحدة التطوير المهني", "en": "Professional Development Unit" }
+                },
+                {
+                    "href": "/units/scientific-research/",
+                    "title": { "ar": "وحدة البحث العلمي", "en": "Scientific Research, Development & Innovation Unit" }
+                },
+                {
+                    "href": "/units/academic-advising/",
+                    "title": { "ar": "وحدة الإرشاد الأكاديمي", "en": "Academic Advising and Counseling Unit" }
+                },
+                {
+                    "href": "/units/data-institutional-research/",
+                    "title": { "ar": "وحدة البيانات والبحوث المؤسسية", "en": "Data and Institutional Research Unit" }
+                },
+                {
+                    "href": "/units/quality-accreditation/",
+                    "title": { "ar": "وحدة الجودة والاعتماد", "en": "Quality & Accreditation Unit" }
+                }
+            ],
+            "flyout": {
+                "label": { "ar": "باقي الوحدات", "en": "Other Units" },
+                "links": [
+                    {
+                        "href": "/units/community-service/",
+                        "title": { "ar": "وحدة الشراكة المجتمعية", "en": "Community Partnership Unit" }
+                    },
+                    {
+                        "href": "/units/marketing-public-relations/",
+                        "title": {
+                            "ar": "وحدة التسويق والعلاقات العامة والإعلام",
+                            "en": "Marketing & Public Relations Unit"
+                        }
+                    },
+                    {
+                        "href": "/units/risk-management/",
+                        "title": { "ar": "وحدة إدارة المخاطر", "en": "Risk Management Unit" }
+                    },
+                    {
+                        "href": "/units/events-ceremonies/",
+                        "title": { "ar": "وحدة إدارة الفعاليات والمناسبات", "en": "Event & Ceremonies Unit" }
+                    },
+                    {
+                        "href": "/units/e-learning/",
+                        "title": { "ar": "وحدة التعليم الإلكتروني", "en": "E-learning Unit" }
+                    },
+                    {
+                        "href": "/units/strategic-planning/",
+                        "title": { "ar": "وحدة التخطيط الاستراتيجي", "en": "Strategic Planning Unit" }
+                    },
+                    {
+                        "href": "/units/internal-auditing/",
+                        "title": { "ar": "وحدة التدقيق الداخلي", "en": "Internal Auditing Unit" }
+                    },
+                    {
+                        "href": "/units/teaching-learning/",
+                        "title": { "ar": "وحدة التعليم والتعلم", "en": "Teaching & Learning Unit" }
+                    },
+                    {
+                        "href": "/units/intellectual-awareness/",
+                        "title": { "ar": "وحدة التوعية الفكرية", "en": "Intellectual Awareness Unit" }
+                    },
+                    { "href": "/units/", "title": { "ar": "جميع الوحدات", "en": "All Units" }, "all": true }
+                ]
+            }
+        },
+        {
+            "group": "library",
+            "href": { "ar": "https://imc.portal.medad.com/ar/", "en": "https://imc.portal.medad.com/en/" },
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "label": { "ar": "المكتبة", "en": "Library" },
+            "mobileAria": { "ar": "المكتبة (موقع خارجي)", "en": "Library (external site)" },
+            "external": true
+        },
+        { "group": "careers", "label": { "ar": "التوظيف", "en": "Careers" }, "soon": true },
+        {
+            "group": "tour",
+            "href": "https://view.3d-explore.com/ar/tour/inaya-medical-collage-ground-floor",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "label": { "ar": "الجولة الافتراضية", "en": "Virtual Tour" },
+            "mobileAria": { "ar": "الجولة الافتراضية (موقع خارجي)", "en": "Virtual Tour (external site)" },
+            "external": true
+        },
+        {
+            "group": "admission",
+            "href": "https://medgate.inaya.edu.sa/imc/ui/home.faces",
+            "rel": "noopener noreferrer",
+            "label": { "ar": "بوابة القبول والتسجيل", "en": "Admission Portal" },
+            "mobileLabel": { "ar": "بوابة القبول والتسجيل", "en": "Admission and Registration Portal" },
+            "external": true
+        }
+    ],
+    "strings": {
+        "layout.skipLink": { "ar": "تخط إلى المحتوى الرئيسي", "en": "Skip to main content" },
+        "header.navAria": { "ar": "التنقل الرئيسي", "en": "Main navigation" },
+        "header.brandAria": { "ar": "كليات العناية الطبية — الصفحة الرئيسية", "en": "Inaya Medical Colleges — Home" },
+        "brand.name": { "ar": "كليات العناية الطبية", "en": "Inaya Medical Colleges" },
+        "header.tourCardText": {
+            "ar": "تجوّل في الحرم كاملًا — المبنى الرئيسي والمعامل والمكتبة.",
+            "en": "Walk through the whole campus — the main building, laboratories and library."
+        },
+        "header.menuOpenAria": { "ar": "فتح القائمة", "en": "Open menu" },
+        "shared.tourLabel": { "ar": "الجولة الافتراضية", "en": "Virtual Tour" },
+        "shared.external": { "ar": "(موقع خارجي)", "en": "(external site)" },
+        "mobileNav.aria": { "ar": "القائمة الرئيسية", "en": "Main menu" },
+        "mobileNav.closeAria": { "ar": "إغلاق القائمة", "en": "Close menu" },
+        "footer.location": { "ar": "الرياض، المملكة العربية السعودية", "en": "Riyadh, Saudi Arabia" },
+        "footer.hours": { "ar": "ساعات العمل: 8:00ص - 16:00م", "en": "Work Hours: 8:00 - 16:00" },
+        "footer.searchCount": { "ar": "{n} نتيجة", "en": "{n} results" },
+        "footer.searchNone": { "ar": "لا توجد نتائج مطابقة لـ «{q}»", "en": "No results for “{q}”" },
+        "footer.searchHint": { "ar": "اكتب حرفين على الأقل", "en": "Type at least 2 characters" },
+        "footer.searchLabel": { "ar": "البحث في الموقع", "en": "Site search" },
+        "footer.searchPlaceholder": { "ar": "ابحث في موقع الكليات…", "en": "Search the site…" },
+        "footer.searchListAria": { "ar": "البحث في الموقع", "en": "Site search" },
+        "footer.copyrightSuffix": {
+            "ar": "كليات العناية الطبية. جميع الحقوق محفوظة.",
+            "en": "Inaya Medical Colleges. All rights reserved."
+        },
+        "footer.socialsAria": { "ar": "حسابات التواصل الاجتماعي", "en": "Social media accounts" },
+        "finalCta.heading": {
+            "ar": "ابدأ رحلتك نحو مستقبل في القطاع الصحي",
+            "en": "Start Your Journey Toward a Future in Healthcare"
+        },
+        "finalCta.body": {
+            "ar": "انضم إلى بيئة تعليمية تجمع بين المعرفة الأكاديمية والخبرة التطبيقية، وتؤهّلك لتكون جزءًا من مستقبل الرعاية الصحية في المملكة.",
+            "en": "Join an educational environment that combines academic knowledge with applied experience and prepares you to be part of the future of healthcare in the Kingdom."
+        },
+        "finalCta.primary": { "ar": "استكشف البرامج", "en": "Explore Programs" },
+        "finalCta.secondary": { "ar": "تواصل معنا", "en": "Contact Us" }
+    },
+    "footer": {
+        "columns": [
+            {
+                "id": "about",
+                "heading": { "ar": "عن كليات العناية", "en": "About Inaya" },
+                "links": [
+                    { "href": "/about/#who-we-are", "title": { "ar": "من نحن", "en": "About Us" } },
+                    {
+                        "href": "/about/#vision-mission",
+                        "title": { "ar": "الرؤية والرسالة", "en": "Vision and Mission" }
+                    },
+                    {
+                        "href": "/about/accreditations/",
+                        "title": { "ar": "الاعتمادات الأكاديمية", "en": "Academic Accreditations" }
+                    },
+                    { "href": "/about/leadership/", "title": { "ar": "الإدارة", "en": "Leadership" } },
+                    {
+                        "href": "https://view.3d-explore.com/ar/tour/inaya-medical-collage-ground-floor",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer",
+                        "external": true,
+                        "title": { "ar": "الجولة الافتراضية", "en": "Virtual Tour" }
+                    }
+                ]
+            },
+            {
+                "id": "programs",
+                "heading": { "ar": "البرامج الأكاديمية", "en": "Academic Programs" },
+                "links": [
+                    {
+                        "href": "/programs/applied-medical-sciences/",
+                        "title": { "ar": "كلية العلوم الطبية التطبيقية", "en": "College of Applied Medical Sciences" }
+                    },
+                    {
+                        "href": "/programs/health-information-systems/",
+                        "title": { "ar": "كلية نظم المعلومات الصحية", "en": "College of Health Information Systems" }
+                    },
+                    {
+                        "href": "/programs/nursing-sciences/",
+                        "title": { "ar": "كلية علوم التمريض", "en": "College of Nursing Sciences" }
+                    },
+                    {
+                        "href": "/programs/graduate-programs/",
+                        "title": { "ar": "الدراسات العليا", "en": "Graduate Programs" }
+                    }
+                ]
+            },
+            {
+                "id": "quick",
+                "heading": { "ar": "روابط سريعة", "en": "Quick Links" },
+                "links": [
+                    {
+                        "href": "/academic-affairs/academic-calendar/",
+                        "title": { "ar": "التقويم الأكاديمي", "en": "Academic Calendar" }
+                    },
+                    {
+                        "href": "/academic-affairs/admission/",
+                        "title": { "ar": "القبول والتسجيل", "en": "Admission and Registration" }
+                    },
+                    {
+                        "href": "https://medgate.inaya.edu.sa",
+                        "rel": "noopener noreferrer",
+                        "title": { "ar": "البوابة الإلكترونية", "en": "E-Portal" }
+                    },
+                    { "href": "/academic-affairs/tuition/", "title": { "ar": "الرسوم الدراسية", "en": "Tuition" } },
+                    {
+                        "href": { "ar": "https://imc.portal.medad.com/ar/", "en": "https://imc.portal.medad.com/en/" },
+                        "target": "_blank",
+                        "rel": "noopener noreferrer",
+                        "external": true,
+                        "title": { "ar": "المكتبة", "en": "Library" }
+                    },
+                    { "href": "/programs/study-plans/", "title": { "ar": "الخطط الدراسية", "en": "Study Plans" } },
+                    {
+                        "href": "/programs/common-first-year/",
+                        "title": {
+                            "ar": "السنة الأولى المشتركة والعلوم الطبية الأساسية",
+                            "en": "Common First Year and Basic Medical Sciences"
+                        }
+                    },
+                    {
+                        "href": "/units/clinical-training/",
+                        "title": {
+                            "ar": "وحدة التدريب الإكلينيكي والامتياز",
+                            "en": "Internship & Clinical Training Unit (ICTU)"
+                        }
+                    },
+                    { "href": "/contact/", "title": { "ar": "تواصل معنا", "en": "Contact Us" } }
+                ]
+            }
+        ],
+        "socials": [
+            {
+                "href": "https://www.instagram.com/inayauniv/",
+                "rel": "noopener noreferrer",
+                "icon": "#i-instagram",
+                "aria": { "ar": "Instagram (موقع خارجي)", "en": "Instagram (external site)" }
+            },
+            {
+                "href": "https://x.com/Inayacolleges",
+                "rel": "noopener noreferrer",
+                "icon": "#i-x",
+                "aria": { "ar": "X (موقع خارجي)", "en": "X (external site)" }
+            },
+            {
+                "href": "https://www.youtube.com/@%D9%83%D9%84%D9%8A%D8%A7%D8%AA%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%A9",
+                "rel": "noopener noreferrer",
+                "icon": "#i-youtube",
+                "aria": { "ar": "YouTube (موقع خارجي)", "en": "YouTube (external site)" }
+            },
+            {
+                "href": "https://www.linkedin.com/school/inaya-medical-college/home/",
+                "rel": "noopener noreferrer",
+                "icon": "#i-linkedin",
+                "aria": { "ar": "LinkedIn (موقع خارجي)", "en": "LinkedIn (external site)" }
+            },
+            {
+                "href": "https://www.tiktok.com/@inayamedicalcollege",
+                "rel": "noopener noreferrer",
+                "icon": "#i-tiktok",
+                "aria": { "ar": "TikTok (موقع خارجي)", "en": "TikTok (external site)" }
+            }
+        ],
+        "contact": {
+            "phone": "920001103",
+            "email": "info@inaya.edu.sa",
+            "mapHref": "https://goo.gl/maps/quvFeKtxeBQfN3b48"
+        },
+        "whatsapp": {
+            "href": "https://api.whatsapp.com/send?phone=966559526884",
+            "rel": "noopener noreferrer",
+            "aria": {
+                "ar": "تواصل مع كليات العناية على واتساب (موقع خارجي)",
+                "en": "Contact Inaya Medical Colleges on WhatsApp (external site)"
+            },
+            "label": { "ar": "للتواصل والاستفسار", "en": "Need Help? Contact Us" }
+        }
+    }
+}

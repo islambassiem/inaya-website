@@ -1,0 +1,95 @@
+{
+    "idioms": [
+        {
+            "id": "icon-go",
+            "rtl": "id=\"i-go\"",
+            "rtlFile": "src/partials/icons.svg.html",
+            "ltr": ":dir(ltr) svg:has(> use[href=\"#i-go\"])"
+        },
+        {
+            "id": "icon-arrow",
+            "rtl": "id=\"i-arrow\"",
+            "rtlFile": "src/partials/icons.svg.html",
+            "ltr": ":dir(ltr) svg:has(> use[href=\"#i-arrow\"])"
+        },
+        {
+            "id": "hover-btn-arrow",
+            "rtl": ".btn:hover .arrow",
+            "rtlFile": "src/styles/30-components/buttons.css",
+            "ltr": ":dir(ltr) .btn:hover .arrow"
+        },
+        {
+            "id": "hover-feat",
+            "rtl": ".feat:hover",
+            "rtlFile": "src/styles/30-components/feat.css",
+            "ltr": ":dir(ltr) .feat:hover"
+        },
+        {
+            "id": "hover-file-go",
+            "rtl": ".file:hover .go",
+            "rtlFile": "src/styles/30-components/files.css",
+            "ltr": ":dir(ltr) .file:hover .go"
+        },
+        {
+            "id": "hover-dd-go",
+            "rtl": ".dd-link:hover .go",
+            "rtlFile": "src/styles/30-components/header.css",
+            "ltr": ":dir(ltr) .dd-link:hover .go"
+        },
+        {
+            "id": "hover-link-card-go",
+            "rtl": "a.link-card:hover .go",
+            "rtlFile": "src/styles/30-components/link-cards.css",
+            "ltr": ":dir(ltr) a.link-card:hover .go"
+        },
+        {
+            "id": "hover-tile-go",
+            "rtl": "a.tile:hover .go",
+            "rtlFile": "src/styles/30-components/tiles.css",
+            "ltr": ":dir(ltr) a.tile:hover .go"
+        },
+        {
+            "id": "hover-portal-go",
+            "rtl": ".portal:hover .more .go",
+            "rtlFile": "src/styles/30-components/portal.css",
+            "ltr": ":dir(ltr) .portal:hover .more .go"
+        },
+        {
+            "id": "lightbox-prev",
+            "rtl": ".lb-btn[data-lb-prev] svg",
+            "rtlFile": "src/styles/30-components/gallery.css",
+            "ltr": ":dir(ltr) .lb-btn[data-lb-prev] svg"
+        },
+        {
+            "id": "lightbox-next",
+            "rtl": ".lb-btn",
+            "rtlFile": "src/styles/30-components/gallery.css",
+            "ltr": ":dir(ltr) .lb-btn[data-lb-next] svg"
+        },
+        {
+            "id": "preloader-bar",
+            "rtl": ".pl-progress > span",
+            "rtlFile": "src/styles/30-components/preloader.css",
+            "ltr": ":dir(ltr) .pl-progress > span"
+        },
+        {
+            "id": "preloader-reveal",
+            "rtl": ".preloader[data-variant=\"b\"]",
+            "rtlFile": "src/styles/30-components/preloader.css",
+            "ltr": ":dir(ltr) .preloader[data-variant=\"b\"]"
+        },
+        {
+            "id": "wcard-glare",
+            "rtl": ".wcard::after",
+            "rtlFile": "src/styles/30-components/wcard.css",
+            "ltr": ":dir(ltr) .wcard::after"
+        },
+        {
+            "id": "home-feat-list",
+            "rtl": ".feat-list .feat:hover",
+            "rtlFile": "src/styles/pages/home.css",
+            "ltr": ":dir(ltr) .feat-list .feat:hover",
+            "ltrFile": "src/styles/pages/home.css"
+        }
+    ]
+}

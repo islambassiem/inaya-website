@@ -1,0 +1,361 @@
+{
+    "source": "https://inaya.edu.sa/ar/alumni/ (fetched 2026-10-29); posters https://inaya.edu.sa/wp-content/uploads/2025/04/9.png … 24.png — the quotes exist only inside the posters, never in the page DOM",
+    "programs": [
+        {
+            "slug": "nuclear",
+            "label": "تقنيات الطب النووي"
+        },
+        {
+            "slug": "nursing",
+            "label": "علوم التمريض"
+        },
+        {
+            "slug": "informatics",
+            "label": "المعلوماتية الصحية"
+        },
+        {
+            "slug": "radiology",
+            "label": "العلوم الإشعاعية"
+        },
+        {
+            "slug": "respiratory",
+            "label": "العلاج التنفسي"
+        },
+        {
+            "slug": "emergency",
+            "label": "الخدمات الطبية الطارئة"
+        }
+    ],
+    "displayOrder": [
+        11,
+        9,
+        12,
+        13,
+        22,
+        24,
+        23,
+        16,
+        14,
+        20,
+        10,
+        18,
+        19,
+        15,
+        17,
+        21
+    ],
+    "contact": {
+        "phone": "920001103",
+        "extension": "155",
+        "email": "alumni@inaya.edu.sa",
+        "room": "2A-017",
+        "mapUrl": "https://www.google.com/maps/place/Inaya+Medical+Colleges/@24.8641037,46.5813876,17z/data=!3m1!4b1!4m5!3m4!1s0x3e2ee8a86c758a0d:0xa69ff1290ae5584f!8m2!3d24.8640988!4d46.5835763"
+    },
+    "stories": [
+        {
+            "poster": 9,
+            "name": "زياد النفيسه",
+            "role": "أخصائي طب نووي",
+            "roleLang": "ar",
+            "program": "تقنيات الطب النووي",
+            "cohort": "٢٠٢٣",
+            "cohortYear": 2023,
+            "quote": "حصلت على المركز الثاني في البحث العلمي على مستوى الكلية.",
+            "quoteLang": "ar",
+            "assetClass": "vector",
+            "lastVerified": "2026-10-29",
+            "textChars": 56
+        },
+        {
+            "poster": 10,
+            "name": "محمد الخباز",
+            "role": "أخصائي طب نووي",
+            "roleLang": "ar",
+            "program": "تقنيات الطب النووي",
+            "cohort": "٢٠١٩",
+            "cohortYear": 2019,
+            "quote": "تم تعييني نائب رئيس قسم الطب النووي والنظائر المشعة بمستشفى الملك حمد الجامعي التابع للخدمات الطبية الملكية بمملكة البحرين.",
+            "quoteLang": "ar",
+            "assetClass": "photo",
+            "portrait": "/assets/images/alumni/10-96.jpg",
+            "photoConsent": {
+                "status": "pending",
+                "channels": [
+                    "web"
+                ],
+                "date": null
+            },
+            "focal": "50% 36%",
+            "lastVerified": "2026-10-29",
+            "textChars": 123
+        },
+        {
+            "poster": 11,
+            "name": "بدرية الفيفي",
+            "role": "مدير إدارة مكافحة العدوى بمستشفى الرعاية المدينة بالرياض",
+            "roleLang": "ar",
+            "program": "علوم التمريض",
+            "cohort": "٢٠٢٤",
+            "cohortYear": 2024,
+            "quote": "فخورةً بكوني إحدى خريجات كلية العناية، كما أنني استطعت إدارة قسم مكافحة العدوى في المستشفى باحترافية، ونشرت أبحاثًا علمية في مجلة دولية، و حاصبة فكرة (الغطاء المرن للشق الحجري)، وحاصلة على شهادة حماية الحقوق الفكرية من الهيئة السعودية للملكية الفكرية، وأدرس حاليًا ماجستير إدارة الكوارث والطوارئ.",
+            "quoteLang": "ar",
+            "assetClass": "photo",
+            "portrait": "/assets/images/alumni/11-96.jpg",
+            "photoConsent": {
+                "status": "pending",
+                "channels": [
+                    "web"
+                ],
+                "date": null
+            },
+            "focal": "50% 36%",
+            "lastVerified": "2026-10-31",
+            "textChars": 296
+        },
+        {
+            "poster": 12,
+            "name": "مشعل الخليفي",
+            "role": "المدير التنفيذي للتمريض",
+            "roleLang": "ar",
+            "program": "علوم التمريض",
+            "cohort": "٢٠٢٣",
+            "cohortYear": 2023,
+            "quote": "أحد أكبر إنجازاتي هو تعييني كمدير تنفيذي للتمريض في شركة دياڤيرم على مستوى العالم، حيث ساهمت في تحسين جودة الرعاية المقدمة لمرضى الكلى وتطوير المبادرات التمريضية.",
+            "quoteLang": "ar",
+            "assetClass": "photo",
+            "portrait": "/assets/images/alumni/12-96.jpg",
+            "photoConsent": {
+                "status": "pending",
+                "channels": [
+                    "web"
+                ],
+                "date": null
+            },
+            "focal": "50% 36%",
+            "lastVerified": "2026-10-29",
+            "textChars": 162
+        },
+        {
+            "poster": 13,
+            "name": "سلطان الشيتي",
+            "role": "فني معلوماتية صحية",
+            "roleLang": "ar",
+            "program": "المعلوماتية الصحية",
+            "cohort": "٢٠٢٣",
+            "cohortYear": 2023,
+            "quote": "كانت أحد أهم أهدافي إكمال مرحلة البكالوريوس وتحققت بفضل الله ثم في هذا الصرح التعليمي الذي يهتم بطلابه ويساعدهم لتحقيق ما يطمحون إليه واتمنى إكمال مرحلة الماجستير في كلية العناية الطبية.",
+            "quoteLang": "ar",
+            "assetClass": "photo",
+            "portrait": "/assets/images/alumni/13-96.jpg",
+            "photoConsent": {
+                "status": "pending",
+                "channels": [
+                    "web"
+                ],
+                "date": null
+            },
+            "focal": "50% 36%",
+            "lastVerified": "2026-10-29",
+            "textChars": 186
+        },
+        {
+            "poster": 14,
+            "name": "هدى الصومالي",
+            "role": "أخصائي أشعة - مدير مشروع الأرشفة الإلكترونية لصور الأشعة PACS",
+            "roleLang": "ar",
+            "program": "العلوم الإشعاعية",
+            "cohort": "٢٠٢١",
+            "cohortYear": 2021,
+            "quote": "عملت على التحول الرقمي لنظام الأرشفة بمستشفى اليمامة مع الإمتياز التشغيلي",
+            "quoteLang": "ar",
+            "assetClass": "photo",
+            "portrait": "/assets/images/alumni/14-96.jpg",
+            "photoConsent": {
+                "status": "pending",
+                "channels": [
+                    "web"
+                ],
+                "date": null
+            },
+            "focal": "50% 36%",
+            "lastVerified": "2026-10-29",
+            "textChars": 73
+        },
+        {
+            "poster": 15,
+            "name": "مالك الشريف",
+            "role": "Manager of Respiratory Services Department",
+            "roleLang": "en",
+            "program": "العلاج التنفسي",
+            "cohort": "٢٠١٧",
+            "cohortYear": 2017,
+            "quote": "I have taken on a new management role at a recently opened hospital (Women's Health Hospital) Here are some of our Achievements: - The most challenging phase was the initial transfer to the new hospital, which was successfully completed. - Utilization of the latest equipment and ventilators in the market .",
+            "quoteLang": "en",
+            "assetClass": "photo",
+            "portrait": "/assets/images/alumni/15-96.jpg",
+            "photoConsent": {
+                "status": "pending",
+                "channels": [
+                    "web"
+                ],
+                "date": null
+            },
+            "focal": "50% 36%",
+            "lastVerified": "2026-10-29",
+            "textChars": 307
+        },
+        {
+            "poster": 16,
+            "name": "مريم آل عيد",
+            "role": null,
+            "roleLang": "ar",
+            "program": "الخدمات الطبية الطارئة",
+            "cohort": "٢٠٢٢",
+            "cohortYear": 2022,
+            "quote": "I am proud to have been certified as a Critical Care Paramedic by the Saudi Commission for Health Specialties (SCFHS) and, in the same year, to have completed the Disaster Management Officer Program with the Ministry of Health (MOH). I am also honored to be part of the MOH staff, contributing to the healthcare system in Saudi Arabia\".",
+            "quoteLang": "en",
+            "assetClass": "still-life",
+            "lastVerified": "2026-10-29",
+            "textChars": 336
+        },
+        {
+            "poster": 17,
+            "name": "فيصل البسيط",
+            "role": "Respiratory Therapist",
+            "roleLang": "en",
+            "program": "العلاج التنفسي",
+            "cohort": "٢٠١٠",
+            "cohortYear": 2010,
+            "quote": "كل واحد منكم يمتلك القدرة على تحقيق أحلامه للوصول الى أعلى القمم. قد تواجهون بعض التحديات لكن تذكروا أن النجاح لا يأتي بسهولة بل يتطلب العمل الجاد والإصرار.",
+            "quoteLang": "ar",
+            "assetClass": "photo",
+            "portrait": "/assets/images/alumni/17-96.jpg",
+            "photoConsent": {
+                "status": "pending",
+                "channels": [
+                    "web"
+                ],
+                "date": null
+            },
+            "focal": "50% 36%",
+            "lastVerified": "2026-10-29",
+            "textChars": 156
+        },
+        {
+            "poster": 18,
+            "name": "عبدالإله السهلي",
+            "role": "اخصائي طوارئ وعناية حرجة",
+            "roleLang": "ar",
+            "program": "الخدمات الطبية الطارئة",
+            "cohort": "٢٠١٩",
+            "cohortYear": 2019,
+            "quote": "الحصول على رخصة الرعاية الحرجة للنقل الطارئ CCEMTP و رخصة العناية الحرجة للاطفال وحديثي الولادة PNCCT من جامعة ميلرلاند بالتيمور والحصول على المركز الأول بالمنطقة الشرقية في الدوري العلمي في هيئة الهلال الأحمر والمركز الثالث على مستوى المملكة.",
+            "quoteLang": "ar",
+            "assetClass": "photo",
+            "portrait": "/assets/images/alumni/18-96.jpg",
+            "photoConsent": {
+                "status": "pending",
+                "channels": [
+                    "web"
+                ],
+                "date": null
+            },
+            "focal": "50% 36%",
+            "lastVerified": "2026-10-29",
+            "textChars": 243
+        },
+        {
+            "poster": 19,
+            "name": "عطا الله العتيبي",
+            "role": "مدير مشاريع نماذج الرعاية الصحية",
+            "roleLang": "ar",
+            "program": "علوم التمريض",
+            "cohort": "٢٠١٧",
+            "cohortYear": 2017,
+            "quote": "من بدايتي كممرّض ، عملتُ باجتهادٍ وطموحٍ للإرتقاء في سلّم التمريض، وصولاً إلى منصب مدير التمريض. وقد جاء ذلك ثمرةً الإلتزام بتطوير الأداء التمريضي وترسيخ معايير الجودة في رعاية المرضى. واليوم، أواصل مسيرتي الأكاديمية في مرحلة الدكتوراه .",
+            "quoteLang": "ar",
+            "assetClass": "vector",
+            "lastVerified": "2026-10-29",
+            "textChars": 237
+        },
+        {
+            "poster": 20,
+            "name": "عيسى الخليفه",
+            "role": "Emergency Medical Services and Critical Care",
+            "roleLang": "en",
+            "program": "الخدمات الطبية الطارئة",
+            "cohort": "٢٠٢٠",
+            "cohortYear": 2020,
+            "quote": "preparing my master degree and I have been working on research soon gone publish. although I've got many jobs offers after graduation and all of them in good places.",
+            "quoteLang": "en",
+            "assetClass": "photo",
+            "portrait": "/assets/images/alumni/20-96.jpg",
+            "photoConsent": {
+                "status": "pending",
+                "channels": [
+                    "web"
+                ],
+                "date": null
+            },
+            "focal": "50% 36%",
+            "lastVerified": "2026-10-29",
+            "textChars": 165
+        },
+        {
+            "poster": 21,
+            "name": "عزيزة العنزي",
+            "role": "فني تمريض",
+            "roleLang": "ar",
+            "program": "علوم التمريض",
+            "cohort": "٢٠٢٤",
+            "cohortYear": 2024,
+            "quote": null,
+            "quoteLang": "ar",
+            "assetClass": "still-life",
+            "lastVerified": "2026-10-29",
+            "textChars": 0
+        },
+        {
+            "poster": 22,
+            "name": "سحر هاشمي",
+            "role": "أخصائي تمريض",
+            "roleLang": "ar",
+            "program": "علوم التمريض",
+            "cohort": "٢٠٢٢",
+            "cohortYear": 2022,
+            "quote": "كنتُ من الأوائل على دفعتي، وأشغل الآن منصب مدرّبة تمريض في قسم الطوارئ، كما أتولى تدريب طلاب وطالبات الامتياز والإشراف عليهم.",
+            "quoteLang": "ar",
+            "assetClass": "still-life",
+            "lastVerified": "2026-10-29",
+            "textChars": 125
+        },
+        {
+            "poster": 23,
+            "name": "فاطمه الشميمري",
+            "role": "أخصائي تمريض",
+            "roleLang": "ar",
+            "program": "علوم التمريض",
+            "cohort": "٢٠٢٢",
+            "cohortYear": 2022,
+            "quote": "أشغل حاليًا منصب قائدة مسار خدمات الطفل السليم والتطعيمات في التجمع الصحي الأول بالرياض، وذلك ضمن الإدارة التنفيذية للشؤون الطبية.",
+            "quoteLang": "ar",
+            "assetClass": "still-life",
+            "lastVerified": "2026-10-29",
+            "textChars": 130
+        },
+        {
+            "poster": 24,
+            "name": "فاطمة العمري",
+            "role": "أخصائي تمريض",
+            "roleLang": "ar",
+            "program": "علوم التمريض",
+            "cohort": "٢٠٢٢",
+            "cohortYear": 2022,
+            "quote": "أتابع حاليًا دراسة الماجستير في تخصص ممارسة التمريض المتقدم من جامعة دبلن بالشراكة مع جامعة الأميرة نورة، وتعد هذه الخطوة من أهم المحطات في مسيرتي المهنية والأكاديمية.",
+            "quoteLang": "ar",
+            "assetClass": "still-life",
+            "lastVerified": "2026-10-29",
+            "textChars": 167
+        }
+    ]
+}

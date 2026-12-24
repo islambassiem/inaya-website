@@ -1,0 +1,824 @@
+{
+    "updated": "2026-11-02",
+    "source": "معلومات اعضاء هيئة التدريس-محدث.xlsx — 2026-11-02",
+    "publishConsent": {
+        "granted": "2026-11-02",
+        "by": "عمادة الكليات"
+    },
+    "programs": {
+        "prog-nmt": [
+            {
+                "name": "أ.د. إبراهيم السيد أحمد",
+                "email": "i_elsayed@inaya.edu.sa",
+                "extension": "164",
+                "nameEn": "Prof. Ibrahim Elsayed Ahmed"
+            },
+            {
+                "name": "د. حسن صلاح سراج الدين",
+                "email": "hassan.salah@inaya.edu.sa",
+                "extension": "185",
+                "nameEn": "Dr. Hassan Salah Serajeldeen"
+            },
+            {
+                "name": "أ. مصطفى السيد السيد",
+                "email": "mostafamosad@inaya.edu.sa",
+                "extension": "186",
+                "nameEn": "Mr. Mustafa Elsayed Elsayed"
+            },
+            {
+                "name": "أ. أميمة آدم أحمد",
+                "email": "omima@inaya.edu.sa",
+                "extension": "149",
+                "nameEn": "Mr. Omima Adam Ahmed"
+            },
+            {
+                "name": "د. آية أحمد سعيد",
+                "email": "ayasaeed@inaya.edu.sa",
+                "extension": "274",
+                "nameEn": "Dr. Aya Ahmed Saeed"
+            },
+            {
+                "name": "د. حازم محي الدين طنطاوى",
+                "email": "hazem.mohie@inaya.edu.sa",
+                "extension": "187",
+                "nameEn": "Dr. Hazem Mohieldin Tantawy"
+            },
+            {
+                "name": "د. محمد أحمد محمد علي",
+                "email": "msaid@inaya.edu.sa",
+                "extension": "184",
+                "nameEn": "Dr. Mohammed Ahmed Said ali"
+            },
+            {
+                "name": "أ. إسراء سلام علي",
+                "email": "eali@inaya.edu.sa",
+                "extension": "255",
+                "nameEn": "Mr. Esra Salam Ali"
+            },
+            {
+                "name": "د. سارة أحمد محمد",
+                "email": "smohamed@inaya.edu.sa",
+                "extension": "262",
+                "nameEn": "Dr. Sara Ahmed Mohamed"
+            }
+        ],
+        "prog-cls": [
+            {
+                "name": "أ. معتصم أحمد العطيه",
+                "email": "m.alatieh@inaya.edu.sa",
+                "extension": "166",
+                "nameEn": "Mr. Motasem Ahmad Al atieh"
+            },
+            {
+                "name": "أ.د. داليا محمد محسن",
+                "email": "dr.dalia@inaya.edu.sa",
+                "extension": "201",
+                "nameEn": "Prof. Dalia Mohmmed Mohsen"
+            },
+            {
+                "name": "أ. محمود الطاهر التيجاني",
+                "email": "altigani@inaya.edu.sa",
+                "extension": "174",
+                "nameEn": "Mr. Mahmoud Eltaher Eltagani"
+            },
+            {
+                "name": "أ. داليا كمال الدين حسين",
+                "email": "dkmohammed@inaya.edu.sa",
+                "extension": "260",
+                "nameEn": "Mr. Dalia Kamal eldien Hussain"
+            },
+            {
+                "name": "أ. محمد حسين عثمان",
+                "email": "husseinfagir@inaya.edu.sa",
+                "extension": "232",
+                "nameEn": "Mr. Mohammed Hussien Osman"
+            },
+            {
+                "name": "أ. محمد بابكر يوسف",
+                "email": "m_yousif@inaya.edu.sa",
+                "extension": "243",
+                "nameEn": "Mr. Mohammed Babakr Yousef"
+            },
+            {
+                "name": "د. نها خالد الاخميمي",
+                "email": "nalekhmimi@inaya.edu.sa",
+                "extension": "193",
+                "nameEn": "Dr. Nuha Khalid Alekhmimi"
+            },
+            {
+                "name": "أ. زينب علوي الخباز",
+                "email": "zalkhabbaz@inaya.edu.sa",
+                "extension": "216",
+                "nameEn": "Mr. Zainab Alawi Alkhabbaz"
+            },
+            {
+                "name": "د. مريم خليف الشمري",
+                "email": "malshammari@inaya.edu.sa",
+                "extension": "197",
+                "nameEn": "Dr. Maryam Khulaif Alshammari"
+            },
+            {
+                "name": "د. رهام عبدالله شندي",
+                "email": "rshindi@inaya.edu.sa",
+                "extension": "156",
+                "nameEn": "Dr. Reham Abdullah Shindi"
+            },
+            {
+                "name": "د. ايهاب محمد احمد",
+                "email": "e_ahmed@inaya.edu.sa",
+                "extension": "209",
+                "nameEn": "Dr. Ehab Mohammed Ahmed"
+            },
+            {
+                "name": "د. نوف سالم الجعيد",
+                "email": "naljuaid@inaya.edu.sa",
+                "extension": "256",
+                "nameEn": "Dr. Nouf Salem Aljuaid"
+            },
+            {
+                "name": "د. عبير فرحان العنزي",
+                "email": "abeeralanazi@inaya.edu.sa",
+                "extension": "180",
+                "nameEn": "Dr. Abeer Farhan Alanazi"
+            }
+        ],
+        "prog-bmt": [
+            {
+                "name": "أ. الأمير أبو عبيدة عثمان",
+                "email": "e.osman@inaya.edu.sa",
+                "extension": "182",
+                "nameEn": "Mr. El amir Abu Osman"
+            },
+            {
+                "name": "أ. داليا ميرغني سعدابي",
+                "email": "daliamirghani@inaya.edu.sa",
+                "extension": "270",
+                "nameEn": "Mr. Dalia Mirghani Saadabi"
+            },
+            {
+                "name": "أ. محمود الطاهر علي السيد",
+                "email": "mahmoud.ali@inaya.edu.sa",
+                "extension": "181",
+                "nameEn": "Mr. Mahmoud Eltaher Alseed"
+            },
+            {
+                "name": "د. عمر عثمان سعيد",
+                "email": "osaeed@inaya.edu.sa",
+                "extension": "214",
+                "nameEn": "Dr. Omer Osman Saeed"
+            },
+            {
+                "name": "د. حمد إبراهيم البدر",
+                "email": "halbadr@inaya.edu.sa",
+                "extension": "183",
+                "nameEn": "Dr. Hamad Ibrahim Albadr"
+            },
+            {
+                "name": "د. عمر محمد النور الشيخ محمد",
+                "email": "oalsheikmohammed@inaya.edu.sa",
+                "extension": "116",
+                "nameEn": "Dr. Omer Mohammedalnour Alsheikmohammed"
+            },
+            {
+                "name": "د. راميشواري بورنيما جاناردنان",
+                "email": "rjanardanan@inaya.edu.sa",
+                "extension": "147",
+                "nameEn": "Dr. Rameshwari Poornima Janardanan"
+            }
+        ],
+        "prog-rt": [
+            {
+                "name": "د. خالد علي العوام",
+                "email": "kalawam@inaya.edu.sa",
+                "extension": "108",
+                "nameEn": "Dr. Khalid Ali Al awam"
+            },
+            {
+                "name": "أ. عبد الوهاب سعيد الأحمري",
+                "email": "aalahmari@inaya.edu.sa",
+                "extension": "175",
+                "nameEn": "Mr. Abdulwahab Saeed Alahmary"
+            },
+            {
+                "name": "أ. حسن محمد العبد الله",
+                "email": "halshagag@inaya.edu.sa",
+                "extension": "157",
+                "nameEn": "Mr. Hassan Mohammed Alabdullah"
+            },
+            {
+                "name": "أ. أمل أحمد الخلفان",
+                "email": "aalkhalfan@inaya.edu.sa",
+                "extension": "145",
+                "nameEn": "Mr. Amal Ahmed Alkhalfan"
+            },
+            {
+                "name": "أ. راهين شيخ بانو",
+                "email": "rbanu@inaya.edu.sa",
+                "extension": "162",
+                "nameEn": "Mr. Rahin Shaikh Banu"
+            },
+            {
+                "name": "أ. مصطفى علي الحسن",
+                "email": "malhassan@inaya.edu.sa",
+                "extension": "230",
+                "nameEn": "Mr. Mustafa Ali Al hassan"
+            },
+            {
+                "name": "أ. ساره بشير الأحمد",
+                "email": "salahmed@inaya.edu.sa",
+                "extension": "264",
+                "nameEn": "Mr. Sara Basheer Alahmed"
+            },
+            {
+                "name": "أ. عبد الله ناصر العتيبي",
+                "email": "aalotaibi@inaya.edu.sa",
+                "extension": "258",
+                "nameEn": "Mr. Abdullah Nasser Alotaibi"
+            },
+            {
+                "name": "أ. فاطمة حبيب الجعفر",
+                "email": "faljafar@inaya.edu.sa",
+                "extension": "154",
+                "nameEn": "Mr. Fatima Habib Aljafar"
+            },
+            {
+                "name": "أ. شموخ احمد المزيني",
+                "email": "salmuzaini@inaya.edu.sa",
+                "extension": "292",
+                "nameEn": "Mr. Shamoukh Ahmed Almuzaini"
+            }
+        ],
+        "prog-dhc": [
+            {
+                "name": "أ. هدى رابح الرشيدي",
+                "email": "halrashidi@inaya.edu.sa",
+                "extension": "123",
+                "nameEn": "Mr. Huda Rabeh Alrashidi"
+            },
+            {
+                "name": "د. نمارق سمساعة فضل",
+                "email": "nfadl@inaya.edu.sa",
+                "extension": "271",
+                "nameEn": "Dr. Namarig Samsaa Fadl"
+            },
+            {
+                "name": "أ. عبير ضيف الله العمري",
+                "email": "aalamri@inaya.edu.sa",
+                "extension": "279",
+                "nameEn": "Mr. Abeer Daifallah Alamri"
+            }
+        ],
+        "prog-ems": [
+            {
+                "name": "أ. شادي محمد حبوس",
+                "email": "shadimahgoub@inaya.edu.sa",
+                "extension": "118",
+                "nameEn": "Mr. Shadi Mohamed Mohamed"
+            },
+            {
+                "name": "أ. فتحي اسماعيل سالم",
+                "email": "fathiesmael@inaya.edu.sa",
+                "extension": "231",
+                "nameEn": "Mr. Fathi Esmael Salem"
+            },
+            {
+                "name": "أ. أحمدراجا بوتنج أبو بكر",
+                "email": "aabubakar@inaya.edu.sa",
+                "extension": "172",
+                "nameEn": "Mr. Ahmedraja Putong Abubakar"
+            },
+            {
+                "name": "أ. هيثم هاني الغامدي",
+                "email": "halghamdi@inaya.edu.sa",
+                "extension": "248",
+                "nameEn": "Mr. Haitham Hani Alghamdi"
+            },
+            {
+                "name": "أ. مريم عبدالله احمد",
+                "email": "m_ahmed@inaya.edu.sa",
+                "extension": "244",
+                "nameEn": "Mr. Maryam Abdullah Ahmed"
+            },
+            {
+                "name": "أ. صالح خالد الغفيص",
+                "email": "salghafis@inaya.edu.sa",
+                "extension": "237",
+                "nameEn": "Mr. Saleh Khalid Alghafis"
+            },
+            {
+                "name": "أ. حصه عبد الرحمن النفيسة",
+                "email": "halnafisah@inaya.edu.sa",
+                "extension": "280",
+                "nameEn": "Mr. Hessah Ali Alnafisah"
+            },
+            {
+                "name": "د. البراء علي جبريل",
+                "email": "ajebreel@inaya.edu.sa",
+                "extension": "257",
+                "nameEn": "Dr. Albaraa Ali Jebreel"
+            },
+            {
+                "name": "د. علياء محمد محمد",
+                "email": "a_mohamed@inaya.edu.sa",
+                "extension": "212",
+                "nameEn": "Dr. Aliaa Mohamed Mohamed"
+            }
+        ],
+        "prog-rad": [
+            {
+                "name": "د. عبده محمد منصور",
+                "email": "a_mansour@inaya.edu.sa",
+                "extension": "158",
+                "nameEn": "Dr. Abdo Mohammed Mansour"
+            },
+            {
+                "name": "أ. سيد منصور محمد",
+                "email": "abbas@inaya.edu.sa",
+                "extension": "239",
+                "nameEn": "Mr. Sayed Mansour Mohammed"
+            },
+            {
+                "name": "أ. احمد على سليمان",
+                "email": "babiker@inaya.edu.sa",
+                "extension": "146",
+                "nameEn": "Mr. Ahmed Ali Soliman"
+            },
+            {
+                "name": "د. رفيدة البشري أحمد",
+                "email": "rahmed@inaya.edu.sa",
+                "extension": "249",
+                "nameEn": "Dr. Rufida Elbushra Ahemd"
+            },
+            {
+                "name": "أ. مرام محمد أحمد",
+                "email": "mahmed@inaya.edu.sa",
+                "extension": "281",
+                "nameEn": "Mr. Maram Mohammed Ahmed"
+            },
+            {
+                "name": "أ. الشقحاء ناصر السبيعي",
+                "email": "aalsubaie@inaya.edu.sa",
+                "extension": "286",
+                "nameEn": "Mr. Alshaqhaa Nasser Alsubaie"
+            }
+        ],
+        "prog-hi": [
+            {
+                "name": "د. شرفي مصطفى مصطفى",
+                "email": "sharfi@inaya.edu.sa",
+                "extension": "241",
+                "nameEn": "Dr. Sharfi Mustafa Mustafa"
+            },
+            {
+                "name": "أ. هيفاء طلال الدامري",
+                "email": "haldamiri@inaya.edu.sa",
+                "extension": "189",
+                "nameEn": "Mr. Haifa Talal Aldamiri"
+            },
+            {
+                "name": "د. زوليخه عبدالكريم الصومالي",
+                "email": "zalsomali@inaya.edu.sa",
+                "extension": "265",
+                "nameEn": "Dr. Zawlikhah Abdulkarim Alsomali"
+            },
+            {
+                "name": "د. محمد علي النيل",
+                "email": "malneel@inaya.edu.sa",
+                "extension": "268",
+                "nameEn": "Dr. Mohammed Mahgoub Alneel"
+            },
+            {
+                "name": "أ. زياد سفر أبومديني",
+                "email": "zabumadini@inaya.edu.sa",
+                "extension": "234",
+                "nameEn": "Mr. Ziyad Safar Abumadini"
+            },
+            {
+                "name": "أ. فدوى كنعان الكنعان",
+                "email": "falkanaan@inaya.edu.sa",
+                "extension": "196",
+                "nameEn": "Mr. Fadwa Kanaan AlKanaan"
+            }
+        ],
+        "prog-ha": [
+            {
+                "name": "أ. هند ديوري قاسم",
+                "email": "hqasem@inaya.edu.sa",
+                "extension": "106",
+                "nameEn": "Mr. Hind Diouri ep Qasem"
+            },
+            {
+                "name": "د. محمد نور عكور",
+                "email": "mokour@inaya.edu.sa",
+                "extension": "247",
+                "nameEn": "Dr. Mohammad Noor Okour"
+            },
+            {
+                "name": "د. جافيد رئيس خان",
+                "email": "jkhan@inaya.edu.sa",
+                "extension": "235",
+                "nameEn": "Dr. Javed Rais Khan"
+            },
+            {
+                "name": "د. رفيع الدين شيخ محمد",
+                "email": "rmohammed@inaya.edu.sa",
+                "extension": "152",
+                "nameEn": "Dr. Rafiuddin Shaik Mohammed"
+            }
+        ],
+        "college-nursing": [
+            {
+                "name": "أ. هناء عيسى محمد",
+                "email": "hhammad@inaya.edu.sa",
+                "extension": "150",
+                "nameEn": "Mr. Hana Issa Mohamed"
+            },
+            {
+                "name": "د. روحيه صلاح دغيم",
+                "email": "dr.rawhia@inaya.edu.sa",
+                "extension": "210",
+                "nameEn": "Dr. Rawhia Salah Elsayed"
+            },
+            {
+                "name": "أ. ألفونسا ماري جوزيف",
+                "email": "ajoseph@inaya.edu.sa",
+                "extension": "272",
+                "nameEn": "Mr. Alphonsa  Mary Joseph"
+            },
+            {
+                "name": "د. أماني إبراهيم عزالدين",
+                "email": "aezzeldin@inaya.edu.sa",
+                "extension": "275",
+                "nameEn": "Dr. Amany Ibrahim Ezzeldin"
+            },
+            {
+                "name": "د. عبده منصور الحصامي",
+                "email": "aalhusami@inaya.edu.sa",
+                "extension": "246",
+                "nameEn": "Dr. Abdo Mansoor Alhusami"
+            },
+            {
+                "name": "د. سعد الله عبد الله عبد الله",
+                "email": "aabdala@inaya.edu.sa",
+                "extension": "173",
+                "nameEn": "Dr. Saad alla Abdad alla Abd ala"
+            },
+            {
+                "name": "د. دعاء لطفي القرش",
+                "email": "doaa@inaya.edu.sa",
+                "extension": "139",
+                "nameEn": "Dr. Doaa Lotfi Alqersh"
+            },
+            {
+                "name": "د. هبه إبراهيم إبراهيم",
+                "email": "hebamohamed@inaya.edu.sa",
+                "extension": "198",
+                "nameEn": "Dr. Heba Ibrahim Ibrahim"
+            },
+            {
+                "name": "د. إيمان حافظ هجرسي",
+                "email": "ehagrasy@inaya.edu.sa",
+                "extension": "125",
+                "nameEn": "Dr. Eman Hafez Hagrasy"
+            },
+            {
+                "name": "أ. تغريد عبدالله الزهراني",
+                "email": "talzahrani@inaya.edu.sa",
+                "extension": "159",
+                "nameEn": "Mr. Taghreed Abdullah Alzahrani"
+            },
+            {
+                "name": "د. فردوسه جان",
+                "email": "fjan@inaya.edu.sa",
+                "extension": "225",
+                "nameEn": "Dr. Firdousa Jan"
+            },
+            {
+                "name": "د. منيره سمير غراب",
+                "email": "mghorab@inaya.edu.sa",
+                "extension": "213",
+                "nameEn": "Dr. Mounira Abdelhadi Ghorab"
+            },
+            {
+                "name": "أ. أسامة حاسن الطلحي",
+                "email": "oaltalhi@inaya.edu.sa",
+                "extension": "229",
+                "nameEn": "Mr. Osama Hassen Altalhi"
+            },
+            {
+                "name": "د. ساره رضا شهود",
+                "email": "sshohood@inaya.edu.sa",
+                "extension": "224",
+                "nameEn": "Dr. Sarah Reda Shohood"
+            },
+            {
+                "name": "د. احمد مسعود محمد",
+                "email": "amohamed@inaya.edu.sa",
+                "extension": "293",
+                "nameEn": "Dr. Ahmed Ali Mohamed"
+            },
+            {
+                "name": "أ. ساره ابراهيم العبلان",
+                "email": "salablan@inaya.edu.sa",
+                "extension": "143",
+                "nameEn": "Mr. Sarah Ibrahim Alablan"
+            },
+            {
+                "name": "د. اسلام مختار الجعبرى",
+                "email": "ielgaabary@inaya.edu.sa",
+                "extension": "294",
+                "nameEn": "Dr. Islam Mokhtar Elgaabary"
+            },
+            {
+                "name": "د. هند محمد علام",
+                "email": "hallam@inaya.edu.sa",
+                "extension": "295",
+                "nameEn": "Dr. Hend Mohamed Allam"
+            },
+            {
+                "name": "أ. منى عوض الله الحربي",
+                "email": "m_alharbi@inaya.edu.sa",
+                "extension": "259",
+                "nameEn": "Mr. Mona Awadh allah Alharbi"
+            }
+        ],
+        "first-year": [
+            {
+                "name": "أ. ريم دحيم الشهري",
+                "email": "reem@inaya.edu.sa",
+                "extension": "208",
+                "nameEn": "Mr. Reem Dhem Alshihre"
+            },
+            {
+                "name": "أ. ولاء الدين صلاح أحمد",
+                "email": "walaeldin@inaya.edu.sa",
+                "extension": "178",
+                "nameEn": "Mr. Walaeldin Salaheldin Ahemd"
+            },
+            {
+                "name": "أ. عبد الله محمد قاسم",
+                "email": "a.gasim@inaya.edu.sa",
+                "extension": "122",
+                "nameEn": "Mr. Abdullah Mohammed Gasim"
+            },
+            {
+                "name": "أ. عبد الله أحمد صابوني",
+                "email": "alsabooni@inaya.edu.sa",
+                "extension": "171",
+                "nameEn": "Mr. Abdullah Ahmed Sabuni"
+            },
+            {
+                "name": "أ. ريم سعود المعشوق",
+                "email": "reem.almashouq@inaya.edu.sa",
+                "extension": "130",
+                "nameEn": "Mr. Reem Saud Al mashhouq"
+            },
+            {
+                "name": "أ. وردة سعد الكثيري",
+                "email": "warda@inaya.edu.sa",
+                "extension": "267",
+                "nameEn": "Mr. Warda Saad Alktheri"
+            },
+            {
+                "name": "د. زياد أحمد محمد",
+                "email": "zmohammed@inaya.edu.sa",
+                "extension": "190",
+                "nameEn": "Dr. Zyad Ahmed Mohammed"
+            },
+            {
+                "name": "أ. هيام عبد العواصي",
+                "email": "halawasi@inaya.edu.sa",
+                "extension": "261",
+                "nameEn": "Mr. Hiam Abdullah Al awasi"
+            },
+            {
+                "name": "د. محمد رجب يوسف",
+                "email": "myoussef@inaya.edu.sa",
+                "extension": "228",
+                "nameEn": "Dr. Mohamed Ragab Youssef"
+            },
+            {
+                "name": "د. جميل علوان مقراض",
+                "email": "jameel@inaya.edu.sa",
+                "extension": "179",
+                "nameEn": "Dr. Jameel Alwan Megrad"
+            },
+            {
+                "name": "أ. ندى حسن العمراني",
+                "email": "nalamrani@inaya.edu.sa",
+                "extension": "140",
+                "nameEn": "Mr. Nada Hassan Alamrani"
+            },
+            {
+                "name": "أ.د. سعيد اختر",
+                "email": "sakhtar@inaya.edu.sa",
+                "extension": "227",
+                "nameEn": "Prof. Saeed Akhtar"
+            },
+            {
+                "name": "أ. فاطمة حسين العلي",
+                "email": "falali@inaya.edu.sa",
+                "extension": "263",
+                "nameEn": "Mr. Fatimah Hussain Alali"
+            },
+            {
+                "name": "أ. نوره سعد الشعيل",
+                "email": "nalshuail@inaya.edu.sa",
+                "extension": "126",
+                "nameEn": "Mr. Nora Saad Alshuail"
+            },
+            {
+                "name": "أ. رزان عبد الله السلطان",
+                "email": "ralsultan@inaya.edu.sa",
+                "extension": "188",
+                "nameEn": "Mr. Razan Abdullah Alsultan"
+            },
+            {
+                "name": "أ. ندى عبد الله آل ردعان",
+                "email": "nalrdan@inaya.edu.sa",
+                "extension": "160",
+                "nameEn": "Mr. Nada Abdullah Alrdan"
+            },
+            {
+                "name": "د. محمد صلاح خليل",
+                "email": "mkhaleel@inaya.edu.sa",
+                "extension": "153",
+                "nameEn": "Dr. Mohammed Salah Khaleel"
+            },
+            {
+                "name": "أ. هديل ابراهيم الاسود",
+                "email": "halaswad@inaya.edu.sa",
+                "extension": "254",
+                "nameEn": "Mr. Hadeel Ibrahim Alaswad"
+            },
+            {
+                "name": "د. سماح محمد دلي",
+                "email": "sdulli@inaya.edu.sa",
+                "extension": "151",
+                "nameEn": "Dr. Samah Mohamad Dulli"
+            },
+            {
+                "name": "أ. انتصار غربي الشمري",
+                "email": "ealshammari@inaya.edu.sa",
+                "extension": "289",
+                "nameEn": "Mr. Entesar Gharbi Alshammari"
+            },
+            {
+                "name": "د. محمد سعيد جفشر",
+                "email": "mjafshar@inaya.edu.sa",
+                "extension": "273",
+                "nameEn": "Dr. Mohammed Ali Jafshar"
+            },
+            {
+                "name": "د. نسرين علي شاوش",
+                "email": "nshawush@inaya.edu.sa",
+                "extension": "242",
+                "nameEn": "Dr. Nessreen Ali Shawush"
+            },
+            {
+                "name": "أ. زياد علي الزهراني",
+                "email": "zalzahrani@inaya.edu.sa",
+                "extension": "240",
+                "nameEn": "Mr. Ziyad Ali Alzahrani"
+            }
+        ],
+        "grad-nmt": [
+            {
+                "name": "أ.د. إبراهيم السيد أحمد",
+                "email": "i_elsayed@inaya.edu.sa",
+                "extension": "164",
+                "nameEn": "Prof. Ibrahim Elsayed Ahmed"
+            },
+            {
+                "name": "د. حسن صلاح سراج الدين",
+                "email": "hassan.salah@inaya.edu.sa",
+                "extension": "185",
+                "nameEn": "Dr. Hassan Salah Serajeldeen"
+            },
+            {
+                "name": "د. آية أحمد سعيد",
+                "email": "ayasaeed@inaya.edu.sa",
+                "extension": "274",
+                "nameEn": "Dr. Aya Ahmed Saeed"
+            },
+            {
+                "name": "د. حازم محي الدين طنطاوى",
+                "email": "hazem.mohie@inaya.edu.sa",
+                "extension": "187",
+                "nameEn": "Dr. Hazem Mohieldin Tantawy"
+            },
+            {
+                "name": "د. محمد أحمد محمد علي",
+                "email": "msaid@inaya.edu.sa",
+                "extension": "184",
+                "nameEn": "Dr. Mohammed Ahmed Said ali"
+            },
+            {
+                "name": "د. سارة أحمد محمد",
+                "email": "smohamed@inaya.edu.sa",
+                "extension": "262",
+                "nameEn": "Dr. Sara Ahmed Mohamed"
+            },
+            {
+                "name": "د. محمد نور عكور",
+                "email": "mokour@inaya.edu.sa",
+                "extension": "247",
+                "nameEn": "Dr. Mohammad Noor Okour"
+            },
+            {
+                "name": "د. جافيد رئيس خان",
+                "email": "jkhan@inaya.edu.sa",
+                "extension": "235",
+                "nameEn": "Dr. Javed Rais Khan"
+            },
+            {
+                "name": "أ.د. سعيد اختر",
+                "email": "sakhtar@inaya.edu.sa",
+                "extension": "227",
+                "nameEn": "Prof. Saeed Akhtar"
+            }
+        ],
+        "grad-cls": [
+            {
+                "name": "أ.د. داليا محمد محسن",
+                "email": "dr.dalia@inaya.edu.sa",
+                "extension": "201",
+                "nameEn": "Prof. Dalia Mohmmed Mohsen"
+            },
+            {
+                "name": "د. نها خالد الاخميمي",
+                "email": "nalekhmimi@inaya.edu.sa",
+                "extension": "193",
+                "nameEn": "Dr. Nuha Khalid Alekhmimi"
+            },
+            {
+                "name": "د. مريم خليف الشمري",
+                "email": "malshammari@inaya.edu.sa",
+                "extension": "197",
+                "nameEn": "Dr. Maryam Khulaif Alshammari"
+            },
+            {
+                "name": "د. رهام عبدالله شندي",
+                "email": "rshindi@inaya.edu.sa",
+                "extension": "156",
+                "nameEn": "Dr. Reham Abdullah Shindi"
+            },
+            {
+                "name": "د. ايهاب محمد احمد",
+                "email": "e_ahmed@inaya.edu.sa",
+                "extension": "209",
+                "nameEn": "Dr. Ehab Mohammed Ahmed"
+            },
+            {
+                "name": "د. نوف سالم الجعيد",
+                "email": "naljuaid@inaya.edu.sa",
+                "extension": "256",
+                "nameEn": "Dr. Nouf Salem Aljuaid"
+            },
+            {
+                "name": "د. محمد نور عكور",
+                "email": "mokour@inaya.edu.sa",
+                "extension": "247",
+                "nameEn": "Dr. Mohammad Noor Okour"
+            },
+            {
+                "name": "د. جافيد رئيس خان",
+                "email": "jkhan@inaya.edu.sa",
+                "extension": "235",
+                "nameEn": "Dr. Javed Rais Khan"
+            },
+            {
+                "name": "أ.د. سعيد اختر",
+                "email": "sakhtar@inaya.edu.sa",
+                "extension": "227",
+                "nameEn": "Prof. Saeed Akhtar"
+            }
+        ],
+        "grad-rt": [
+            {
+                "name": "د. خالد علي العوام",
+                "email": "kalawam@inaya.edu.sa",
+                "extension": "108",
+                "nameEn": "Dr. Khalid Ali Al awam"
+            },
+            {
+                "name": "د. محمد نور عكور",
+                "email": "mokour@inaya.edu.sa",
+                "extension": "247",
+                "nameEn": "Dr. Mohammad Noor Okour"
+            },
+            {
+                "name": "د. جافيد رئيس خان",
+                "email": "jkhan@inaya.edu.sa",
+                "extension": "235",
+                "nameEn": "Dr. Javed Rais Khan"
+            },
+            {
+                "name": "أ.د. سعيد اختر",
+                "email": "sakhtar@inaya.edu.sa",
+                "extension": "227",
+                "nameEn": "Prof. Saeed Akhtar"
+            }
+        ]
+    }
+}

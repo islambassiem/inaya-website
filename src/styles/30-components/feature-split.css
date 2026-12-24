@@ -1,0 +1,98 @@
+
+.feature-split {
+    display: grid;
+    grid-template-columns: minmax(0, 1.85fr) minmax(0, 1fr);
+    gap: 0;
+    align-items: center;
+}
+
+.feature-split .fs-media {
+    grid-column: 1;
+    grid-row: 1;
+    position: relative;
+    z-index: 1;
+    margin: 0;
+}
+
+.feature-split .fs-media img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-frame);
+}
+
+.feature-split .fs-card {
+    grid-column: 2;
+    grid-row: 1;
+    position: relative;
+    z-index: 3;
+    inset-inline-start: clamp(-4rem, -5vw, -2rem);
+    padding: clamp(1.5rem, 2.4vw, 2.2rem);
+    background: var(--paper);
+    border: 1px solid var(--line-soft);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-float);
+}
+
+.feature-split-reverse .fs-media {
+    grid-column: 2;
+}
+
+.feature-split-reverse .fs-card {
+    grid-column: 1;
+    inset-inline: auto clamp(-4rem, -5vw, -2rem);
+}
+
+.feature-split-cards .fs-card {
+    inset-inline: 0;
+    padding: 0;
+    background: none;
+    border: 0;
+    box-shadow: none;
+}
+
+@media (width >= 1081px) {
+    .feature-split-cards {
+        grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+        gap: var(--space-6);
+        align-items: stretch;
+    }
+
+    .feature-split-cards .fs-media,
+    .feature-split-cards .fs-media picture {
+        display: block;
+        block-size: 100%;
+    }
+
+    .feature-split-cards .fs-media img {
+        block-size: 100%;
+        min-block-size: 320px;
+        aspect-ratio: auto;
+    }
+
+    .feature-split-cards .fs-card {
+        align-self: center;
+    }
+}
+
+@media (width <= 1080px) {
+    .feature-split {
+        grid-template-columns: 1fr;
+        gap: var(--space-5);
+    }
+
+    .feature-split .fs-media,
+    .feature-split-reverse .fs-media {
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    .feature-split .fs-card,
+    .feature-split-reverse .fs-card {
+        grid-column: 1;
+        grid-row: 2;
+        inset-inline: 0;
+    }
+}

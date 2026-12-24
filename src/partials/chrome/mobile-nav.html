@@ -1,0 +1,29 @@
+<div
+    class="mobile-nav"
+    id="mobileNav"
+    role="dialog"
+    aria-modal="true"
+    aria-label="{{t:mobileNav.aria}}"
+    tabindex="-1"
+    hidden
+    inert
+>
+    <div class="m-top">
+        <picture>
+            <source type="image/webp" srcset="/assets/images/brand/logo-on-dark-mono.webp" />
+            <img src="/assets/images/brand/logo-on-dark-mono.png" width="444" height="88" alt="{{t:brand.name}}" />
+        </picture>
+        <button type="button" class="m-close" id="menuClose" aria-label="{{t:mobileNav.closeAria}}"></button>
+    </div>
+    <div class="m-body">
+        {{langRow}}
+        <!-- @nav-links group="about" style="mobile" -->
+        <!-- @nav-links group="programs" style="mobile" -->
+        <!-- @nav-links group="academic" style="mobile" -->
+        <!-- @nav-links group="units" style="mobile" -->
+        <!-- @nav-links group="library" style="mobile" -->
+        <!-- @nav-links group="careers" style="mobile" -->
+        <!-- @nav-links group="tour" style="mobile" -->
+        <!-- @nav-links group="admission" style="mobile-cta" -->
+    </div>
+</div>

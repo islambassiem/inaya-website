@@ -1,0 +1,3356 @@
+{
+    "outputDir": "public/assets/images/photos",
+    "budget": {
+        "avif1280MaxBytes": 174080,
+        "programAvif1280MaxBytes": 131072,
+        "newsMaxBytes": 131072,
+        "newsFeedMaxBytes": 430080,
+        "labAvif1280MaxBytes": 131072,
+        "labPageMaxBytes": 393216
+    },
+    "variants": {
+        "widths": [
+            640,
+            960,
+            1280,
+            1920
+        ],
+        "avifQuality": 75,
+        "webpQuality": 78,
+        "jpegWidth": 1280,
+        "jpegQuality": 82
+    },
+    "photos": [
+        {
+            "file": "4 (1).png",
+            "sha256": "8e02b550f89d8a45de9c15a07ecd380129459c669d92f6454741b767852cf2a2",
+            "slug": "students-ventilator-lab",
+            "alt": "طالبات كليات العناية الطبية يتدرّبن على جهاز التنفس الاصطناعي في مختبر المحاكاة",
+            "page": "/about/#who-we-are",
+            "spare": true,
+            "width": 1280,
+            "height": 720
+        },
+        {
+            "file": "3 (2).png",
+            "sha256": "cdb8c1c24efd72382fcfd8d8318d73a0a1c88bf3ed99e4fd0529ff045930e828",
+            "slug": "respiratory-simulation",
+            "alt": "طالب العلاج التنفسي يتدرّب على أجهزة التنفس والموجات فوق الصوتية في مختبر المحاكاة",
+            "page": "/#practical",
+            "width": 1280,
+            "height": 720
+        },
+        {
+            "file": "8.png",
+            "sha256": "cee5e9d8e9bca111623f0ffbf573bab5d0ae0a4c00e44f3dcb6485bbbba48178",
+            "slug": "clinical-laboratory",
+            "alt": "طلاب علوم المختبرات الإكلينيكية أثناء العمل في المختبر",
+            "page": "/units/scientific-research/#objectives",
+            "spare": true,
+            "width": 1280,
+            "height": 720,
+            "altEn": "Clinical Laboratory Sciences students working in the laboratory"
+        },
+        {
+            "file": "1 (5).png",
+            "sha256": "28d42dcb6a85b6405b82224df0b4b171e545340dfbe8b8fd5fbb7413fde3de99",
+            "slug": "clinical-simulation",
+            "alt": "طالب يفحص مجسّم المحاكاة بالسماعة الطبية أثناء التدريب الإكلينيكي",
+            "page": "/units/scientific-research/#objectives",
+            "width": 1280,
+            "height": 720,
+            "altEn": "A student examines a simulation manikin with a stethoscope during clinical training"
+        },
+        {
+            "file": "7 (2).png",
+            "sha256": "8d590a8404533ceaeeff252f8dc3c796a4dea63840368386e77e0d8e239c3042",
+            "slug": "research-lab",
+            "alt": "طالب يستخدم جهاز الطرد المركزي في مختبر الأبحاث",
+            "width": 1280,
+            "height": 720,
+            "budget": {
+                "avif1280MaxBytes": 53248
+            },
+            "page": "/#about"
+        },
+        {
+            "file": "3.png",
+            "sha256": "dd4ba8628998cf9ec76b09fc51d8681c50cdf991c8702ba628a51e6c2ed2ec62",
+            "slug": "why-1",
+            "alt": "طالبان بالمعاطف البيضاء يدرسان مجسّمًا للقلب في معمل التشريح",
+            "page": "/#why",
+            "art": [
+                {
+                    "id": "d",
+                    "ratio": "3:4",
+                    "widths": [
+                        480,
+                        720,
+                        960
+                    ],
+                    "width": 960,
+                    "height": 1280
+                },
+                {
+                    "id": "m",
+                    "ratio": "4:3",
+                    "widths": [
+                        640,
+                        960,
+                        1280
+                    ],
+                    "width": 1280,
+                    "height": 960
+                }
+            ],
+            "sizes": {
+                "d": "(min-width: 768px) 24vw",
+                "m": "92vw"
+            },
+            "altEn": "Two students in lab coats studying a heart model in the anatomy lab"
+        },
+        {
+            "file": "1.png",
+            "sha256": "634650f15e9f269d595d0ca78a02edcd741c8fb1ef21e1fbccc9084b975b5fdd",
+            "slug": "why-2",
+            "alt": "ثلاث طالبات يعملن بالمجهر والماصّات في مختبر حديث",
+            "page": "/#why",
+            "art": [
+                {
+                    "id": "d",
+                    "ratio": "3:4",
+                    "widths": [
+                        480,
+                        720,
+                        960
+                    ],
+                    "width": 960,
+                    "height": 1280
+                },
+                {
+                    "id": "m",
+                    "ratio": "4:3",
+                    "widths": [
+                        640,
+                        960,
+                        1280
+                    ],
+                    "width": 1280,
+                    "height": 960
+                }
+            ],
+            "sizes": {
+                "d": "(min-width: 768px) 24vw",
+                "m": "92vw"
+            },
+            "altEn": "Three female students working with a microscope and pipettes in a modern lab"
+        },
+        {
+            "file": "2.png",
+            "sha256": "0f607ffab6d9d7de111adb33f9ee13dc2f333f9c116d1940c0e977faa3dd3c3a",
+            "slug": "why-3",
+            "alt": "لقطة واسعة لمختبر حديث بمقاعد عمل وأجهزة متقدمة",
+            "page": "/#why",
+            "art": [
+                {
+                    "id": "d",
+                    "ratio": "3:4",
+                    "widths": [
+                        480,
+                        720,
+                        960
+                    ],
+                    "width": 960,
+                    "height": 1280
+                },
+                {
+                    "id": "m",
+                    "ratio": "4:3",
+                    "widths": [
+                        640,
+                        960,
+                        1280
+                    ],
+                    "width": 1280,
+                    "height": 960
+                }
+            ],
+            "sizes": {
+                "d": "(min-width: 768px) 24vw",
+                "m": "92vw"
+            },
+            "altEn": "A wide view of a modern laboratory with workbenches and advanced equipment"
+        },
+        {
+            "file": "7.png",
+            "sha256": "0fa999960e6fd73f30bac864045a678324d36c2efef2cb7a5ed31f1b0ebd33a9",
+            "slug": "why-4",
+            "alt": "قاعة مختبر حديثة بطاولات عمل ومجهر وسبّورة بيضاء",
+            "page": "/#why",
+            "art": [
+                {
+                    "id": "d",
+                    "ratio": "3:4",
+                    "widths": [
+                        480,
+                        720,
+                        960
+                    ],
+                    "width": 960,
+                    "height": 1280
+                },
+                {
+                    "id": "m",
+                    "ratio": "4:3",
+                    "widths": [
+                        640,
+                        960,
+                        1280
+                    ],
+                    "width": 1280,
+                    "height": 960
+                }
+            ],
+            "sizes": {
+                "d": "(min-width: 768px) 24vw",
+                "m": "92vw"
+            },
+            "altEn": "A modern teaching lab with workbenches, a microscope and a whiteboard"
+        },
+        {
+            "file": "Inaya-HQ.jpg",
+            "sha256": "57349e1fe8544d661aeb8dc2f23ae65cf0b4f877e81344d35013bbfac673e322",
+            "slug": "research-microscope",
+            "alt": "مختص يشغّل جهاز المجهر الإلكتروني في مختبر الكليات بحضور عدد من الزوار",
+            "altEn": "A specialist operating the electron microscope in the Colleges' lab as visitors look on",
+            "page": "/#research",
+            "widths": [
+                640,
+                960,
+                1280
+            ],
+            "width": 1280,
+            "height": 720
+        }
+    ],
+    "programs": [
+        {
+            "slug": "prog-cls",
+            "file": "علوم المختبرات الإكلينيكية.png",
+            "sha256": "d8521793931e4ac2fcf00674a3536ad83ea89d339fd04899dfa4133330fcb65d",
+            "pages": [
+                "prog-cls",
+                "grad-cls"
+            ],
+            "alt": "طلاب بالمعاطف البيضاء يفحصون عينات بالمجهر ويعملون بالماصّات في مختبر علوم المختبرات",
+            "altEn": "Students in lab coats examining samples under a microscope and pipetting in the clinical laboratory",
+            "altSource": "operator",
+            "review": {
+                "segregation": "cleared",
+                "by": "editorial review",
+                "date": "2026-12-09"
+            },
+            "permission": {
+                "granted": "2026-12-09",
+                "by": "the colleges"
+            },
+            "art": [
+                {
+                    "id": "d",
+                    "ratio": "3:2",
+                    "widths": [
+                        640,
+                        960,
+                        1080
+                    ],
+                    "width": 1080,
+                    "height": 720
+                },
+                {
+                    "id": "m",
+                    "ratio": "4:5",
+                    "widths": [
+                        480,
+                        720,
+                        864
+                    ],
+                    "width": 864,
+                    "height": 1080
+                }
+            ],
+            "sizes": {
+                "d": "(min-width: 1080px) 40vw, 92vw",
+                "m": "92vw"
+            }
+        },
+        {
+            "slug": "prog-dhc",
+            "file": "صحة الفم والأسنان.png",
+            "sha256": "7afc2f534fda51f37740a6f023af745a7c64eb2f77fb15dad132b2a1a3485b25",
+            "pages": [
+                "prog-dhc"
+            ],
+            "alt": "طلاب يتدرّبون على مجسّم أسنان في عيادة تدريب الأسنان",
+            "altEn": "Students practising on a dental model in the dental training clinic",
+            "altSource": "operator",
+            "review": {
+                "segregation": "cleared",
+                "by": "editorial review",
+                "date": "2026-12-09"
+            },
+            "permission": {
+                "granted": "2026-12-09",
+                "by": "the colleges"
+            },
+            "art": [
+                {
+                    "id": "d",
+                    "ratio": "3:2",
+                    "widths": [
+                        640,
+                        960,
+                        1080
+                    ],
+                    "width": 1080,
+                    "height": 720
+                },
+                {
+                    "id": "m",
+                    "ratio": "4:5",
+                    "widths": [
+                        480,
+                        720,
+                        864
+                    ],
+                    "width": 864,
+                    "height": 1080
+                }
+            ],
+            "sizes": {
+                "d": "(min-width: 1080px) 40vw, 92vw",
+                "m": "92vw"
+            }
+        },
+        {
+            "slug": "prog-nmt",
+            "file": "تقنيات الطب النووي.png",
+            "sha256": "b8cc5da058f61cf59d373018d65421e8e929f58f4767b3faca9690511f87d1e4",
+            "pages": [
+                "prog-nmt",
+                "grad-nmt"
+            ],
+            "alt": "طلاب أمام جهاز تصوير وشاشات تعرض صور الطب النووي",
+            "altEn": "Students at an imaging scanner and screens showing nuclear medicine images",
+            "altSource": "operator",
+            "review": {
+                "segregation": "cleared",
+                "by": "editorial review",
+                "date": "2026-12-09"
+            },
+            "permission": {
+                "granted": "2026-12-09",
+                "by": "the colleges"
+            },
+            "art": [
+                {
+                    "id": "d",
+                    "ratio": "3:2",
+                    "widths": [
+                        640,
+                        960,
+                        1080
+                    ],
+                    "width": 1080,
+                    "height": 720
+                },
+                {
+                    "id": "m",
+                    "ratio": "4:5",
+                    "widths": [
+                        480,
+                        720,
+                        864
+                    ],
+                    "width": 864,
+                    "height": 1080
+                }
+            ],
+            "sizes": {
+                "d": "(min-width: 1080px) 40vw, 92vw",
+                "m": "92vw"
+            }
+        },
+        {
+            "slug": "prog-rad",
+            "file": "العلوم الإشعاعية.png",
+            "sha256": "912c1b99207dad9da3858477d554008c4ab6d3c875975ed0f0365ece9498a39b",
+            "pages": [
+                "prog-rad"
+            ],
+            "alt": "طلاب يراجعون صور أشعة للصدر على شاشات بجوار غرفة الأشعة",
+            "altEn": "Students reviewing chest X-ray images on screens beside the X-ray room",
+            "altSource": "operator",
+            "review": {
+                "segregation": "cleared",
+                "by": "editorial review",
+                "date": "2026-12-09"
+            },
+            "permission": {
+                "granted": "2026-12-09",
+                "by": "the colleges"
+            },
+            "art": [
+                {
+                    "id": "d",
+                    "ratio": "3:2",
+                    "widths": [
+                        640,
+                        960,
+                        1080
+                    ],
+                    "width": 1080,
+                    "height": 720
+                },
+                {
+                    "id": "m",
+                    "ratio": "4:5",
+                    "widths": [
+                        480,
+                        720,
+                        864
+                    ],
+                    "width": 864,
+                    "height": 1080
+                }
+            ],
+            "sizes": {
+                "d": "(min-width: 1080px) 40vw, 92vw",
+                "m": "92vw"
+            }
+        },
+        {
+            "slug": "prog-ems",
+            "file": "الخدمات الطبية الطارئة (2).png",
+            "sha256": "a160e194d6f21eb1e6ae5eb0d7c51dbdf9ad4859930bda080a585f41c8a7bd85",
+            "pages": [
+                "prog-ems"
+            ],
+            "alt": "طالبان بالزي الطبي يجهّزان نقالة وحقيبة إسعاف بجوار سيارة إسعاف تدريبية",
+            "altEn": "Two students in scrubs preparing a stretcher and an emergency kit beside a training ambulance",
+            "altSource": "operator",
+            "review": {
+                "segregation": "cleared",
+                "by": "editorial review",
+                "date": "2026-12-09"
+            },
+            "permission": {
+                "granted": "2026-12-09",
+                "by": "the colleges"
+            },
+            "art": [
+                {
+                    "id": "d",
+                    "ratio": "3:2",
+                    "widths": [
+                        640,
+                        960,
+                        1080
+                    ],
+                    "width": 1080,
+                    "height": 720
+                },
+                {
+                    "id": "m",
+                    "ratio": "4:5",
+                    "widths": [
+                        480,
+                        720,
+                        864
+                    ],
+                    "width": 864,
+                    "height": 1080
+                }
+            ],
+            "sizes": {
+                "d": "(min-width: 1080px) 40vw, 92vw",
+                "m": "92vw"
+            }
+        },
+        {
+            "slug": "prog-rt",
+            "file": "العلاج التنفسي.jpeg",
+            "sha256": "c1fac8f242c753a858389e3814dd85cab64216e041b8d60b9c2c1d7d1bddefa7",
+            "pages": [
+                "prog-rt",
+                "grad-rt"
+            ],
+            "alt": "طلاب يضبطون جهاز تنفس صناعي موصولًا بمجسّم مريض",
+            "altEn": "Students adjusting a ventilator connected to a patient manikin",
+            "altSource": "operator",
+            "review": {
+                "segregation": "cleared",
+                "by": "editorial review",
+                "date": "2026-12-09"
+            },
+            "permission": {
+                "granted": "2026-12-09",
+                "by": "the colleges"
+            },
+            "art": [
+                {
+                    "id": "d",
+                    "ratio": "3:2",
+                    "widths": [
+                        640,
+                        960,
+                        1080
+                    ],
+                    "width": 1080,
+                    "height": 720
+                },
+                {
+                    "id": "m",
+                    "ratio": "4:5",
+                    "widths": [
+                        480,
+                        720,
+                        864
+                    ],
+                    "width": 864,
+                    "height": 1080
+                }
+            ],
+            "sizes": {
+                "d": "(min-width: 1080px) 40vw, 92vw",
+                "m": "92vw"
+            }
+        },
+        {
+            "slug": "prog-bmt",
+            "file": "التقنية الطبية الحيوية.png",
+            "sha256": "0ea05935c55fba8d0c6669fd8280c5ae048ca3ce6cfc55a0dfb279443ab3aa2b",
+            "pages": [
+                "prog-bmt"
+            ],
+            "alt": "طالبان يختبران دارة إلكترونية بأجهزة القياس وراسم الإشارة",
+            "altEn": "Two students testing an electronic circuit with measuring instruments and an oscilloscope",
+            "altSource": "operator",
+            "review": {
+                "segregation": "cleared",
+                "by": "editorial review",
+                "date": "2026-12-09"
+            },
+            "permission": {
+                "granted": "2026-12-09",
+                "by": "the colleges"
+            },
+            "art": [
+                {
+                    "id": "d",
+                    "ratio": "3:2",
+                    "widths": [
+                        640,
+                        960,
+                        1080
+                    ],
+                    "width": 1080,
+                    "height": 720
+                },
+                {
+                    "id": "m",
+                    "ratio": "4:5",
+                    "widths": [
+                        480,
+                        720,
+                        864
+                    ],
+                    "width": 864,
+                    "height": 1080
+                }
+            ],
+            "sizes": {
+                "d": "(min-width: 1080px) 40vw, 92vw",
+                "m": "92vw"
+            }
+        },
+        {
+            "slug": "prog-hi",
+            "file": "المعلوماتية.png",
+            "sha256": "be2ef43d7ab931bb0cde66c3208a93818fdc283c046f1d9bd03571ce8c4b179b",
+            "pages": [
+                "prog-hi"
+            ],
+            "alt": "طالبتان بالمعاطف البيضاء تحلّلان بيانات صحية على حاسب محمول وجهاز لوحي",
+            "altEn": "Two female students in lab coats analysing health data on a laptop and a tablet",
+            "altSource": "operator",
+            "review": {
+                "segregation": "cleared",
+                "by": "editorial review",
+                "date": "2026-12-09"
+            },
+            "permission": {
+                "granted": "2026-12-09",
+                "by": "the colleges"
+            },
+            "art": [
+                {
+                    "id": "d",
+                    "ratio": "3:2",
+                    "widths": [
+                        640,
+                        960,
+                        1080
+                    ],
+                    "width": 1080,
+                    "height": 720
+                },
+                {
+                    "id": "m",
+                    "ratio": "4:5",
+                    "widths": [
+                        480,
+                        720,
+                        864
+                    ],
+                    "width": 864,
+                    "height": 1080
+                }
+            ],
+            "sizes": {
+                "d": "(min-width: 1080px) 40vw, 92vw",
+                "m": "92vw"
+            }
+        },
+        {
+            "slug": "prog-ha",
+            "file": "الادارة الصحية.png",
+            "sha256": "cb022ed6ece35e8e0d2e5e43a4c4745d132e0f309aab545868a95184cf87af13",
+            "pages": [
+                "prog-ha"
+            ],
+            "alt": "طلاب يناقشون لوحات بيانات إدارية على أجهزة الحاسب",
+            "altEn": "Students discussing management dashboards on computers",
+            "altSource": "operator",
+            "review": {
+                "segregation": "cleared",
+                "by": "editorial review",
+                "date": "2026-12-09"
+            },
+            "permission": {
+                "granted": "2026-12-09",
+                "by": "the colleges"
+            },
+            "art": [
+                {
+                    "id": "d",
+                    "ratio": "3:2",
+                    "widths": [
+                        640,
+                        960,
+                        1080
+                    ],
+                    "width": 1080,
+                    "height": 720
+                },
+                {
+                    "id": "m",
+                    "ratio": "4:5",
+                    "widths": [
+                        480,
+                        720,
+                        864
+                    ],
+                    "width": 864,
+                    "height": 1080
+                }
+            ],
+            "sizes": {
+                "d": "(min-width: 1080px) 40vw, 92vw",
+                "m": "92vw"
+            },
+            "avifQuality": 72
+        },
+        {
+            "slug": "prog-medsurg",
+            "file": "prog-medsurg-.png",
+            "sha256": "b84c3459833b7b88fefab4a73afd3a4bf106404fba558b23fb76f99e35aecc64",
+            "pages": [
+                "dept-nur-medsurg"
+            ],
+            "alt": "طلاب تمريض يرعون مجسّم مريض على سرير مستشفى",
+            "altEn": "Nursing students caring for a patient manikin in a hospital bed",
+            "altSource": "operator",
+            "review": {
+                "segregation": "cleared",
+                "by": "editorial review",
+                "date": "2026-12-09"
+            },
+            "permission": {
+                "granted": "2026-12-09",
+                "by": "the colleges"
+            },
+            "art": [
+                {
+                    "id": "d",
+                    "ratio": "3:2",
+                    "widths": [
+                        640,
+                        960,
+                        1080
+                    ],
+                    "width": 1080,
+                    "height": 720
+                },
+                {
+                    "id": "m",
+                    "ratio": "4:5",
+                    "widths": [
+                        480,
+                        720,
+                        864
+                    ],
+                    "width": 864,
+                    "height": 1080
+                }
+            ],
+            "sizes": {
+                "d": "(min-width: 1080px) 40vw, 92vw",
+                "m": "92vw"
+            }
+        },
+        {
+            "slug": "prog-mch",
+            "file": "3.png",
+            "sha256": "725e72db17fddd8a0727043bb48917f426461e71a4f7b80c7afc9f2bfce26323",
+            "pages": [
+                "dept-nur-mch"
+            ],
+            "alt": "طالبات تمريض يتدرّبن على رعاية مجسّم مولود",
+            "altEn": "Female nursing students practising newborn care on a manikin",
+            "altSource": "operator",
+            "review": {
+                "segregation": "cleared",
+                "by": "editorial review",
+                "date": "2026-12-09"
+            },
+            "permission": {
+                "granted": "2026-12-09",
+                "by": "the colleges"
+            },
+            "art": [
+                {
+                    "id": "d",
+                    "ratio": "3:2",
+                    "widths": [
+                        640,
+                        960,
+                        1080
+                    ],
+                    "width": 1080,
+                    "height": 720
+                },
+                {
+                    "id": "m",
+                    "ratio": "4:5",
+                    "widths": [
+                        480,
+                        720,
+                        864
+                    ],
+                    "width": 864,
+                    "height": 1080
+                }
+            ],
+            "sizes": {
+                "d": "(min-width: 1080px) 40vw, 92vw",
+                "m": "92vw"
+            },
+            "avifQuality": 72
+        },
+        {
+            "slug": "prog-cmh",
+            "file": "2.png",
+            "sha256": "10d9546af6cbae488b480acaec9653f6ae8c903e51e8d75a60789943dc1d7dd8",
+            "pages": [
+                "dept-nur-community"
+            ],
+            "alt": "طالبات تمريض في جلسة حوار وإرشاد",
+            "altEn": "Female nursing students in a counselling session",
+            "altSource": "operator",
+            "review": {
+                "segregation": "cleared",
+                "by": "editorial review",
+                "date": "2026-12-09"
+            },
+            "permission": {
+                "granted": "2026-12-09",
+                "by": "the colleges"
+            },
+            "art": [
+                {
+                    "id": "d",
+                    "ratio": "3:2",
+                    "widths": [
+                        640,
+                        960,
+                        1080
+                    ],
+                    "width": 1080,
+                    "height": 720
+                },
+                {
+                    "id": "m",
+                    "ratio": "4:5",
+                    "widths": [
+                        480,
+                        720,
+                        864
+                    ],
+                    "width": 864,
+                    "height": 1080
+                }
+            ],
+            "sizes": {
+                "d": "(min-width: 1080px) 40vw, 92vw",
+                "m": "92vw"
+            },
+            "avifQuality": 70
+        },
+        {
+            "slug": "prog-nae",
+            "file": "4.png",
+            "sha256": "f554d42690af49ccacc939b7bcbaf069c5c36fb09408334b51a73d6521f9964e",
+            "pages": [
+                "dept-nur-admin-edu"
+            ],
+            "alt": "طلاب تمريض في اجتماع تخطيط إداري",
+            "altEn": "Nursing students in an administrative planning meeting",
+            "altSource": "operator",
+            "review": {
+                "segregation": "cleared",
+                "by": "editorial review",
+                "date": "2026-12-09"
+            },
+            "permission": {
+                "granted": "2026-12-09",
+                "by": "the colleges"
+            },
+            "art": [
+                {
+                    "id": "d",
+                    "ratio": "3:2",
+                    "widths": [
+                        640,
+                        960,
+                        1080
+                    ],
+                    "width": 1080,
+                    "height": 720
+                },
+                {
+                    "id": "m",
+                    "ratio": "4:5",
+                    "widths": [
+                        480,
+                        720,
+                        864
+                    ],
+                    "width": 864,
+                    "height": 1080
+                }
+            ],
+            "sizes": {
+                "d": "(min-width: 1080px) 40vw, 92vw",
+                "m": "92vw"
+            },
+            "avifQuality": 68
+        }
+    ],
+    "labs": {
+        "variants": {
+            "avifQuality": 65,
+            "webpQuality": 75,
+            "jpegQuality": 80,
+            "maxWidth": 960
+        },
+        "entries": [
+            {
+                "page": "prog-bmt",
+                "lab": "bmt-maintenance-workshop",
+                "file": "bmt/1.png",
+                "sha256": "4c82bb7efa90e87414958a7e6c259573d1135857af9b52d52c33cb955e0e578b",
+                "slug": "lab-bmt-maintenance-workshop-1",
+                "alt": "طاولة عمل عليها محطة لحام بمكواة ومصباح مكبّر ومصدر طاقة لمعدات إلكترونية",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "A workbench with a soldering station, soldering iron, magnifier lamp and power supply for electronic equipment",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "prog-bmt",
+                "lab": "bmt-circuits-fundamentals",
+                "file": "bmt/2.png",
+                "sha256": "1a1e94cfed702c8852b806ea61c1ebea50bac4ab701f735610f99cb462abc8c9",
+                "slug": "lab-bmt-circuits-fundamentals-1",
+                "alt": "قاعة معمل بمقاعد عمل وأجهزة قياس إلكترونية مثبتة على طاولات",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "A laboratory hall with workstations and electronic measuring devices mounted on tables",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "prog-bmt",
+                "lab": "bmt-electronics",
+                "file": "bmt/3.png",
+                "sha256": "01b2038f0798386771d5c5e07cf3bf40bb3db238eed0f161bef0551fcaccb4f6",
+                "slug": "lab-bmt-electronics-1",
+                "alt": "جهاز أشعة سينية مخبري من Leybold إلى جانب وحدة تصوير مقطعي محوسب",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "A Leybold laboratory X-ray unit beside a computerized tomography imaging unit",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "prog-bmt",
+                "lab": "bmt-electronics",
+                "file": "bmt/4.png",
+                "sha256": "0577ae65950a7ea88dbecf1dccf847e8f05b39f0cf1d3bddbef82fe70e38f988",
+                "slug": "lab-bmt-electronics-2",
+                "alt": "لوحات تجارب إلكترونية وأجهزة قياس وقواعد توصيل على طاولة معمل",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "Electronic experiment boards, measuring devices and connection bases on a laboratory table",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "prog-bmt",
+                "lab": "bmt-design-manufacturing",
+                "file": "bmt/5.png",
+                "sha256": "a5609df1888a4de6b51e83f2d5a598cd7bf21b2a134df5dbdb06e871e8f85db6",
+                "slug": "lab-bmt-design-manufacturing-1",
+                "alt": "طابعة ثلاثية الأبعاد على طاولة خشبية بجوار نافذة",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "A 3D printer on a wooden table next to a window",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "prog-bmt",
+                "lab": "bmt-biomedical-measurements",
+                "file": "bmt/6.png",
+                "sha256": "b221ed83cb7efaab622528738fd0250e37e83c83263d4298a9bbea3ff4f2b6cb",
+                "slug": "lab-bmt-biomedical-measurements-1",
+                "alt": "أجهزة حاسب ومقاعد عمل في قاعة تدريب، وخلفها ملصقات تعليمية",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "Computers and workstations in a training hall, with educational posters behind them",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "prog-bmt",
+                "lab": "bmt-computer-lab",
+                "file": "bmt/7.png",
+                "sha256": "8b434f757ea3f2c641439dc90cc2330b13e37ed4b16a2d2a4c56a05d1980a536",
+                "slug": "lab-bmt-computer-lab-1",
+                "alt": "قاعة حاسب آلي بصفوف من الحواسيب والمقاعد أمام شاشة عرض",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "A computer laboratory with rows of computers and chairs facing a display screen",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "prog-rad",
+                "lab": "rad-conventional-xray",
+                "file": "rad/1.png",
+                "sha256": "84b18f5fad5a6ec947e99558903cfa22179b3532e5e7604707d435c92b42b42f",
+                "slug": "lab-rad-conventional-xray-1",
+                "alt": "طاولة فحص أشعة سينية عليها دمية بشرية، وأنبوب أشعة معلّق فوقها ولوحة تحكم جانبية",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "An X-ray examination table with a human manikin, an X-ray tube suspended above it and a side control panel",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "prog-rad",
+                "lab": "rad-conventional-xray",
+                "file": "rad/13.png",
+                "sha256": "dab275e6d08c495b0167a570c7e3a883685f7d0927b5965dbfe373c50a0fa7ce",
+                "slug": "lab-rad-conventional-xray-2",
+                "alt": "غرفة أشعة سينية بطاولة فحص وثلاثة شاشات تعرض صوراً شعاعية للصدر وأجهزة تحكم",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "An X-ray room with an examination table, three monitors showing chest radiographs and control devices",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "prog-rad",
+                "lab": "rad-processing-reader",
+                "file": "rad/2.png",
+                "sha256": "4ee834f3956adc3353ffe4dc4e4bf9f289f946d786c69365fe437139ec955dd2",
+                "slug": "lab-rad-processing-reader-1",
+                "alt": "جهاز قراءة الصور الشعاعية بجانب شاشة تعرض صورة صدر وحاسوب مكتبي",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "A radiographic image reader beside a monitor showing a chest image and a desktop computer",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "prog-rad",
+                "lab": "rad-angio-emergency",
+                "file": "rad/3.png",
+                "sha256": "2c7006a1acf444c637fc355839bb05d5970621272609e039a9a71882791a8f7e",
+                "slug": "lab-rad-angio-emergency-1",
+                "alt": "عربة أدوات قسطرة وحقن بجانب سريرين عليهما نماذج جذع بشرية وشاشات أشعة",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "A catheter and injection trolley beside two beds with human torso models and radiology monitors",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "prog-rad",
+                "lab": "rad-anatomy-workstation",
+                "file": "rad/4.png",
+                "sha256": "52e33df64b90b579fb8d4ef803f9ea4f76d282901369a2ae70fb019ec2868d19",
+                "slug": "lab-rad-anatomy-workstation-1",
+                "alt": "محطة عمل بشاشات عرض لصور شعاعية ولوحة تحكم وطاولة",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "A workstation with monitors showing radiographic images, a control panel and a table",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "prog-rad",
+                "lab": "rad-ultrasound-simulator",
+                "file": "rad/5.png",
+                "sha256": "a822f8cb1205e5bd0689f2ae9db04b0a56d13d2776d37215184809105c7ef187",
+                "slug": "lab-rad-ultrasound-simulator-1",
+                "alt": "سرير فحص بجانب جهاز موجات فوق صوتية بشاشة عرض ووحدة تحكم",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "An examination bed beside an ultrasound machine with a display screen and control unit",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "prog-rad",
+                "lab": "rad-ct-simulator",
+                "file": "rad/6.png",
+                "sha256": "9ac14ee189c8d163b588b3752d7785d3b624025b3ffd5e81bdc9830c563c706f",
+                "slug": "lab-rad-ct-simulator-1",
+                "alt": "جهاز تصوير مقطعي بفتحة دائرية وطاولة فحص يظهر منها قدما الدمية",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "A CT scanner with a circular opening and an examination table with a manikin's feet visible",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "prog-rad",
+                "lab": "rad-ct-simulator",
+                "file": "rad/8.png",
+                "sha256": "701e6d2f070e36839b6e86287de2d02d2969269bcff3958805506e2c9d865a85",
+                "slug": "lab-rad-ct-simulator-2",
+                "alt": "شاشة عرض مقطعية تُظهر مقطعاً محورياً للدماغ بجانب جهاز الحاسوب",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "A CT monitor showing an axial brain slice beside a computer",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "prog-rad",
+                "lab": "rad-ct-simulator",
+                "file": "rad/7.png",
+                "sha256": "264aa69e6ab5e186df76ac6781260b92bb8d79578b6dd6506570c376ee7fc9ce",
+                "slug": "lab-rad-ct-simulator-3",
+                "alt": "واجهة برنامج التصوير المقطعي بقائمة بروتوكولات الفحص وأدوات القياس",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "The CT software interface with a list of examination protocols and measurement tools",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "prog-rad",
+                "lab": "rad-mri-simulator",
+                "file": "rad/9.png",
+                "sha256": "67061a9ae02e578f7a38732899df3420cb2fdd1270791ed7b8bb17e1460f5ac6",
+                "slug": "lab-rad-mri-simulator-1",
+                "alt": "جهاز رنين مغناطيسي بفتحة دائرية وطاولة فحص عليها دمية وخزانة زرقاء",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "An MRI scanner with a circular opening and an examination table with a manikin and a blue cabinet",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "prog-rad",
+                "lab": "rad-mri-simulator",
+                "file": "rad/10.png",
+                "sha256": "5e23e70931bdded3065f55e66dc99f774fec110f9b1e7c15fc05f75e435700a4",
+                "slug": "lab-rad-mri-simulator-2",
+                "alt": "شاشة حاسوب تعرض صورة رنين مغناطيسي للدماغ ولوحة أدوات",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "A computer monitor displaying a brain MRI image and a tool panel",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "prog-rad",
+                "lab": "rad-mri-simulator",
+                "file": "rad/11.png",
+                "sha256": "868e189879f6e1aea9cebe78de4a2da8567f6283cee33d483baf6faf675e4ec1",
+                "slug": "lab-rad-mri-simulator-3",
+                "alt": "صورة رنين مغناطيسي للدماغ معروضة على شاشة كبيرة في غرفة معتمة",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "A brain MRI image shown on a large screen in a darkened room",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "prog-rad",
+                "lab": "rad-mri-simulator",
+                "file": "rad/12.png",
+                "sha256": "555a7e56aadefdcb82cb1674986ee3ea3dee8d68d08458ecf2f6f221015ddcf6",
+                "slug": "lab-rad-mri-simulator-4",
+                "alt": "شاشة تعرض مقاطع رنين مغناطيسي وأدوات تحكم في برنامج التصوير",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "A monitor showing MRI slices and imaging software controls",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "prog-dhc",
+                "lab": "dhc-infection-control",
+                "file": "dhc/1.png",
+                "sha256": "27dbb46b6d31e4034ff96f503877bde03bbc779886159a671f6494aaba9da646",
+                "slug": "lab-dhc-infection-control-1",
+                "alt": "ثلاثة أجهزة تعقيم على طاولات عمل وخزائن أدراج زرقاء في غرفة تعقيم",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "Three sterilizers on worktables and blue drawer cabinets in a sterilization room",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "prog-dhc",
+                "lab": "dhc-infection-control",
+                "file": "dhc/2.png",
+                "sha256": "8a403eeb5f38a0eeeb7d7aa0805eaccf72ed877a48422b755a9248e4f360ad7a",
+                "slug": "lab-dhc-infection-control-2",
+                "alt": "واجهة زجاجية تفصل منطقة التعقيم، وخلفها طاولة بمغسلة وخزائن وأجهزة تعقيم",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "A glass partition separating the sterilization area, with a table holding a sink, cabinets and sterilizers behind it",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "prog-dhc",
+                "lab": "dhc-phantom-lab",
+                "file": "dhc/3.png",
+                "sha256": "672e25ed4f16e8d796c3c4949c3ba7f151dd22f643446d26439890ab608edcf6",
+                "slug": "lab-dhc-phantom-lab-1",
+                "alt": "صف من كراسي الأسنان المجهزة برؤوس محاكاة وأذرع إضاءة وأدراج جانبية",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "A row of dental chairs equipped with simulation heads, light arms and side drawers",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "prog-dhc",
+                "lab": "dhc-phantom-lab",
+                "file": "dhc/4.png",
+                "sha256": "105022d7679d4ba70b9d7fa34d75df673cfd065566d07a5e4c49b193f11956aa",
+                "slug": "lab-dhc-phantom-lab-2",
+                "alt": "قاعة محاكاة واسعة بكراسي أسنان متعددة عليها رؤوس محاكاة وأذرع إضاءة",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "A large simulation hall with several dental chairs fitted with simulation heads and light arms",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "prog-dhc",
+                "lab": "dhc-hygiene-clinic",
+                "file": "dhc/5.png",
+                "sha256": "08a9732b2e36db0638b0761af694ea1ba7fe0acdc316f2e62128a6c2fc63acbd",
+                "slug": "lab-dhc-hygiene-clinic-1",
+                "alt": "كرسي أسنان مجهز بوحدة معالجة وشاشة عرض ومصباح علوي بجانب كرسي مساعد",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "A dental chair equipped with a treatment unit, a monitor and an overhead light beside an assistant's chair",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "prog-dhc",
+                "lab": "dhc-hygiene-clinic",
+                "file": "dhc/6.png",
+                "sha256": "45c9351b8fac1803a76329eabe09274494961481ccc5d5013e4485de7b140924",
+                "slug": "lab-dhc-hygiene-clinic-2",
+                "alt": "كرسيا أسنان في حجرتين منفصلتين بحواجز، وأذرع إضاءة وكراسي دوارة زرقاء",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "Two dental chairs in separate partitioned rooms, with light arms and blue swivel chairs",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "prog-dhc",
+                "lab": "dhc-hygiene-clinic",
+                "file": "dhc/7.png",
+                "sha256": "cc677461f8ee69dccf7bcf8fea1e8c574a15d4339c2a77c42396b37f41e3f996",
+                "slug": "lab-dhc-hygiene-clinic-3",
+                "alt": "قاعة عيادة أسنان مقسمة بحواجز، تضم كراسي فحص وأذرع إضاءة وطاولات",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "A dental clinic hall divided by partitions, with examination chairs, light arms and tables",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "prog-dhc",
+                "lab": "dhc-pouring-room",
+                "file": "dhc/8.png",
+                "sha256": "ccd40057f98ef967558f69d8ca34d38a5991f405b2fb20c1e5357dc543cd1230",
+                "slug": "lab-dhc-pouring-room-1",
+                "alt": "طاولة عمل في غرفة الصب عليها حاوية جبس زرقاء وصواني ومعجون وأدوات، وأدراج زرقاء",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "A worktable in the pouring room with a blue plaster container, trays, paste and tools, and blue drawers",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "prog-rt",
+                "lab": "rt-mechanical-ventilation",
+                "file": "rt/1.png",
+                "sha256": "3f51903376d7cc13fe795421100faba3be77fd8ae6908c0be2ef7983da45ddbd",
+                "slug": "lab-rt-mechanical-ventilation-1",
+                "alt": "طالبان يجهزان دمية جذع بشري بدارة تنفس اصطناعي وجهاز تنفس على طاولة",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "Two students preparing a human torso manikin with a mechanical ventilation circuit and a ventilator on a table",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540,
+                "avifQuality": 57
+            },
+            {
+                "page": "prog-rt",
+                "lab": "rt-mechanical-ventilation",
+                "file": "rt/2.png",
+                "sha256": "a74c6004cfd92885acc605a69163f598e2cbb6caa8bfd51bf4d0062386ff0e7d",
+                "slug": "lab-rt-mechanical-ventilation-2",
+                "alt": "طالبة تعمل على جهاز تنفس اصطناعي بجانب سرير عليه دمية وشاشة مراقبة",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "A student working on a mechanical ventilator beside a bed with a manikin and a monitor",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540,
+                "avifQuality": 57
+            },
+            {
+                "page": "prog-rt",
+                "lab": "rt-mechanical-ventilation",
+                "file": "rt/3.png",
+                "sha256": "54d54fae6682d5b06fe4673c05dee3081bcbab147b9140945c897b2fd307de1e",
+                "slug": "lab-rt-mechanical-ventilation-3",
+                "alt": "مدرّب يشرح على شاشة عرض لطلاب في قاعة تدريب وبجانبهم جهاز تنفس",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "An instructor explaining at a display screen to students in a training hall, with a ventilator beside them",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540,
+                "avifQuality": 57
+            },
+            {
+                "page": "prog-rt",
+                "lab": "rt-simulation-lab",
+                "file": "rt/5.png",
+                "sha256": "9b9cc423adbd4ee99c4905352fb02a74df4342244fbf7eee37199b695b329a33",
+                "slug": "lab-rt-simulation-lab-1",
+                "alt": "ثلاث طالبات حول سرير عليه دمية موصولة بجهاز تنفس وشاشات مراقبة",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "Three students around a bed with a manikin connected to a ventilator and monitoring screens",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540,
+                "avifQuality": 57
+            },
+            {
+                "page": "prog-rt",
+                "lab": "rt-simulation-lab",
+                "file": "rt/4.png",
+                "sha256": "f442452f61d8f3f4c4e9cc82d910223918f512b004e53b261af3137904e1e126",
+                "slug": "lab-rt-simulation-lab-2",
+                "alt": "طبيب يفحص دمية على سرير بسماعة طبية، وخلفه شاشة مراقبة",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "A doctor examining a manikin on a bed with a stethoscope, with a monitor behind him",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540,
+                "avifQuality": 57
+            },
+            {
+                "page": "prog-rt",
+                "lab": "rt-simulation-lab",
+                "file": "rt/6.png",
+                "sha256": "e5a578a5fc7e492211f1aaeb82a41c79d54bb05d5c4e9690a982ecc97cf0138d",
+                "slug": "lab-rt-simulation-lab-3",
+                "alt": "طالبة تضغط كيس تهوية يدوي على دمية موصولة بدارة تنفس وشاشة",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "A student squeezing a manual ventilation bag on a manikin connected to a breathing circuit and a monitor",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540,
+                "avifQuality": 57
+            },
+            {
+                "page": "prog-rt",
+                "lab": "rt-simulation-lab",
+                "file": "rt/7.png",
+                "sha256": "29dde65d7c9a4e312468afd9ea6a4e5c121eb7952b8aeac3d631eadbab85e35d",
+                "slug": "lab-rt-simulation-lab-4",
+                "alt": "طالبتان تفحصان دمية بسماعة وتستخدمان كيس تهوية يدوي على سرير",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "Two students examining a manikin with a stethoscope and using a manual ventilation bag on a bed",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540,
+                "avifQuality": 57
+            },
+            {
+                "page": "prog-rt",
+                "lab": "rt-simulation-lab",
+                "file": "rt/8.png",
+                "sha256": "cd22518d27d9227649f12fb4540c78c0325a8a384bbdfa6261c19144226f7ee2",
+                "slug": "lab-rt-simulation-lab-5",
+                "alt": "مجموعة طالبات حول سرير عليه دمية، ومدرّبة تحمل جهازاً لوحياً أمامهن",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "A group of students around a bed with a manikin, and an instructor holding a tablet in front of them",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540,
+                "avifQuality": 57
+            },
+            {
+                "page": "prog-nmt",
+                "lab": "nmt-gamma-camera",
+                "file": "nmt/1.png",
+                "sha256": "2c281d7227aab999881620b1383d96f311ba4c7b4d464e40bfe9dd55a82ceda3",
+                "slug": "lab-nmt-gamma-camera-1",
+                "alt": "جهاز جاما كاميرا بفتحة دائرية وطاولة فحص رقيقة، وخلفه ملصقات تعريفية",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "A gamma camera with a circular opening and a thin examination table, with identification posters behind it",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "prog-nmt",
+                "lab": "nmt-gamma-camera",
+                "file": "nmt/4.png",
+                "sha256": "9b48415fbe9196ecbd748b98ade4cb5890cd3543fe85bb54efa25878d0c2d27e",
+                "slug": "lab-nmt-gamma-camera-2",
+                "alt": "غرفة واسعة تضم جاما كاميرا وطاولة فحص وصفوفاً من الكراسي وملصقات على الجدار",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "A large room containing a gamma camera, an examination table, rows of chairs and posters on the wall",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "prog-nmt",
+                "lab": "nmt-computer-workstations",
+                "file": "nmt/2.png",
+                "sha256": "6426b14faf7bd02fdb111714cc705625cd97b468d077e6aa20d81e5aee9c7c05",
+                "slug": "lab-nmt-computer-workstations-1",
+                "alt": "طالبة أمام شاشتين تعرضان صور فحوص الطب النووي، مع لوحة مفاتيح وفأرة",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "A student at two screens displaying nuclear medicine examination images, with a keyboard and mouse",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "prog-nmt",
+                "lab": "nmt-radiopharmacy",
+                "file": "nmt/3.png",
+                "sha256": "5a0dac64e48ae1c2fc2c468293d0821c7a2b5735d3d82d1ea9e39e6654ac49d1",
+                "slug": "lab-nmt-radiopharmacy-1",
+                "alt": "يد بقفاز واقٍ داخل صندوق محمي بالرصاص تمسك قارورة صغيرة، وخلفها ملصقات إرشادية",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "A gloved hand inside a lead-shielded box holding a small vial, with instructional posters behind",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "prog-nmt",
+                "lab": "nmt-dose-measurement",
+                "file": "nmt/5.png",
+                "sha256": "68a1220a25996301a20990702aff40aa04712131cfc4a3c71731a28f8ab63bbe",
+                "slug": "lab-nmt-dose-measurement-1",
+                "alt": "طاولة عمل عليها عداد جرعات وقارورة محمية بغطاء رصاصي ووحدة قراءة بجانب نافذة زجاجية",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "A worktable with a dose calibrator, a vial shielded by a lead cover and a reading unit beside a glass window",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "prog-ems",
+                "lab": "ems-field-equipment",
+                "file": "ems/1.png",
+                "sha256": "913412f3a4371b4fe610298c9fcc8a29c0a98388850050c57174800dec985a21",
+                "slug": "lab-ems-field-equipment-1",
+                "alt": "نقالة إسعاف صفراء عليها دمية مثبتة بأحزمة، وبجانبها لوح تثبيت وأسطوانة أكسجين",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "A yellow ambulance stretcher with a manikin secured by straps, beside a backboard and an oxygen cylinder",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "prog-ems",
+                "lab": "ems-high-fidelity-simulation",
+                "file": "ems/2.png",
+                "sha256": "f5c963af3156531daeef214454a483bbcb244687ac0c64b412bd66897b5fff43",
+                "slug": "lab-ems-high-fidelity-simulation-1",
+                "alt": "سيارة إسعاف مجسمة بباب خلفي ونافذة جانبية مفتوحة تُظهر مقصورة العلاج والكراسي حولها",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "A model ambulance with an open rear door and side window showing the treatment cabin and chairs around it",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "prog-cls",
+                "lab": "cls-histopathology",
+                "file": "cls/2.png",
+                "sha256": "44c3d1750a0fe31501794f001e7bcfd9f9e9c25d09a97120ba39caf2ce3d6693",
+                "slug": "lab-cls-histopathology-1",
+                "alt": "جهاز تحليل مخبري أبيض بغطاء مفتوح يظهر داخله حامل عينات دوّار",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "A white laboratory analyzer with an open cover showing a rotating sample holder inside",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "prog-cls",
+                "lab": "cls-histopathology",
+                "file": "cls/3.png",
+                "sha256": "9ee6c207c70deb7d7c965d0e75284b42d9eb9c343f1715951ca8ad6defaf3310",
+                "slug": "lab-cls-histopathology-2",
+                "alt": "مختبر بأحواض عمل زرقاء عليها أجهزة تحليل وأنابيب اختبار وحاملات شاشات",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "A laboratory with blue workbenches holding analyzers, test tubes and monitor stands",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "prog-cls",
+                "lab": "cls-histopathology",
+                "file": "cls/4.png",
+                "sha256": "1c003dd3a709fd1d2e4375fadaf314cc3e41625f4758784ebe77855d32bd1c34",
+                "slug": "lab-cls-histopathology-3",
+                "alt": "طاولة مختبر تحمل أنابيب عينات بأغطية ملونة وأجهزة قياس دقيقة ومجهر",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "A laboratory table with sample tubes with coloured caps, precision instruments and a microscope",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "prog-cls",
+                "lab": "cls-histopathology",
+                "file": "cls/5.png",
+                "sha256": "f0c5b390bdb3eaa5d47db52d11c90e40b72536cdeaa935f81d18ed4fb9d5df4c",
+                "slug": "lab-cls-histopathology-4",
+                "alt": "طاولتان بجهازي فصل بالطرد المركزي بغطاء شفاف ومجهر في مختبر",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "Two tables with centrifuges with transparent covers and a microscope in a laboratory",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "prog-cls",
+                "lab": "cls-clinical-biochemistry",
+                "file": "cls/6.png",
+                "sha256": "6030d5646973f3a82727febe37bfaf53f574490105e59e269d382f5a62aef6d5",
+                "slug": "lab-cls-clinical-biochemistry-1",
+                "alt": "مختبر واسع بأحواض عمل ومجمدات ووحدات تحليل على جانبي الممر",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "A large laboratory with workbenches, refrigerators and analyzer units along both sides of the corridor",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "prog-cls",
+                "lab": "cls-clinical-biochemistry",
+                "file": "cls/7.png",
+                "sha256": "4b918da80f989acef97e15a41dd6440f285ecc2fe3f5bff505ce0967603d050e",
+                "slug": "lab-cls-clinical-biochemistry-2",
+                "alt": "جهاز تحليل كيمياء حيوية بغطاء أحمر على حوض عمل، وخلفه مخططات علمية على الجدار",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "A clinical chemistry analyzer with a red cover on a workbench, with scientific charts on the wall behind",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "prog-cls",
+                "lab": "cls-microbiology",
+                "file": "cls/1.png",
+                "sha256": "09cc16ee295fbc86ff9293909a39839fbb938f1cbe7aab65bca8f2e1808d9765",
+                "slug": "lab-cls-microbiology-1",
+                "alt": "مختبر أحياء دقيقة بخزانة أمان حيوي ومجاهر وأحواض عمل ولوحات تعليمية",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "A microbiology laboratory with a biosafety cabinet, microscopes, workbenches and instructional panels",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "prog-hi",
+                "lab": "hi-computer-lab",
+                "file": "hi/1.png",
+                "sha256": "ae8f4d98f07a9ca220fa0506f03a4e32a8231bec7194f34c9504216d9e5c7df3",
+                "slug": "lab-hi-computer-lab-1",
+                "alt": "قاعة حاسب بشاشة عرض كبيرة وصفوف من الطاولات والكراسي ووحدات حاسوب",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "A computer hall with a large display screen, rows of tables and chairs, and computer units",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "prog-hi",
+                "lab": "hi-computer-lab",
+                "file": "hi/2.png",
+                "sha256": "8b434f757ea3f2c641439dc90cc2330b13e37ed4b16a2d2a4c56a05d1980a536",
+                "slug": "lab-hi-computer-lab-2",
+                "alt": "قاعة حاسب بشاشة عرض بيضاء وطاولات ومقاعد ووحدات حاسب على الجانبين",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "A computer hall with a white display screen, tables and chairs, and computer units on both sides",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "prog-hi",
+                "lab": "hi-computer-lab",
+                "file": "hi/4.png",
+                "sha256": "41b0ba16137aa9c868727ba62bab2cb4eabee367dcf3ab559c4410f857cb1043",
+                "slug": "lab-hi-computer-lab-3",
+                "alt": "صف من وحدات الحاسوب على طاولات طويلة بجانب جدار زجاجي وكراسي دوارة زرقاء",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "A row of computer units on long tables beside a glass wall and blue swivel chairs",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "prog-hi",
+                "lab": "hi-computer-lab",
+                "file": "hi/3.png",
+                "sha256": "c01dd49d519714f46f5750844e9e1b200cdda7fe545fcd9596c83271836b7ac3",
+                "slug": "lab-hi-computer-lab-4",
+                "alt": "طاولة طويلة عليها وحدات حاسوب متجاورة أمام نافذة كبيرة وكراسي",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "A long table with adjacent computer units in front of a large window and chairs",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "first-year",
+                "lab": "fy-biology",
+                "file": "fy/1.png",
+                "sha256": "2dca9ca5f8b7daf92abb1e92e7f051ad3b09d09fb0846088e68f8838bb887ffd",
+                "slug": "lab-fy-biology-1",
+                "alt": "قاعة معمل أحياء بمجاهر مثبتة على طاولات زرقاء وحاضنة معملية وشاشة عرض",
+                "altEn": "A biology lab hall with microscopes mounted on blue tables, a laboratory incubator and a display screen",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640
+                ],
+                "jpegWidth": 640,
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "avifQuality": 58,
+                "maxWidth": 640,
+                "width": 640,
+                "height": 360
+            },
+            {
+                "page": "first-year",
+                "lab": "fy-biology",
+                "file": "fy/2.png",
+                "sha256": "0a751e77d9cf3a61a74897f1d0079c7f848e46cd25847ed098138feeb22a8ee6",
+                "slug": "lab-fy-biology-2",
+                "alt": "مجهر ضوئي على طاولة زرقاء وإلى جانبه صناديق شرائح مجهرية مضاءة",
+                "altEn": "A light microscope on a blue table beside illuminated microscope slide boxes",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640
+                ],
+                "jpegWidth": 640,
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "avifQuality": 58,
+                "maxWidth": 640,
+                "width": 640,
+                "height": 360
+            },
+            {
+                "page": "first-year",
+                "lab": "fy-chemistry",
+                "file": "fy/3.png",
+                "sha256": "568a0c105553d1fa4dc4d833d105dbed1de56f3480336b4674a65add33811d09",
+                "slug": "lab-fy-chemistry-1",
+                "alt": "قاعة معمل كيمياء بطاولات زرقاء وسحاحات مدرجة وأجهزة قياس وطالب يعمل في الخلف",
+                "altEn": "A chemistry lab hall with blue tables, graduated pipettes, measuring instruments and a student working in the background",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640
+                ],
+                "jpegWidth": 640,
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "avifQuality": 58,
+                "maxWidth": 640,
+                "width": 640,
+                "height": 360
+            },
+            {
+                "page": "first-year",
+                "lab": "fy-physics",
+                "file": "fy/4.png",
+                "sha256": "e00e19a912756362b1192fd5ad91735dd11d1967b9d62c6b79b1d82042fcc5e7",
+                "slug": "lab-fy-physics-1",
+                "alt": "قاعة معمل فيزياء بطاولات زرقاء ومحابس ومصارف وخزائن وأحواض على الجانبين",
+                "altEn": "A physics lab hall with blue tables, taps, sinks, cabinets and basins on both sides",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640
+                ],
+                "jpegWidth": 640,
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "avifQuality": 58,
+                "maxWidth": 640,
+                "width": 640,
+                "height": 360
+            },
+            {
+                "page": "first-year",
+                "lab": "fy-computer-lab",
+                "file": "fy/5.png",
+                "sha256": "57ff729ff2b4e9c4ae354a74e5ca1ea686481ba2e80a230160141fdb8b6888ae",
+                "slug": "lab-fy-computer-lab-1",
+                "alt": "قاعة حاسب آلي بمقاعد مزدوجة زرقاء وشاشات كمبيوتر على كل مقعد",
+                "altEn": "A computer lab with blue two-seat desks and computer screens at every seat",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640
+                ],
+                "jpegWidth": 640,
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "avifQuality": 58,
+                "maxWidth": 640,
+                "width": 640,
+                "height": 360
+            },
+            {
+                "page": "first-year",
+                "lab": "fy-anatomy-histology",
+                "file": "fy/6.png",
+                "sha256": "8d5eb2a84bb31c91b4067ef0d0589264ecf452551b0bd36f9fe231b59065a0b8",
+                "slug": "lab-fy-anatomy-histology-1",
+                "alt": "طاولات معمل عليها زجاجات نماذج تشريحية ومجسمات أعضاء وشاشة عرض في المقدمة",
+                "altEn": "Laboratory tables with jars of anatomical models, organ models and a display screen in the foreground",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640
+                ],
+                "jpegWidth": 640,
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "avifQuality": 58,
+                "maxWidth": 640,
+                "width": 640,
+                "height": 360
+            },
+            {
+                "page": "first-year",
+                "lab": "fy-anatomy-histology",
+                "file": "fy/7.png",
+                "sha256": "f0d9a03971c7c94102c768caa9c3751e2492b952b1c719373700f9cbab6211f4",
+                "slug": "lab-fy-anatomy-histology-2",
+                "alt": "مجسم لجسم الإنسان مفتوح الصدر على طاولة، وإلى جانبه صواني عينات ومجسمات أعضاء",
+                "altEn": "An opened-chest human body model on a table, beside sample trays and organ models",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640
+                ],
+                "jpegWidth": 640,
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "avifQuality": 58,
+                "maxWidth": 640,
+                "width": 640,
+                "height": 360
+            },
+            {
+                "page": "first-year",
+                "lab": "fy-anatomy-histology",
+                "file": "fy/8.png",
+                "sha256": "e628b07483a9061dbbc7f8b70d0e744ece1fdc41599a71c0d0d17e46dd3af025",
+                "slug": "lab-fy-anatomy-histology-3",
+                "alt": "زجاجات حفظ عينات تشريحية وصناديق شرائح مضاءة ومجسم رأس على طاولة معمل",
+                "altEn": "Jars preserving anatomical specimens, illuminated slide boxes and a head model on a laboratory table",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640
+                ],
+                "jpegWidth": 640,
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "avifQuality": 58,
+                "maxWidth": 640,
+                "width": 640,
+                "height": 360
+            },
+            {
+                "page": "first-year",
+                "lab": "fy-physiology",
+                "file": "fy/9.png",
+                "sha256": "9c212fa374a4a822e00ca86b34bdacb3132280e9853977d1d843391d3e8ee57a",
+                "slug": "lab-fy-physiology-1",
+                "alt": "طاولة معمل عليها أكياس محاليل وريدية معلقة على حامل، وصناديق مستلزمات وأنابيب اختبار",
+                "altEn": "A laboratory table with intravenous solution bags hanging from a stand, supply boxes and test tubes",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640
+                ],
+                "jpegWidth": 640,
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "avifQuality": 58,
+                "maxWidth": 640,
+                "width": 640,
+                "height": 360
+            },
+            {
+                "page": "first-year",
+                "lab": "fy-physiology",
+                "file": "fy/10.png",
+                "sha256": "1c0cf17c165ebbf81ecdd567b0236fb888fde1eaac6497e431ed3f5382e920fa",
+                "slug": "lab-fy-physiology-2",
+                "alt": "طاولة معمل عليها صناديق مستلزمات مخبرية وحامل أنابيب اختبار وقاعدة معدنية",
+                "altEn": "A laboratory table with laboratory supply boxes, a test-tube rack and a metal base",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640
+                ],
+                "jpegWidth": 640,
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "avifQuality": 58,
+                "maxWidth": 640,
+                "width": 640,
+                "height": 360
+            },
+            {
+                "page": "first-year",
+                "lab": "fy-biochemistry",
+                "file": "fy/11.png",
+                "sha256": "8b00a4c7f7af49603b65f90bd1e5e52bf5387c0e36030d9f25933299fb6d08e5",
+                "slug": "lab-fy-biochemistry-1",
+                "alt": "طلاب بمعاطف بيضاء يعملون بسحاحات وأنابيب اختبار ودوارق على طاولة معمل",
+                "altEn": "Students in white coats working with pipettes, test tubes and beakers on a laboratory table",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640
+                ],
+                "jpegWidth": 640,
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "avifQuality": 58,
+                "maxWidth": 640,
+                "width": 640,
+                "height": 360
+            },
+            {
+                "page": "first-year",
+                "lab": "fy-biochemistry",
+                "file": "fy/12.png",
+                "sha256": "e28b1e6bdcf97358c3cedac53ec64752bac0aed8d67407380117d2aa2859d81b",
+                "slug": "lab-fy-biochemistry-2",
+                "alt": "ثلاثة طلاب بمعاطف بيضاء يجرون تجربة بسحاحات مدرجة ودوارق زجاجية على طاولة معمل",
+                "altEn": "Three students in white coats conducting an experiment with graduated pipettes and glass beakers on a laboratory table",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640
+                ],
+                "jpegWidth": 640,
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "avifQuality": 58,
+                "maxWidth": 640,
+                "width": 640,
+                "height": 360
+            },
+            {
+                "page": "college-nursing",
+                "lab": "nur-medsurg",
+                "file": "nur/6.png",
+                "sha256": "d60a49fe7a7fe84817fe75f35ddf7b17e1a82c32de3a7b3816ea46a3f1d4adac",
+                "slug": "lab-nur-medsurg-1",
+                "alt": "سريران طبيان بجانبهما شاشة مراقبة علامات حيوية وعربة أدوات ومحاليل وريدية",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "Two hospital beds with a vital-signs monitor, a supply trolley and intravenous solutions beside them",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "college-nursing",
+                "lab": "nur-medsurg",
+                "file": "nur/5.png",
+                "sha256": "586c4b7f6714a6a6180b3d218428456ae1382901a67a922186005b41983b95e6",
+                "slug": "lab-nur-medsurg-2",
+                "alt": "قاعة تمريض بعدة أسرّة طبية وخزائن زرقاء وكراسي وستائر عزل",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "A nursing hall with several hospital beds, blue cabinets, chairs and isolation curtains",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "college-nursing",
+                "lab": "nur-medsurg",
+                "file": "nur/4.png",
+                "sha256": "f25a46bdeb1feecb352c9f418762a9ee94460a293e83a12e8a57938e6b3ce41f",
+                "slug": "lab-nur-medsurg-3",
+                "alt": "دمى تدريب الإنعاش القلبي الرئوي بأحجام الرضيع والطفل والبالغ على طاولة زرقاء",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "CPR training manikins in infant, child and adult sizes on a blue table",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "college-nursing",
+                "lab": "nur-mch",
+                "file": "nur/3.png",
+                "sha256": "fecbad2966af6276f5f26bf3a66be08b5666afb561d6643273f71452bb1101f6",
+                "slug": "lab-nur-mch-1",
+                "alt": "سرير مستشفى عليه دمية محاكاة، بجانبه ستائر عزل وطاولة سرير ومصباح فحص",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "A hospital bed with a simulation manikin, beside isolation curtains, a bedside table and an examination lamp",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "college-nursing",
+                "lab": "nur-mch",
+                "file": "nur/2.png",
+                "sha256": "6a7cec722c6293c2d6309876c0e494e79010dc74b111e12d68163c0e005e7bca",
+                "slug": "lab-nur-mch-2",
+                "alt": "سرير طبي فارغ بجانبه سرير أطفال وطاولة عليها مجسمات تشريحية للتدريب",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "An empty hospital bed beside a child's bed and a table with anatomical models for training",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "college-nursing",
+                "lab": "nur-simulation",
+                "file": "nur/1.png",
+                "sha256": "46297a2d60686dade9e43d657d6adcd10b9046f7e80ea173e06c0504cc111c1f",
+                "slug": "lab-nur-simulation-1",
+                "alt": "غرفة محاكاة تمريضية بسرير طبي وعربة طوارئ، وبجانبها غرفة تحكم بزجاج عاكس",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "A nursing simulation room with a hospital bed and an emergency trolley, next to a control room with one-way glass",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            },
+            {
+                "page": "college-nursing",
+                "lab": "nur-simulation",
+                "file": "nur/7.png",
+                "sha256": "075c9fc917bda96a6c6756ed6ba1062a6d0c47bee8bf46d8670d910845e49f59",
+                "slug": "lab-nur-simulation-2",
+                "alt": "سرير محاكاة عليه دمية مريض، بجانبه أجهزة تنفس ومراقبة وخلفه غرفة تحكم زجاجية",
+                "altSource": "operator",
+                "review": {
+                    "segregation": "cleared",
+                    "by": "editorial review",
+                    "date": "2026-11-29"
+                },
+                "permission": {
+                    "granted": "2026-11-29",
+                    "by": "the colleges"
+                },
+                "provisional": false,
+                "variants": [
+                    640,
+                    960
+                ],
+                "jpegWidth": 960,
+                "altEn": "A simulation bed with a patient manikin, beside ventilators and monitors and a glass control room behind",
+                "sourceWidth": 1920,
+                "sourceHeight": 1080,
+                "width": 960,
+                "height": 540
+            }
+        ],
+        "sourceDir": "client source photos"
+    },
+    "news": {
+        "outputDir": "public/assets/images/news",
+        "variants": {
+            "widths": [
+                640,
+                960,
+                1280
+            ],
+            "avifQuality": 50,
+            "webpQuality": 75,
+            "jpegWidth": 1280,
+            "jpegQuality": 78
+        },
+        "items": [
+            {
+                "file": "01.jpg",
+                "sha256": "473a91facddf8e4035350fe47d3989755b093c9fc2c45c41a83174e5beaac7ef",
+                "slug": "01-minister-visit",
+                "widths": [
+                    640,
+                    960,
+                    1280
+                ],
+                "alt": "صور من زيارة وزير التعليم إلى كليات العناية الطبية — المجموعة الثانية — صورة 1",
+                "altEn": "Photos from the Minister of Education's Visit — Second Set — image 1",
+                "page": "/#announce",
+                "kind": "photo",
+                "source": "https://x.com/Inayacolleges/status/1916407023001911358",
+                "width": 1280,
+                "height": 720
+            },
+            {
+                "file": "01.jpg",
+                "sha256": "2fdad70f829b50eef1a4a4cc62d80425e4538abc788d0547810bc5d8282df3fd",
+                "slug": "02-visit-photos-1",
+                "widths": [
+                    640
+                ],
+                "alt": "صور من زيارة وزير التعليم إلى كليات العناية الطبية — صورة 1",
+                "altEn": "Photos from the Minister of Education's Visit to Inaya Colleges — image 1",
+                "page": "/#announce",
+                "kind": "photo",
+                "source": "https://x.com/Inayacolleges/status/1916407626134409658",
+                "width": 640,
+                "height": 360
+            },
+            {
+                "file": "02.jpg",
+                "sha256": "eac54eeb4254ec01c15abbf3dc609bcc180d99795a78b396af1d84ca2315a4f2",
+                "slug": "03-visit-photos-2",
+                "widths": [
+                    640
+                ],
+                "alt": "صور من زيارة وزير التعليم إلى كليات العناية الطبية — المجموعة الثانية — صورة 2",
+                "altEn": "Photos from the Minister of Education's Visit — Second Set — image 2",
+                "page": "/#announce",
+                "kind": "photo",
+                "source": "https://x.com/Inayacolleges/status/1916408084680905128",
+                "width": 640,
+                "height": 360
+            },
+            {
+                "file": "01.jpg",
+                "sha256": "4d14db65786bb782c24dbe0094a5926c4150029932184d7b29c611c999ada4bd",
+                "slug": "04-raaya-medical",
+                "widths": [
+                    640
+                ],
+                "alt": "كليات العناية الطبية توقّع اتفاقية تعاون مع رعاية الطبية — صورة 1",
+                "altEn": "Inaya Colleges Signs a Cooperation Agreement with Ra'aya Medical — image 1",
+                "page": "/#announce",
+                "kind": "photo",
+                "source": "https://x.com/Inayacolleges/status/2115702661735731212",
+                "width": 640,
+                "height": 360
+            },
+            {
+                "file": "poster.jpg",
+                "sha256": "fff3e85268bcc26990bc83d2e677c7e34b68789c82199aaa10b369a7655cf329",
+                "slug": "05-national-day-96",
+                "widths": [
+                    640
+                ],
+                "alt": "كليات العناية الطبية تحتفي باليوم الوطني السعودي الـ96 — فيديو",
+                "altEn": "Inaya Colleges Celebrates Saudi National Day 96 — video",
+                "page": "/#announce",
+                "kind": "video",
+                "source": "https://x.com/Inayacolleges/status/2106631418805911908",
+                "width": 640,
+                "height": 360
+            },
+            {
+                "file": "01.jpg",
+                "sha256": "4e958a1630abbdc0275d905d6ef06acd037b97a718f3d5be0fd97d0b43caae28",
+                "slug": "06-fine-arts-society",
+                "widths": [
+                    640
+                ],
+                "alt": "اتفاقية شراكة بين كليات العناية الطبية والجمعية السعودية للفنون التشكيلية — صورة 1",
+                "altEn": "Partnership Agreement Between Inaya Colleges and the Saudi Society for Fine Arts — image 1",
+                "page": "/#announce",
+                "kind": "photo",
+                "source": "https://x.com/Inayacolleges/status/2095793146412118406",
+                "width": 640,
+                "height": 360
+            },
+            {
+                "file": "01.jpg",
+                "sha256": "2a4e71a7853a9231f60ab10cec9916d6d8251e929227ddbd42a57ac74dcbb5d2",
+                "slug": "07-ensan",
+                "widths": [
+                    640
+                ],
+                "alt": "اتفاقية تعاون بين كليات العناية الطبية وجمعية إنسان لدعم التعليم الجامعي — صورة 1",
+                "altEn": "Cooperation Agreement Between Inaya Colleges and Ensan Association to Support University Education — image 1",
+                "page": "/#announce",
+                "kind": "photo",
+                "source": "https://x.com/Inayacolleges/status/2088992430066425987",
+                "width": 640,
+                "height": 360
+            },
+            {
+                "file": "poster.jpg",
+                "sha256": "7c504a00f3e7d75dab01590c16d81a5432bb2dafcefbdb49e26fc986d0c3b108",
+                "slug": "08-graduation",
+                "widths": [
+                    640
+                ],
+                "alt": "حفل تخرج طلاب كليات العناية الطبية — فيديو",
+                "altEn": "Graduation Ceremony of Inaya Colleges Students — video",
+                "page": "/#announce",
+                "kind": "video",
+                "source": "https://x.com/Inayacolleges/status/2057027568855929161",
+                "width": 640,
+                "height": 360
+            },
+            {
+                "file": "01.jpg",
+                "sha256": "89b5356e8b59de47f7a79b70f4bb041f40797481a5e8e965ead380dfe665b6dd",
+                "slug": "09-trustees-meeting",
+                "widths": [
+                    640
+                ],
+                "alt": "مجلس الأمناء بكليات العناية الطبية يعقد جلسته الثانية للعام 1447هـ — صورة 1",
+                "altEn": "Inaya Colleges Board of Trustees Holds Its Second Meeting of 1447H — image 1",
+                "page": "/#announce",
+                "kind": "photo",
+                "source": "https://x.com/Inayacolleges/status/2049403566394105878",
+                "width": 640,
+                "height": 360
+            },
+            {
+                "file": "01.jpg",
+                "sha256": "648eb39e1fe2b73a468e1e79216c6ae40ce66e9c5ba137ea05add11f38f324c5",
+                "slug": "10-hajj-lecture",
+                "widths": [
+                    640
+                ],
+                "alt": "محاضرة «تميّز الخدمات الصحية في موسم الحج» في كليات العناية الطبية — صورة 1",
+                "altEn": "Lecture on “Excellence of Health Services During the Hajj Season” at Inaya Colleges — image 1",
+                "page": "/#announce",
+                "kind": "photo",
+                "source": "https://x.com/Inayacolleges/status/2049053529524883888",
+                "width": 640,
+                "height": 360
+            },
+            {
+                "file": "01.jpg",
+                "sha256": "592f35949b7bdb329edd9afdcb795b0d3511188c5248dcd2cac4546c8735cdbc",
+                "slug": "11-uk-universities",
+                "widths": [
+                    640
+                ],
+                "alt": "مشاركة كليات العناية الطبية في اجتماع الجامعات البريطانية مع الجامعات السعودية — صورة 1",
+                "altEn": "Inaya Colleges Participates in the British–Saudi Universities Meeting — image 1",
+                "page": "/#announce",
+                "kind": "photo",
+                "source": "https://x.com/Inayacolleges/status/2020791761547759693",
+                "width": 640,
+                "height": 360
+            },
+            {
+                "file": "01.jpg",
+                "sha256": "48040a3060cd550089b0809f4eec6937c575526cba9f5d5defcdf5aee03c20d6",
+                "slug": "12-midtown-hospital",
+                "widths": [
+                    640
+                ],
+                "alt": "اتفاقية تعاون بين كليات العناية الطبية ومستشفى ميدتاون في التدريب والتوظيف والبحث العلمي — صورة 1",
+                "altEn": "Cooperation Agreement Between Inaya Colleges and Midtown Hospital on Training, Employment and Research — image 1",
+                "page": "/#announce",
+                "kind": "photo",
+                "source": "https://x.com/Inayacolleges/status/2012877457171329424",
+                "width": 640,
+                "height": 360
+            },
+            {
+                "file": "01.jpg",
+                "sha256": "44cb98d9017a3afd9598f871027fce786b4882bddbd4958b152f88e626733fcd",
+                "slug": "13-health-specialties",
+                "widths": [
+                    640
+                ],
+                "alt": "كليات العناية الطبية تُكرَّم من الهيئة السعودية للتخصصات الصحية كشريك تدريبي — صورة 1",
+                "altEn": "Inaya Colleges Honoured by the Saudi Commission for Health Specialties as a Training Partner — image 1",
+                "page": "/#announce",
+                "kind": "photo",
+                "source": "https://x.com/Inayacolleges/status/2004210883413836086",
+                "width": 640,
+                "height": 360
+            },
+            {
+                "file": "01.jpg",
+                "sha256": "7363d0d8ea2dd21cbd6157b6c202fa36de127c92309da1e8364316215b4f29a5",
+                "slug": "14-mental-health-forum",
+                "widths": [
+                    640
+                ],
+                "alt": "كليات العناية الطبية تستضيف المنتدى الثاني للتدريب والتعليم في الصحة النفسية وعلاج الإدمان — صورة 1",
+                "altEn": "Inaya Colleges Hosts the Second Forum for Training and Education in Mental Health and Addiction Treatment — image 1",
+                "page": "/#announce",
+                "kind": "photo",
+                "source": "https://x.com/Inayacolleges/status/1998001614708154498",
+                "width": 640,
+                "height": 360
+            },
+            {
+                "file": "01.jpg",
+                "sha256": "12ed9c0ce929856150b07ed82fadc547874ac3ad97e92e68f46bcc5726da4f69",
+                "slug": "15-military-medicine",
+                "widths": [
+                    640
+                ],
+                "alt": "مشاركة كليات العناية الطبية في المؤتمر الدولي الرابع للطب العسكري — صورة 1",
+                "altEn": "Inaya Colleges Participates in the Fourth International Conference on Military Medicine — image 1",
+                "page": "/#announce",
+                "kind": "photo",
+                "source": "https://x.com/Inayacolleges/status/1991458921790218595",
+                "width": 640,
+                "height": 360
+            },
+            {
+                "file": "01.jpg",
+                "sha256": "f9997d881d132b8e62844bbb02232ef4f92966b79719be744a063abddc21b390",
+                "slug": "16-moh-agreement",
+                "widths": [
+                    640
+                ],
+                "alt": "اتفاقية تعاون بين كليات العناية الطبية ووكالة التخطيط والتحول بوزارة الصحة — صورة 1",
+                "altEn": "Cooperation Agreement Between Inaya Colleges and the Ministry of Health's Planning and Transformation Agency — image 1",
+                "page": "/#announce",
+                "kind": "photo",
+                "source": "https://x.com/Inayacolleges/status/1983096512004464783",
+                "width": 640,
+                "height": 800
+            },
+            {
+                "file": "01.jpg",
+                "sha256": "240d317a609667d07a7e321ed0395106aa2b48c5f567ac596a486939cc71252d",
+                "slug": "17-biopac",
+                "widths": [
+                    640
+                ],
+                "alt": "كليات العناية توفّر أحدث أجهزة الهندسة الطبية الحيوية من BIOPAC لطلابها — صورة 1",
+                "altEn": "Inaya Colleges Provides the Latest BIOPAC Biomedical Engineering Devices to Its Students — image 1",
+                "page": "/#announce",
+                "kind": "photo",
+                "source": "https://x.com/Inayacolleges/status/1978068471658275268",
+                "width": 640,
+                "height": 360
+            },
+            {
+                "file": "01.jpg",
+                "sha256": "bfec5ac4d6bca9edbf30d980472b0d0e4981a6d18a69516b129e9dab124955b6",
+                "slug": "18-mandoura-visit",
+                "widths": [
+                    640
+                ],
+                "alt": "زيارة اللواء الطبيب ياسر بن حسين مندورة إلى كليات العناية الطبية — صورة 1",
+                "altEn": "Maj. Gen. Dr. Yasser bin Hussein Mandoura Visits Inaya Colleges — image 1",
+                "page": "/#announce",
+                "kind": "photo",
+                "source": "https://x.com/Inayacolleges/status/1975440244246786559",
+                "width": 640,
+                "height": 360
+            },
+            {
+                "file": "01.jpg",
+                "sha256": "e51d495a5b0c95e3a8e2d1bc1f404a22e448a9adf41eb77115fae118660cee64",
+                "slug": "19-accreditation",
+                "widths": [
+                    640
+                ],
+                "alt": "توقيع عقد تنفيذ مشروع الاعتماد المؤسسي لثلاث كليات من كليات العناية الطبية — صورة 1",
+                "altEn": "Institutional Accreditation Project Contract Signed for Three Inaya Colleges — image 1",
+                "page": "/#announce",
+                "kind": "photo",
+                "source": "https://x.com/Inayacolleges/status/1964657545215365501",
+                "width": 640,
+                "height": 360
+            },
+            {
+                "file": "01.jpg",
+                "sha256": "fd891cfe7648ccc9e29762d5e937fa286e4b0de79db761ffd4c987b8ccb7439f",
+                "slug": "20-edgy-global",
+                "widths": [
+                    640
+                ],
+                "alt": "شراكة عالمية بين كليات العناية الطبية وEdgy Global Management Group في الطب الرياضي — صورة 1",
+                "altEn": "Global Partnership Between Inaya Colleges and Edgy Global Management Group in Sports Medicine — image 1",
+                "page": "/#announce",
+                "kind": "photo",
+                "source": "https://x.com/Inayacolleges/status/1891481577617539405",
+                "width": 640,
+                "height": 360
+            }
+        ],
+        "rejected": [
+            {
+                "file": "WhatsApp Image 2026-10-29 at 11.11.14 AM (1).jpeg",
+                "sha256": "e0859ad1b1a3d8e0dde8a2c6bff9d0725cc972e837e91faaf9aba7b0e21693ec"
+            },
+            {
+                "file": "WhatsApp Image 2026-10-29 at 11.11.14 AM (2).jpeg",
+                "sha256": "42fc177e7e4b8e47bc9a07fbbfa1642104b5003008bcdb1c3d1bb8bea7562b67"
+            },
+            {
+                "file": "WhatsApp Image 2026-10-29 at 11.11.15 AM.jpeg",
+                "sha256": "5ef74663497d63ebb63bfc7d13d472f30b1aeeb46a80e7b9a54af5bc53deb76f"
+            }
+        ],
+        "superseded": [
+            {
+                "slug": "mou-care-medical",
+                "file": "WhatsApp Image 2026-10-29 at 11.11.14 AM.jpeg",
+                "sha256": "4841e7725084e19365f637be67a02155562bd2808a043fd9c0d2c84df7dd02a1"
+            }
+        ]
+    }
+}

@@ -1,0 +1,117 @@
+<!-- @layout -->
+
+<!-- prettier-ignore -->
+<main id="main-content" tabindex="-1">
+    <!-- @include partials/page-hero.html -->
+    <section class="section band-white" id="overview" aria-labelledby="overview-h">
+        <div class="wrap">
+            <header class="sec-head">
+                <div class="t">
+                    <h2 id="overview-h">وصف البرنامج</h2>
+                </div>
+            </header>
+            <div class="overview-split">
+                <div class="prose desc-card">
+                    <p>
+                        يُعد البرنامج من البرامج المتخصصة في إعداد كوادر مؤهلة في الخدمات الطبية الطارئة، من
+                        خلال تنمية المعارف والمهارات اللازمة للتعامل مع الإصابات والحالات الحرجة والطوارئ
+                        الصحية. ويمنح درجة البكالوريوس بعد إتمام المقررات الدراسية وسنة الامتياز، مع إتاحة فرص
+                        التأهيل لخريجي الدبلومات الصحية.
+                    </p>
+                </div>
+                <div class="program-aside">
+                    <aside class="quick-facts" id="study-plan" aria-labelledby="study-plan-h">
+                        <h3 id="study-plan-h">الخطط الدراسية</h3>
+                        <ul class="qf-list">
+                            <li class="qf-files">{{planFiles:prog-ems}}</li>
+                        </ul>
+                    </aside>
+                    <aside class="accred-box" id="accreditation" aria-labelledby="accreditation-h">
+                        <h3 id="accreditation-h">الاعتماد الأكاديمي</h3>
+                        <a class="qf-link" href="/about/accreditations/#ahpgs">
+                            <span class="qf-ico" aria-hidden="true"
+                                ><svg viewBox="0 0 24 24" fill="none"><use href="#i-shield-check" /></svg
+                            ></span>
+                            <span>اعتماد برنامج AHPGS</span>
+                            <span class="go" aria-hidden="true"
+                                ><svg viewBox="0 0 12 12" fill="none"><use href="#i-go" /></svg
+                            ></span>
+                        </a>
+                    </aside>
+                    <!-- @apply aside -->
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section band-paper" id="objectives" aria-labelledby="objectives-h">
+        <div class="wrap">
+            <header class="sec-head">
+                <div class="t">
+                    <h2 id="objectives-h">أهداف البرنامج</h2>
+                </div>
+            </header>
+            <!-- @program-photo prog-ems -->
+            <ol class="obj-grid">
+                <li class="obj">
+                    <p>تطوير مهارات الاستجابة للحالات الطارئة.</p>
+                </li>
+                <li class="obj">
+                    <p>تعزيز التدريب العملي والميداني.</p>
+                </li>
+                <li class="obj">
+                    <p>دعم جودة الرعاية الحرجة.</p>
+                </li>
+                <li class="obj">
+                    <p>تلبية احتياجات القطاع الصحي.</p>
+                </li>
+                <li class="obj">
+                    <p>تعزيز ثقافة البحث العلمي وزيادة المساهمة البحثية للبرنامج.</p>
+                </li>
+                <li class="obj">
+                    <p>
+                        بناء شراكات استراتيجية فعّالة من خلال التواصل والتعاون مع مختلف المؤسسات الصحية في
+                        المملكة العربية السعودية.
+                    </p>
+                </li>
+            </ol>
+        </div>
+    </section>
+    <section class="section band-white" id="team" aria-labelledby="faculty">
+        <div class="wrap">
+            <header class="sec-head">
+                <div class="t">
+                    <h2 id="faculty">أعضاء هيئة التدريس</h2>
+                </div>
+            </header>
+            <!-- @coordinator prog-ems -->
+            <!-- @faculty prog-ems -->
+        </div>
+    </section>
+    <!-- @labs prog-ems -->
+    <!-- @apply band -->
+    <!-- @include partials/endings/program.html -->
+    <script type="application/ld+json" data-page-graph>
+        [
+            {
+                "@type": "EducationalOccupationalProgram",
+                "@id": "#program",
+                "name": "الخدمات الطبية الطارئة",
+                "alternateName": ["Emergency Medical Services", "EMS"],
+                "provider": "#college",
+                "educationalCredentialAwarded": "بكالوريوس",
+                "offers": {
+                    "@type": "Offer",
+                    "name": "البرنامج الاكاديمي لكل فصل دراسي",
+                    "price": 27500,
+                    "priceCurrency": "SAR"
+                }
+            },
+            {
+                "@type": "CollegeOrUniversity",
+                "@id": "#college",
+                "name": "كلية العلوم الطبية التطبيقية",
+                "parentOrganization": "#org"
+            }
+        ]
+    </script>
+</main>

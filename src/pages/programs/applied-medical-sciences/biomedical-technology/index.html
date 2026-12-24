@@ -1,0 +1,121 @@
+<!-- @layout -->
+
+<!-- prettier-ignore -->
+<main id="main-content" tabindex="-1">
+    <!-- @include partials/page-hero.html -->
+    <section class="section band-white" id="overview" aria-labelledby="overview-h">
+        <div class="wrap">
+            <header class="sec-head">
+                <div class="t">
+                    <h2 id="overview-h">وصف البرنامج</h2>
+                </div>
+            </header>
+            <div class="overview-split">
+                <div class="prose desc-card">
+                    <p>
+                        يجمع برنامج التقنية الطبية الحيوية بكليات العناية الطبية بين العلوم الطبية والتقنيات
+                        الهندسية، لإعداد كوادر متخصصة في تحليل وتصميم وإدارة وصيانة الأجهزة والأنظمة الطبية وفق
+                        معايير الجودة والسلامة. ويشمل البرنامج دراسة الإلكترونيات، والتصوير الطبي، والإشارات
+                        الحيوية، وعلم المواد الحيوية، وهندسة الأنسجة، والتصميم والنمذجة ثلاثية الأبعاد
+                        (CAD/CAM)، مدعوماً بتدريب معملي وسريري وسنة امتياز تفتح للخريجين مجالات مهنية واسعة في
+                        المستشفيات، وأقسام الهندسة السريرية، وشركات الأجهزة الطبية، ومراكز الأبحاث.
+                    </p>
+                </div>
+                <div class="program-aside">
+                    <aside class="quick-facts" id="study-plan" aria-labelledby="study-plan-h">
+                        <h3 id="study-plan-h">الخطط الدراسية</h3>
+                        <ul class="qf-list">
+                            <li class="qf-files">{{planFiles:prog-bmt}}</li>
+                        </ul>
+                    </aside>
+                    <aside class="accred-box" id="accreditation" aria-labelledby="accreditation-h">
+                        <h3 id="accreditation-h">الاعتماد الأكاديمي</h3>
+                        <a class="qf-link" href="/about/accreditations/#ahpgs">
+                            <span class="qf-ico" aria-hidden="true"
+                                ><svg viewBox="0 0 24 24" fill="none"><use href="#i-shield-check" /></svg
+                            ></span>
+                            <span>اعتماد برنامج AHPGS</span>
+                            <span class="go" aria-hidden="true"
+                                ><svg viewBox="0 0 12 12" fill="none"><use href="#i-go" /></svg
+                            ></span>
+                        </a>
+                    </aside>
+                    <!-- @apply aside -->
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section band-paper" id="objectives" aria-labelledby="objectives-h">
+        <div class="wrap">
+            <header class="sec-head">
+                <div class="t">
+                    <h2 id="objectives-h">أهداف البرنامج</h2>
+                </div>
+            </header>
+            <!-- @program-photo prog-bmt -->
+            <ol class="obj-grid">
+                <li class="obj">
+                    <p>
+                        استخدام التقنيات الإحصائية والعلوم الطبية الحيوية الأساسية والمبادئ الهندسية الحيوية
+                        لمعالجة المشاكل الهندسية الصعبة.
+                    </p>
+                </li>
+                <li class="obj">
+                    <p>
+                        تعزيز قدرة الطلاب على التعلم وعلى تقييم الأنظمة أو التقنيات الطبية الحيوية باستخدام
+                        معرفتهم بالهندسة الحيوية.
+                    </p>
+                </li>
+                <li class="obj">
+                    <p>
+                        استخدام الأدوات التحليلية لإجراء أبحاث التكنولوجيا الطبية الحيوية الأساسية والتطبيقية.
+                    </p>
+                </li>
+                <li class="obj">
+                    <p>
+                        امتلاك القدرة على التأثير الإيجابي في المجتمع من أجل تشجيع نمو المهارات الأخلاقية
+                        والاقتصادية والبيئية من أجل تحسين المجتمع.
+                    </p>
+                </li>
+            </ol>
+        </div>
+    </section>
+    <section class="section band-white" id="team" aria-labelledby="faculty">
+        <div class="wrap">
+            <header class="sec-head">
+                <div class="t">
+                    <h2 id="faculty">أعضاء هيئة التدريس</h2>
+                </div>
+            </header>
+            <!-- @coordinator prog-bmt -->
+            <!-- @faculty prog-bmt -->
+        </div>
+    </section>
+    <!-- @labs prog-bmt -->
+    <!-- @apply band -->
+    <!-- @include partials/endings/program.html -->
+    <script type="application/ld+json" data-page-graph>
+        [
+            {
+                "@type": "EducationalOccupationalProgram",
+                "@id": "#program",
+                "name": "التقنية الطبية الحيوية",
+                "alternateName": ["Biomedical Technology", "BMT"],
+                "provider": "#college",
+                "educationalCredentialAwarded": "بكالوريوس",
+                "offers": {
+                    "@type": "Offer",
+                    "name": "البرنامج الاكاديمي لكل فصل دراسي",
+                    "price": 27500,
+                    "priceCurrency": "SAR"
+                }
+            },
+            {
+                "@type": "CollegeOrUniversity",
+                "@id": "#college",
+                "name": "كلية العلوم الطبية التطبيقية",
+                "parentOrganization": "#org"
+            }
+        ]
+    </script>
+</main>

@@ -1,0 +1,64 @@
+
+.bank {
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: clamp(1.3rem, 2.4vw, 1.9rem);
+}
+
+.bank-cards {
+    align-items: start;
+}
+
+@media (width >= 1081px) {
+    [data-tpl="inner"] .bank-cards {
+        --cols: 2;
+    }
+}
+
+.bank-head {
+    display: grid;
+    grid-template-rows: 2.75rem auto;
+    gap: var(--space-3);
+    justify-items: start;
+    padding-block-end: var(--space-4);
+    border-block-end: 1px solid var(--line-soft);
+}
+
+.bank-logo {
+    align-self: center;
+    max-inline-size: 100%;
+    block-size: auto;
+}
+
+.bank h3 {
+    font-size: 1.12rem;
+    color: var(--sea);
+}
+
+.bank dl {
+    display: grid;
+    gap: 0.7rem;
+    margin: 1.1rem 0 0;
+}
+
+.bank dt {
+    color: var(--ink-soft);
+    font-size: 0.85rem;
+}
+
+.bank dd {
+    margin: 0.15rem 0 0;
+    font-weight: 700;
+    font-size: 1.02rem;
+    color: var(--ink);
+}
+
+.bank .btn {
+    margin-block-start: 1.3rem;
+}
+
+.bank .btn svg {
+    width: 16px;
+    height: 16px;
+}

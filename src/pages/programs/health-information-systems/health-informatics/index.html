@@ -1,0 +1,120 @@
+<!-- @layout -->
+
+<!-- prettier-ignore -->
+<main id="main-content" tabindex="-1">
+    <!-- @include partials/page-hero.html -->
+    <section class="section band-white" id="overview" aria-labelledby="overview-h">
+        <div class="wrap">
+            <header class="sec-head">
+                <div class="t">
+                    <h2 id="overview-h">وصف البرنامج</h2>
+                </div>
+            </header>
+            <div class="overview-split">
+                <div class="prose desc-card">
+                    <p>
+                        يُعد برنامج المعلوماتية الصحية (Health Informatics) في كليات العناية الطبية برنامجاً
+                        أكاديمياً في مجال الرعاية الصحية وتقنية المعلومات، صُمم لإعداد متخصصين مؤهلين يجمعون بين
+                        المعرفة الصحية والمهارات التقنية، بما يسهم في تحسين جودة وكفاءة خدمات الرعاية الصحية
+                        ودعم التحول الرقمي في القطاع الصحي.
+                    </p>
+                </div>
+                <div class="program-aside">
+                    <aside class="quick-facts" id="study-plan" aria-labelledby="study-plan-h">
+                        <h3 id="study-plan-h">الخطط الدراسية</h3>
+                        <ul class="qf-list">
+                            <li class="qf-files">{{planFiles:prog-hi}}</li>
+                        </ul>
+                    </aside>
+                    <aside class="accred-box" id="accreditation" aria-labelledby="accreditation-h">
+                        <h3 id="accreditation-h">الاعتماد الأكاديمي</h3>
+                        <a class="qf-link" href="/about/accreditations/#ahpgs">
+                            <span class="qf-ico" aria-hidden="true"
+                                ><svg viewBox="0 0 24 24" fill="none"><use href="#i-shield-check" /></svg
+                            ></span>
+                            <span>اعتماد برنامج AHPGS</span>
+                            <span class="go" aria-hidden="true"
+                                ><svg viewBox="0 0 12 12" fill="none"><use href="#i-go" /></svg
+                            ></span>
+                        </a>
+                    </aside>
+                    <!-- @apply aside -->
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section band-paper" id="objectives" aria-labelledby="objectives-h">
+        <div class="wrap">
+            <header class="sec-head">
+                <div class="t">
+                    <h2 id="objectives-h">أهداف البرنامج</h2>
+                </div>
+            </header>
+            <!-- @program-photo prog-hi -->
+            <ol class="obj-grid">
+                <li class="obj">
+                    <p>
+                        إعداد متخصصين مؤهلين يمتلكون المعارف والمهارات اللازمة للعمل بكفاءة في مجال المعلوماتية
+                        الصحية.
+                    </p>
+                </li>
+                <li class="obj">
+                    <p>
+                        تأهيل الخريجين لمواكبة التطورات في الصحة الرقمية وتقنيات المعلومات الصحية وتطبيقاتها
+                        الحديثة.
+                    </p>
+                </li>
+                <li class="obj">
+                    <p>
+                        تعزيز الشراكات مع المؤسسات المتخصصة لتبادل المعرفة والخبرات وتبني أفضل الممارسات في مجال
+                        المعلوماتية الصحية.
+                    </p>
+                </li>
+                <li class="obj">
+                    <p>
+                        تنمية مهارات البحث العلمي في مجال المعلوماتية الصحية بما يسهم في تطوير الممارسات وتحسين
+                        جودة الرعاية الصحية.
+                    </p>
+                </li>
+            </ol>
+        </div>
+    </section>
+    <section class="section band-white" id="team" aria-labelledby="faculty">
+        <div class="wrap">
+            <header class="sec-head">
+                <div class="t">
+                    <h2 id="faculty">أعضاء هيئة التدريس</h2>
+                </div>
+            </header>
+            <!-- @coordinator prog-hi -->
+            <!-- @faculty prog-hi -->
+        </div>
+    </section>
+    <!-- @labs prog-hi -->
+    <!-- @apply band -->
+    <!-- @include partials/endings/program.html -->
+    <script type="application/ld+json" data-page-graph>
+        [
+            {
+                "@type": "EducationalOccupationalProgram",
+                "@id": "#program",
+                "name": "المعلوماتية الصحية",
+                "alternateName": ["Health Informatics", "HI"],
+                "provider": "#college",
+                "educationalCredentialAwarded": "بكالوريوس",
+                "offers": {
+                    "@type": "Offer",
+                    "name": "البرنامج الاكاديمي لكل فصل دراسي",
+                    "price": 20000,
+                    "priceCurrency": "SAR"
+                }
+            },
+            {
+                "@type": "CollegeOrUniversity",
+                "@id": "#college",
+                "name": "كلية نظم المعلومات الصحية",
+                "parentOrganization": "#org"
+            }
+        ]
+    </script>
+</main>

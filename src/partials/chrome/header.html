@@ -1,0 +1,51 @@
+<header class="site-header" id="header">
+    <nav class="nav" aria-label="{{t:header.navAria}}">
+        <a href="{{href:/}}" class="brand" aria-label="{{t:header.brandAria}}">
+            <picture>
+                <source type="image/webp" srcset="/assets/images/brand/logo-on-dark.webp" />
+                <img
+                    class="logo-white"
+                    src="/assets/images/brand/logo-on-dark.png"
+                    width="440"
+                    height="88"
+                    alt="{{t:brand.name}}"
+                />
+            </picture>
+            <picture>
+                <source type="image/webp" srcset="/assets/images/brand/logo-on-light.webp" />
+                <img
+                    class="logo-dark"
+                    src="/assets/images/brand/logo-on-light.png"
+                    width="448"
+                    height="88"
+                    alt="{{t:brand.name}}"
+                />
+            </picture>
+        </a>
+
+        <ul class="nav-primary">
+            <!-- @nav-links group="about" style="dropdown" -->
+            <!-- @nav-links group="programs" style="dropdown" -->
+            <!-- @nav-links group="academic" style="dropdown" -->
+            <!-- @nav-links group="units" style="dropdown" -->
+            <!-- @nav-links group="library" style="dropdown" -->
+            <!-- @nav-links group="careers" style="dropdown" -->
+        </ul>
+
+        <div class="nav-cta">
+            {{langSwitch}}
+            <!-- @nav-links group="tour" style="header-tour" -->
+            <!-- @nav-links group="admission" style="header-cta" -->
+            <button
+                type="button"
+                class="menu-toggle"
+                id="menuToggle"
+                aria-label="{{t:header.menuOpenAria}}"
+                aria-expanded="false"
+                aria-controls="mobileNav"
+            >
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+</header>

@@ -1,0 +1,113 @@
+<!-- @layout -->
+
+<!-- prettier-ignore -->
+<main id="main-content" tabindex="-1">
+    <!-- @include partials/page-hero.html -->
+    <section class="section band-white" id="overview" aria-labelledby="overview-h">
+        <div class="wrap">
+            <header class="sec-head">
+                <div class="t">
+                    <h2 id="overview-h">Program Description</h2>
+                </div>
+            </header>
+            <div class="overview-split">
+                <div class="prose desc-card">
+                    <p>
+                        Clinical Laboratory Sciences is a cornerstone of the health system, contributing to
+                        accurate diagnostic testing through advanced techniques that support the diagnosis of
+                        disease and the definition of treatment plans. Students are qualified with a knowledge
+                        and skills base that enables them to handle various biological samples and analyze them
+                        efficiently.
+                    </p>
+                    <p>
+                        The department includes major specialties such as microbiology, biochemistry, hematology
+                        and histology and cytology, alongside modern subfields. It awards the bachelor's degree
+                        after an academic program and clinical training, and offers graduate programs to support
+                        the preparation of specialized cadres that meet the needs of the health sector.
+                    </p>
+                </div>
+                <div class="program-aside">
+                    <aside class="quick-facts" id="study-plan" aria-labelledby="study-plan-h">
+                        <h3 id="study-plan-h">Study Plans</h3>
+                        <ul class="qf-list">
+                            <li class="qf-files">{{planFiles:prog-cls}}</li>
+                        </ul>
+                    </aside>
+                    <aside class="accred-box" id="accreditation" aria-labelledby="accreditation-h">
+                        <h3 id="accreditation-h">Accreditation</h3>
+                        <a class="qf-link" href="/en/about/accreditations/#ahpgs">
+                            <span class="qf-ico" aria-hidden="true"
+                                ><svg viewBox="0 0 24 24" fill="none">
+                                    <use href="#i-shield-check" /></svg
+                            ></span>
+                            <span>AHPGS Program Accreditation</span>
+                            <span class="go" aria-hidden="true"
+                                ><svg viewBox="0 0 12 12" fill="none"><use href="#i-go" /></svg
+                            ></span>
+                        </a>
+                    </aside>
+                    <!-- @apply aside -->
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section band-paper" id="objectives" aria-labelledby="objectives-h">
+        <div class="wrap">
+            <header class="sec-head">
+                <div class="t">
+                    <h2 id="objectives-h">Program Objectives</h2>
+                </div>
+            </header>
+            <!-- @program-photo prog-cls -->
+            <ol class="obj-grid">
+                <li class="obj">
+                    <p>To develop laboratory and technical skills.</p>
+                </li>
+                <li class="obj">
+                    <p>To develop professional competencies and the quality of laboratory services.</p>
+                </li>
+                <li class="obj">
+                    <p>To strengthen community partnership and meet the needs of the health sector.</p>
+                </li>
+            </ol>
+        </div>
+    </section>
+    <section class="section band-white" id="team" aria-labelledby="faculty">
+        <div class="wrap">
+            <header class="sec-head">
+                <div class="t">
+                    <h2 id="faculty">Faculty</h2>
+                </div>
+            </header>
+            <!-- @coordinator prog-cls -->
+            <!-- @faculty prog-cls -->
+        </div>
+    </section>
+    <!-- @labs prog-cls -->
+    <!-- @apply band -->
+    <!-- @include partials/en/endings/program.html -->
+    <script type="application/ld+json" data-page-graph>
+        [
+            {
+                "@type": "EducationalOccupationalProgram",
+                "@id": "#program",
+                "name": "Clinical Laboratory Sciences",
+                "alternateName": ["Clinical Laboratory Sciences", "CLS"],
+                "provider": "#college",
+                "educationalCredentialAwarded": "Bachelor's Degree",
+                "offers": {
+                    "@type": "Offer",
+                    "name": "Academic Program per Semester",
+                    "price": 27500,
+                    "priceCurrency": "SAR"
+                }
+            },
+            {
+                "@type": "CollegeOrUniversity",
+                "@id": "#college",
+                "name": "College of Applied Medical Sciences",
+                "parentOrganization": "#org"
+            }
+        ]
+    </script>
+</main>

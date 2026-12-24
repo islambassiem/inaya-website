@@ -1,0 +1,195 @@
+
+@font-face {
+    font-family: Alyamama;
+    src: url("/assets/fonts/alyamama-var-subset.woff2") format("woff2");
+    font-weight: 300 900;
+    font-display: swap;
+    unicode-range:
+        U+20-40, U+5B-60, U+7B-7E, U+A0-A9, U+AB-AC, U+AE-B4, U+B6-B9, U+BB-BF, U+D7, U+F7, U+609, U+60C-60D, U+615,
+        U+61B, U+61F, U+621-63A, U+640-658, U+65A, U+660-671, U+674, U+679-67E, U+686, U+688, U+68E, U+691, U+695,
+        U+698, U+69C, U+6A0-6A2, U+6A4-6A5, U+6A7-6AA, U+6AF, U+6B5, U+6BA, U+6BD-6BE, U+6C1-6C3, U+6C6, U+6CA, U+6CC,
+        U+6CE-6CF, U+6D2-6D4, U+6DB, U+6F0-6F9, U+762-763, U+769, U+200C, U+2013-2014, U+2016, U+2018-201A, U+201C-201E,
+        U+2020-2022, U+2026, U+2028-2029, U+2030-2031, U+2039-203A, U+203F, U+2044, U+204F, U+2264-2265, U+FD3E-FD3F,
+        U+FDFA-FDFC;
+}
+
+@font-face {
+    font-family: "Bona_Nova_SC";
+    src: url("/assets/fonts/bona-nova-sc-latin-subset.woff2") format("woff2");
+    font-weight: 400;
+    font-display: swap;
+    unicode-range:
+        U+20-7E, U+A0-FF, U+2000-200C, U+2010, U+2012-2016, U+2018-201A, U+201C-201E, U+2020-2022, U+2026, U+202F-2030,
+        U+2032-2034, U+2039-203B, U+203E-203F, U+2042, U+2044, U+204E, U+2051-2052, U+2056-2057, U+2190, U+2192,
+        U+2264-2265;
+}
+
+@font-face {
+    font-family: "Bona Nova SC AR";
+    src: url("/assets/fonts/bona-nova-sc-ar-400.woff2") format("woff2");
+    font-weight: 400;
+    font-display: swap;
+    unicode-range:
+        U+20-40, U+5B-60, U+7B-7E, U+A0-A9, U+AB-B4, U+B6-B9, U+BB-BF, U+D7, U+F7, U+60C, U+61B, U+61F, U+621-63A,
+        U+640-656, U+660-669, U+66B-671, U+6A1, U+6A4, U+6BA, U+2000-200C, U+2010, U+2012-2016, U+2018-201A,
+        U+201C-201E, U+2020-2022, U+2026, U+202F-2030, U+2032-2034, U+2039-203B, U+203E-203F, U+2042, U+2044, U+204E,
+        U+2051-2052, U+2056-2057, U+2190, U+2192, U+2264-2265, U+FB51, U+FB6B-FB6D, U+FB9F, U+FBB2-FBB9, U+FD3E-FD3F,
+        U+FE82, U+FE84, U+FE86, U+FE88, U+FE8A-FE8C, U+FE8E, U+FE90-FE92, U+FE94, U+FE96-FE98, U+FE9A-FE9C, U+FE9E-FEA0,
+        U+FEA2-FEA4, U+FEA6-FEA8, U+FEAA, U+FEAC, U+FEAE, U+FEB0, U+FEB2-FEB4, U+FEB6-FEB8, U+FEBA-FEBC, U+FEBE-FEC0,
+        U+FEC2-FEC4, U+FEC6-FEC8, U+FECA-FECC, U+FECE-FED0, U+FED2-FED4, U+FED6-FED8, U+FEDA-FEDC, U+FEDE-FEE0,
+        U+FEE2-FEE4, U+FEE6-FEE8, U+FEEA-FEEC, U+FEEE, U+FEF0, U+FEF2-FEFC;
+}
+
+@font-face {
+    font-family: "Bona Nova SC AR";
+    src: url("/assets/fonts/bona-nova-sc-ar-700.woff2") format("woff2");
+    font-weight: 700;
+    font-display: swap;
+    unicode-range:
+        U+20-40, U+5B-60, U+7B-7E, U+A0-A9, U+AB-B4, U+B6-B9, U+BB-BF, U+D7, U+F7, U+60C, U+61B, U+61F, U+621-63A,
+        U+640-656, U+660-669, U+66B-671, U+6A1, U+6A4, U+6BA, U+2000-200C, U+2010, U+2012-2016, U+2018-201A,
+        U+201C-201E, U+2020-2022, U+2026, U+202F-2030, U+2032-2034, U+2039-203B, U+203E-203F, U+2042, U+2044, U+204E,
+        U+2051-2052, U+2056-2057, U+2190, U+2192, U+2264-2265, U+FB51, U+FB6B-FB6D, U+FB9F, U+FBB2-FBB9, U+FD3E-FD3F,
+        U+FE82, U+FE84, U+FE86, U+FE88, U+FE8A-FE8C, U+FE8E, U+FE90-FE92, U+FE94, U+FE96-FE98, U+FE9A-FE9C, U+FE9E-FEA0,
+        U+FEA2-FEA4, U+FEA6-FEA8, U+FEAA, U+FEAC, U+FEAE, U+FEB0, U+FEB2-FEB4, U+FEB6-FEB8, U+FEBA-FEBC, U+FEBE-FEC0,
+        U+FEC2-FEC4, U+FEC6-FEC8, U+FECA-FECC, U+FECE-FED0, U+FED2-FED4, U+FED6-FED8, U+FEDA-FEDC, U+FEDE-FEE0,
+        U+FEE2-FEE4, U+FEE6-FEE8, U+FEEA-FEEC, U+FEEE, U+FEF0, U+FEF2-FEFC;
+}
+
+@font-face {
+    font-family: Centaur;
+    src: url("/assets/fonts/centaur-latin-subset.woff2") format("woff2");
+    font-weight: 400;
+    font-display: swap;
+    unicode-range: U+41-5A, U+61-7A, U+AA, U+B5, U+BA, U+C0-D6, U+D8-F6, U+F8-FF;
+}
+
+@font-face {
+    font-family: "Alyamama Fallback";
+    src: local("Times New Roman"), local("Liberation Serif");
+    size-adjust: 99.39%;
+    ascent-override: 90.55%;
+    descent-override: 53.32%;
+    line-gap-override: 0%;
+    font-weight: 300 900;
+    unicode-range:
+        U+20-40, U+5B-60, U+7B-7E, U+A0-A9, U+AB-AC, U+AE-B4, U+B6-B9, U+BB-BF, U+D7, U+F7, U+200C, U+2013-2014, U+2016,
+        U+2018-201A, U+201C-201E, U+2020-2022, U+2026, U+2028-2029, U+2030-2031, U+2039-203A, U+203F, U+2044, U+204F,
+        U+2264-2265;
+}
+
+@font-face {
+    font-family: "Alyamama Fallback";
+    src: local("Times New Roman"), local("Liberation Serif");
+    size-adjust: 124.4%;
+    ascent-override: 72.35%;
+    descent-override: 42.6%;
+    line-gap-override: 0%;
+    font-weight: 300 900;
+    unicode-range:
+        U+609, U+60C-60D, U+615, U+61B, U+61F, U+621-63A, U+640-658, U+65A, U+660-671, U+674, U+679-67E, U+686, U+688,
+        U+68E, U+691, U+695, U+698, U+69C, U+6A0-6A2, U+6A4-6A5, U+6A7-6AA, U+6AF, U+6B5, U+6BA, U+6BD-6BE, U+6C1-6C3,
+        U+6C6, U+6CA, U+6CC, U+6CE-6CF, U+6D2-6D4, U+6DB, U+6F0-6F9, U+762-763, U+769, U+FD3E-FD3F, U+FDFA-FDFC;
+}
+
+@font-face {
+    font-family: "Centaur Fallback";
+    src: local("Times New Roman"), local("Liberation Serif");
+    size-adjust: 110.65%;
+    ascent-override: 77.01%;
+    descent-override: 26.04%;
+    line-gap-override: 0%;
+    font-weight: 400;
+    unicode-range: U+41-5A, U+61-7A, U+AA, U+B5, U+BA, U+C0-D6, U+D8-F6, U+F8-FF;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: var(--header-h);
+}
+
+body {
+    margin: 0;
+    font-family: var(--ff-body);
+    font-variant-numeric: lining-nums;
+    color: var(--ink);
+    background: var(--white);
+    line-height: 1.7;
+    font-weight: 400;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: var(--ff-display);
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 0;
+    letter-spacing: -0.01em;
+}
+
+p {
+    margin: 0;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+picture > source {
+    display: none;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+    border: 0;
+    background: none;
+}
+
+ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+:focus-visible {
+    outline: 2px solid var(--light);
+    outline-offset: 3px;
+    border-radius: 4px;
+}
+
+.skip-link {
+    position: fixed;
+    inset-block-start: -100%;
+    inset-inline-start: 50%;
+    z-index: var(--z-skip);
+    transform: translateX(-50%);
+    background: var(--light);
+    color: var(--dark);
+    padding: 0.8rem 1.6rem;
+    border-radius: 0 0 12px 12px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    transition: inset-block-start 0.35s var(--ease);
+}
+
+.skip-link:focus {
+    inset-block-start: 0;
+    outline: none;
+}

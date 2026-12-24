@@ -1,0 +1,121 @@
+<!-- @layout -->
+
+<!-- prettier-ignore -->
+<main id="main-content" tabindex="-1">
+    <!-- @include partials/page-hero.html -->
+    <section class="section band-white" id="overview" aria-labelledby="overview-h">
+        <div class="wrap">
+            <header class="sec-head">
+                <div class="t">
+                    <h2 id="overview-h">Program Description</h2>
+                </div>
+            </header>
+            <div class="overview-split">
+                <div class="prose desc-card">
+                    <p>
+                        The Biomedical Technology program at Inaya Medical Colleges combines medical sciences
+                        and engineering technologies to prepare specialists in the analysis, design, management
+                        and maintenance of medical devices and systems in accordance with quality and safety
+                        standards. The program covers electronics, medical imaging, biomedical signals,
+                        biomaterials, tissue engineering, and three-dimensional design and modeling (CAD/CAM),
+                        supported by laboratory and clinical training and an internship year that opens wide
+                        professional opportunities for graduates in hospitals, clinical engineering departments,
+                        medical device companies and research centers.
+                    </p>
+                </div>
+                <div class="program-aside">
+                    <aside class="quick-facts" id="study-plan" aria-labelledby="study-plan-h">
+                        <h3 id="study-plan-h">Study Plans</h3>
+                        <ul class="qf-list">
+                            <li class="qf-files">{{planFiles:prog-bmt}}</li>
+                        </ul>
+                    </aside>
+                    <aside class="accred-box" id="accreditation" aria-labelledby="accreditation-h">
+                        <h3 id="accreditation-h">Accreditation</h3>
+                        <a class="qf-link" href="/en/about/accreditations/#ahpgs">
+                            <span class="qf-ico" aria-hidden="true"
+                                ><svg viewBox="0 0 24 24" fill="none"><use href="#i-shield-check" /></svg
+                            ></span>
+                            <span>AHPGS Program Accreditation</span>
+                            <span class="go" aria-hidden="true"
+                                ><svg viewBox="0 0 12 12" fill="none"><use href="#i-go" /></svg
+                            ></span>
+                        </a>
+                    </aside>
+                    <!-- @apply aside -->
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section band-paper" id="objectives" aria-labelledby="objectives-h">
+        <div class="wrap">
+            <header class="sec-head">
+                <div class="t">
+                    <h2 id="objectives-h">Program Objectives</h2>
+                </div>
+            </header>
+            <!-- @program-photo prog-bmt -->
+            <ol class="obj-grid">
+                <li class="obj">
+                    <p>
+                        To use statistical techniques, basic biomedical sciences and bioengineering principles
+                        to address difficult engineering problems.
+                    </p>
+                </li>
+                <li class="obj">
+                    <p>
+                        To enhance students' ability to learn and to evaluate biomedical systems or technologies
+                        using their knowledge of bioengineering.
+                    </p>
+                </li>
+                <li class="obj">
+                    <p>To use analytical tools to conduct basic and applied biomedical technology research.</p>
+                </li>
+                <li class="obj">
+                    <p>
+                        To possess the ability to have a positive impact on society in order to encourage the
+                        growth of ethical, economic and environmental skills for the improvement of society.
+                    </p>
+                </li>
+            </ol>
+        </div>
+    </section>
+    <section class="section band-white" id="team" aria-labelledby="faculty">
+        <div class="wrap">
+            <header class="sec-head">
+                <div class="t">
+                    <h2 id="faculty">Faculty</h2>
+                </div>
+            </header>
+            <!-- @coordinator prog-bmt -->
+            <!-- @faculty prog-bmt -->
+        </div>
+    </section>
+    <!-- @labs prog-bmt -->
+    <!-- @apply band -->
+    <!-- @include partials/en/endings/program.html -->
+    <script type="application/ld+json" data-page-graph>
+        [
+            {
+                "@type": "EducationalOccupationalProgram",
+                "@id": "#program",
+                "name": "Biomedical Technology",
+                "alternateName": ["Biomedical Technology", "BMT"],
+                "provider": "#college",
+                "educationalCredentialAwarded": "Bachelor's Degree",
+                "offers": {
+                    "@type": "Offer",
+                    "name": "Academic Program per Semester",
+                    "price": 27500,
+                    "priceCurrency": "SAR"
+                }
+            },
+            {
+                "@type": "CollegeOrUniversity",
+                "@id": "#college",
+                "name": "College of Applied Medical Sciences",
+                "parentOrganization": "#org"
+            }
+        ]
+    </script>
+</main>

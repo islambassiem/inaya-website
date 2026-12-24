@@ -1,0 +1,120 @@
+<!-- @layout -->
+
+<!-- prettier-ignore -->
+<main id="main-content" tabindex="-1">
+    <!-- @include partials/page-hero.html -->
+    <section class="section band-white" id="overview" aria-labelledby="overview-h">
+        <div class="wrap">
+            <header class="sec-head">
+                <div class="t">
+                    <h2 id="overview-h">وصف البرنامج</h2>
+                </div>
+            </header>
+            <div class="overview-split">
+                <div class="prose desc-card">
+                    <p>
+                        الطب النووي هو أحد التخصصات التي لها دورها في تشخيص ومتابعة وعلاج المرضى من خلال فحوصات
+                        تشخيصية وعلاجية مختلفة. وقد تم تصميم برنامج تقنيات الطب النووي (NMT) في كليات العناية
+                        الطبية من أجل تزويد الطلاب بالمعارف والمهارات والقيم في مجال الطب النووي.
+                    </p>
+                    <p>
+                        تستخدم فحوصات الطب النووي كميات صغيرة جدًا ومحددة من المواد المشعة، أو المستحضرات
+                        الصيدلانية الإشعاعية، لفحص وظائف الأعضاء وبنيتها لتحديد شدة المرض أو علاج مجموعة متنوعة
+                        من الأمراض، ونظرًا لأن فحوص الطب النووي قادرة على تحديد النشاط الجزيئي داخل الجسم، فإنها
+                        توفر القدرة على تحديد المرض في مراحله الأولى بالإضافة إلى متابعة الاستجابة الفورية
+                        للمريض بعد التدخلات العلاجية.
+                    </p>
+                </div>
+                <div class="program-aside">
+                    <aside class="quick-facts" id="study-plan" aria-labelledby="study-plan-h">
+                        <h3 id="study-plan-h">الخطط الدراسية</h3>
+                        <ul class="qf-list">
+                            <li class="qf-files">{{planFiles:prog-nmt}}</li>
+                        </ul>
+                    </aside>
+                    <aside class="accred-box" id="accreditation" aria-labelledby="accreditation-h">
+                        <h3 id="accreditation-h">الاعتماد الأكاديمي</h3>
+                        <a class="qf-link" href="/about/accreditations/#ahpgs">
+                            <span class="qf-ico" aria-hidden="true"
+                                ><svg viewBox="0 0 24 24" fill="none"><use href="#i-shield-check" /></svg
+                            ></span>
+                            <span>اعتماد برنامج AHPGS</span>
+                            <span class="go" aria-hidden="true"
+                                ><svg viewBox="0 0 12 12" fill="none"><use href="#i-go" /></svg
+                            ></span>
+                        </a>
+                    </aside>
+                    <!-- @apply aside -->
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section band-paper" id="objectives" aria-labelledby="objectives-h">
+        <div class="wrap">
+            <header class="sec-head">
+                <div class="t">
+                    <h2 id="objectives-h">أهداف البرنامج</h2>
+                </div>
+            </header>
+            <!-- @program-photo prog-nmt -->
+            <ol class="obj-grid">
+                <li class="obj">
+                    <p>
+                        إعداد أخصائي تقنيات طب نووي لديه المعرفة والمهارات والقيم لممارسة مهنة تقنية الطب
+                        النووي.
+                    </p>
+                </li>
+                <li class="obj">
+                    <p>تهيئة البيئة الملائمة لنشر الأبحاث العلمية في مجال الطب النووي.</p>
+                </li>
+                <li class="obj">
+                    <p>المساهمة الفعالة في خدمة وتطوير المجتمع السعودي في مجال الطب النووي.</p>
+                </li>
+                <li class="obj">
+                    <p>
+                        تدعيم الشراكات الفاعلة مع المؤسسات التعليمية ومراكز التميز البحثي محليا وعالميا في مجال
+                        الطب النووي.
+                    </p>
+                </li>
+            </ol>
+        </div>
+    </section>
+    <section class="section band-white" id="team" aria-labelledby="faculty">
+        <div class="wrap">
+            <header class="sec-head">
+                <div class="t">
+                    <h2 id="faculty">أعضاء هيئة التدريس</h2>
+                </div>
+            </header>
+            <!-- @coordinator prog-nmt -->
+            <!-- @faculty prog-nmt -->
+        </div>
+    </section>
+    <!-- @labs prog-nmt -->
+    <!-- @apply band -->
+    <!-- @include partials/endings/program.html -->
+    <script type="application/ld+json" data-page-graph>
+        [
+            {
+                "@type": "EducationalOccupationalProgram",
+                "@id": "#program",
+                "name": "تقنيات الطب النووي",
+                "alternateName": ["Nuclear Medicine Technology", "NMT"],
+                "provider": "#college",
+                "educationalCredentialAwarded": "بكالوريوس",
+                "offers": {
+                    "@type": "Offer",
+                    "name": "البرنامج الاكاديمي لكل فصل دراسي",
+                    "price": 27500,
+                    "priceCurrency": "SAR"
+                }
+            },
+            {
+                "@type": "CollegeOrUniversity",
+                "@id": "#college",
+                "name": "كلية العلوم الطبية التطبيقية",
+                "parentOrganization": "#org"
+            }
+        ]
+    </script>
+</main>

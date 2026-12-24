@@ -1,0 +1,82 @@
+{
+    "programs": {
+        "prog-nmt": {
+            "name": "أ.د. إبراهيم السيد أحمد",
+            "nameEn": "Prof. Ibrahim Elsayed Ahmed",
+            "email": "i_elsayed@inaya.edu.sa",
+            "extension": "164"
+        },
+        "prog-cls": {
+            "name": "أ. معتصم أحمد العطيه",
+            "nameEn": "Mr. Motasem Ahmad Al atieh",
+            "email": "m.alatieh@inaya.edu.sa",
+            "extension": "166"
+        },
+        "prog-bmt": {
+            "name": "أ. الأمير أبو عبيدة عثمان",
+            "nameEn": "Mr. El amir Abu Osman",
+            "email": "e.osman@inaya.edu.sa",
+            "extension": "182"
+        },
+        "prog-rt": {
+            "name": "د. خالد علي العوام",
+            "nameEn": "Dr. Khalid Ali Al awam",
+            "email": "kalawam@inaya.edu.sa",
+            "extension": "108"
+        },
+        "prog-dhc": {
+            "name": "أ. هدى رابح الرشيدي",
+            "nameEn": "Mr. Huda Rabeh Alrashidi",
+            "email": "halrashidi@inaya.edu.sa",
+            "extension": "123"
+        },
+        "prog-ems": {
+            "name": "أ. شادي محمد حبوس",
+            "nameEn": "Mr. Shadi Mohamed Mohamed",
+            "email": "shadimahgoub@inaya.edu.sa",
+            "extension": "118"
+        },
+        "prog-rad": {
+            "name": "د. عبده محمد منصور",
+            "nameEn": "Dr. Abdo Mohammed Mansour",
+            "email": "a_mansour@inaya.edu.sa",
+            "extension": "158"
+        },
+        "prog-hi": {
+            "name": "د. شرفي مصطفى مصطفى",
+            "nameEn": "Dr. Sharfi Mustafa Mustafa",
+            "email": "sharfi@inaya.edu.sa",
+            "extension": "241"
+        },
+        "prog-ha": {
+            "name": "أ. هند ديوري قاسم",
+            "nameEn": "Mr. Hind Diouri ep Qasem",
+            "email": "hqasem@inaya.edu.sa",
+            "extension": "106"
+        },
+        "grad-cls": {
+            "name": "أ.د. داليا محمد محسن",
+            "nameEn": "Prof. Dalia Mohmmed Mohsen",
+            "email": "dr.dalia@inaya.edu.sa",
+            "extension": "201"
+        },
+        "grad-nmt": {
+            "name": "أ.د. إبراهيم السيد أحمد",
+            "nameEn": "Prof. Ibrahim Elsayed Ahmed",
+            "email": "i_elsayed@inaya.edu.sa",
+            "extension": "164"
+        },
+        "grad-rt": {
+            "name": "د. خالد علي العوام",
+            "nameEn": "Dr. Khalid Ali Al awam",
+            "email": "kalawam@inaya.edu.sa",
+            "extension": "108"
+        },
+        "college-nursing": {
+            "name": "أ. هناء عيسى محمد",
+            "nameEn": "Mr. Hana Issa Mohamed",
+            "email": "hhammad@inaya.edu.sa",
+            "extension": "150"
+        }
+    }
+}

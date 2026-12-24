@@ -1,0 +1,55 @@
+<footer class="site-footer">
+    <div class="wrap">
+        <div class="foot-grid">
+            <div class="foot-brand">
+                <picture>
+                    <source type="image/webp" srcset="/assets/images/brand/logo-on-dark.webp" />
+                    <img src="/assets/images/brand/logo-on-dark.png" width="440" height="88" alt="{{t:brand.name}}" />
+                </picture>
+                <!-- @nav-links group="contact" style="footer-contact" -->
+                <div
+                    class="site-search"
+                    data-search
+                    role="search"
+                    hidden
+                    data-index="@search-index"
+                    data-count="{{t:footer.searchCount}}"
+                    data-none="{{t:footer.searchNone}}"
+                    data-hint="{{t:footer.searchHint}}"
+                >
+                    <label class="sr-only" for="site-search-q">{{t:footer.searchLabel}}</label>
+                    <div class="ss-field">
+                        <svg class="ss-ico" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <use href="#i-search" />
+                        </svg>
+                        <input
+                            id="site-search-q"
+                            type="search"
+                            placeholder="{{t:footer.searchPlaceholder}}"
+                            autocomplete="off"
+                            spellcheck="false"
+                            role="combobox"
+                            aria-autocomplete="list"
+                            aria-expanded="false"
+                            aria-controls="site-search-list"
+                        />
+                    </div>
+                    <!-- @nav-links group="search-list" style="footer-search-list" -->
+                    <p class="sr-only" aria-live="polite"></p>
+                </div>
+            </div>
+            <!-- @nav-links group="about" style="footer" -->
+            <!-- @nav-links group="programs" style="footer" -->
+            <!-- @nav-links group="quick" style="footer" -->
+        </div>
+        <div class="foot-bottom">
+            {{langLink}}
+            <p>© <span class="num">{{year}}</span> {{t:footer.copyrightSuffix}}</p>
+            <!-- @nav-links group="socials" style="footer-socials" -->
+        </div>
+    </div>
+</footer>
+
+<!-- @nav-links group="whatsapp" style="footer-whatsapp" -->
+
+<!-- @nav-links group="tour" style="footer-tour" -->

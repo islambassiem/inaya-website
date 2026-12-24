@@ -1,0 +1,974 @@
+{
+    "units": {
+        "unit-alumni": {
+            "nameAr": "وحدة الخريجين والإرشاد المهني",
+            "nameEn": "Alumni and Career Guidance Unit",
+            "email": "alumni@inaya.edu.sa",
+            "aboutAr": [
+                "تُعنى وحدة الخريجين والإرشاد المهني بتعزيز التواصل المستمر بين كليات العناية الطبية وخريجيها، وتهيئة الطلبة والخريجين للانتقال إلى سوق العمل في القطاع الصحي.",
+                "كما تعمل الوحدة على دعم التطوير المهني، والتعريف بالفرص الوظيفية والتدريبية، والاستفادة من تجارب الخريجين في تطوير البرامج والخدمات الأكاديمية."
+            ],
+            "aboutEn": [
+                "The Alumni and Career Guidance Unit at Inaya Medical Colleges is dedicated to fostering sustainable relationships with graduates and supporting students and alumni in their professional development and transition into the healthcare workforce. The Unit facilitates career guidance initiatives, promotes professional competencies, and strengthens engagement with healthcare institutions and employers. It also monitors graduates' career progression and gathers their feedback to inform the continuous enhancement of academic programs and ensure their alignment with healthcare sector needs."
+            ],
+            "goalsAr": [
+                "تعزيز التواصل المستمر مع خريجي الكليات.",
+                "تهيئة الطلبة والخريجين لسوق العمل.",
+                "تنمية المهارات المهنية والتوجيه الوظيفي.",
+                "تعزيز الشراكة مع جهات القطاع الصحي.",
+                "الاستفادة من آراء الخريجين في تطوير البرامج الأكاديمية."
+            ],
+            "goalsEn": [
+                "Strengthen communication and engagement with the colleges’ graduates.",
+                "Prepare students and graduates for entry into the healthcare labor market.",
+                "Enhance graduates’ professional skills and career development.",
+                "Establish partnerships with healthcare institutions and employers.",
+                "Utilize graduates’ feedback to improve academic programs and services."
+            ],
+            "tasksAr": [
+                {
+                    "text": "تنظيم برامج ولقاءات الإرشاد والتطوير المهني.",
+                    "icon": "i-calendar"
+                },
+                {
+                    "text": "التعريف بفرص التدريب والتوظيف.",
+                    "icon": "i-briefcase"
+                },
+                {
+                    "text": "متابعة الخريجين ومساراتهم المهنية.",
+                    "icon": "i-graduation-cap"
+                },
+                {
+                    "text": "تنظيم لقاءات لتبادل الخبرات بين الخريجين والطلبة.",
+                    "icon": "i-users"
+                },
+                {
+                    "text": "التواصل مع جهات التوظيف وأصحاب العمل.",
+                    "icon": "i-handshake"
+                },
+                {
+                    "text": "قياس رضا الخريجين واستطلاع آرائهم حول البرامج الأكاديمية وسوق العمل.",
+                    "icon": "i-chart"
+                }
+            ],
+            "tasksEn": [
+                {
+                    "text": "Organize career guidance and professional development activities."
+                },
+                {
+                    "text": "Provide information about training and employment opportunities."
+                },
+                {
+                    "text": "Monitor graduates’ career paths and professional progress."
+                },
+                {
+                    "text": "Organize meetings and events to facilitate knowledge and experience sharing between graduates and students."
+                },
+                {
+                    "text": "Communicate with healthcare institutions and potential employers."
+                },
+                {
+                    "text": "Conduct graduate satisfaction surveys and collect feedback on academic programs and labor market needs."
+                }
+            ],
+            "comingSoon": false
+        },
+        "unit-activities": {
+            "nameAr": "وحدة النشاط الطلابي",
+            "nameEn": "Student Activities Unit",
+            "email": null,
+            "aboutAr": [
+                "وحدة تُعنى بتنظيم وتطوير الأنشطة اللامنهجية داخل الكليات وتسهم في بناء شخصية الطالب وتنمية مهاراته القيادية والاجتماعية وتعمل على ربط الجانب الأكاديمي بالتجارب التطبيقية للطلاب."
+            ],
+            "aboutEn": [
+                "A unit concerned with organizing and developing extracurricular activities within the Colleges, contributing to building the student's personality and developing leadership and social skills, and linking academic learning with students' practical experience."
+            ],
+            "goalsAr": [
+                "تنمية شخصية الطالب بشكل متكامل (علميًا واجتماعيًا).",
+                "تعزيز بيئة الإبداع والابتكار.",
+                "رفع مستوى المشاركة الطلابية داخل وخارج الكلية.",
+                "دعم النجاح الأكاديمي من خلال الأنشطة المساندة."
+            ],
+            "goalsEn": [
+                "To develop the student's personality in an integrated way (scientifically and socially).",
+                "To promote an environment of creativity and innovation.",
+                "To raise the level of student participation inside and outside the College.",
+                "To support academic success through supporting activities."
+            ],
+            "tasksAr": [
+                {
+                    "text": "إنشاء وإدارة الأندية الطلابية بمختلف مجالاتها.",
+                    "icon": "i-users"
+                },
+                {
+                    "text": "تنظيم الفعاليات والأنشطة السنوية والإشراف عليها.",
+                    "icon": "i-calendar-star"
+                },
+                {
+                    "text": "إعداد تقارير تقييمية دورية لتحسين الأداء.",
+                    "icon": "i-chart"
+                },
+                {
+                    "text": "تعزيز مشاركة الطلبة وأعضاء هيئة التدريس في الأنشطة.",
+                    "icon": "i-handshake"
+                },
+                {
+                    "text": "تنظيم الفعاليات الكبرى مثل حفلات التخرج والبرامج التوعوية.",
+                    "icon": "i-graduation-cap"
+                }
+            ],
+            "tasksEn": [
+                {
+                    "text": "Establishing and managing student clubs in their various fields."
+                },
+                {
+                    "text": "Organizing and supervising annual events and activities."
+                },
+                {
+                    "text": "Preparing periodic evaluation reports to improve performance."
+                },
+                {
+                    "text": "Strengthening the participation of students and faculty members in activities."
+                },
+                {
+                    "text": "Organizing major events such as graduation ceremonies and awareness programs."
+                }
+            ],
+            "comingSoon": false
+        },
+        "unit-development": {
+            "nameAr": "وحدة التطوير المهني",
+            "nameEn": "Professional Development Unit",
+            "email": null,
+            "aboutAr": [
+                "وحدة متخصصة في بناء القدرات المهنية للطلاب والكوادر الأكاديمية والإدارية وتسهم في رفع الكفاءة وتحقيق التميز المؤسسي."
+            ],
+            "aboutEn": [
+                "A unit specialized in building the professional capacities of students and academic and administrative staff, contributing to raising efficiency and achieving institutional excellence."
+            ],
+            "goalsAr": [
+                "تطوير مهارات الطلاب وأعضاء هيئة التدريس والموظفين.",
+                "نشر ثقافة التعلم المستمر والتطوير الذاتي.",
+                "تحسين الأداء المؤسسي والمهني."
+            ],
+            "goalsEn": [
+                "To develop the skills of students, faculty members and staff.",
+                "To disseminate a culture of continuous learning and self-development.",
+                "To improve institutional and professional performance."
+            ],
+            "tasksAr": [
+                {
+                    "text": "تصميم وتنفيذ برامج تدريبية وورش عمل متخصصة.",
+                    "icon": "i-calendar"
+                },
+                {
+                    "text": "تطوير مهارات القيادة والتواصل والجاهزية الوظيفية.",
+                    "icon": "i-briefcase"
+                },
+                {
+                    "text": "دعم التخطيط الوظيفي والإرشاد المهني للطلاب.",
+                    "icon": "i-graduation-cap"
+                },
+                {
+                    "text": "تقييم الاحتياجات التدريبية وتحسين البرامج.",
+                    "icon": "i-chart"
+                },
+                {
+                    "text": "تعزيز مهارات سوق العمل والاستعداد المهني.",
+                    "icon": "i-id-card"
+                }
+            ],
+            "tasksEn": [
+                {
+                    "text": "Designing and delivering specialized training programs and workshops."
+                },
+                {
+                    "text": "Developing leadership, communication and job-readiness skills."
+                },
+                {
+                    "text": "Supporting career planning and vocational guidance for students."
+                },
+                {
+                    "text": "Assessing training needs and improving programs."
+                },
+                {
+                    "text": "Strengthening labor-market skills and professional readiness."
+                }
+            ],
+            "comingSoon": false
+        },
+        "unit-research": {
+            "nameAr": "وحدة البحث العلمي",
+            "nameEn": "Scientific Research, Development & Innovation Unit",
+            "email": null,
+            "aboutAr": [
+                "وحدة تُعنى بتطوير ودعم الأنشطة البحثية للطلاب وأعضاء هيئة التدريس وتسهم في إنتاج المعرفة العلمية وتعزيز الابتكار."
+            ],
+            "aboutEn": [
+                "A unit concerned with developing and supporting the research activities of students and faculty members, contributing to the production of scientific knowledge and the promotion of innovation."
+            ],
+            "goalsAr": [
+                "دعم الباحثين وتوفير الموارد اللازمة للأبحاث.",
+                "المساهمة في زيادة النشر العلمي في المجالات المحكمة.",
+                "تعزيز التعاون البحثي محليًا ودوليًا.",
+                "تطوير بيئة بحثية متكاملة."
+            ],
+            "goalsEn": [
+                "To support researchers and provide the resources needed for research.",
+                "To contribute to increasing scientific publication in peer-reviewed fields.",
+                "To promote research cooperation locally and internationally.",
+                "To develop an integrated research environment."
+            ],
+            "tasksAr": [
+                {
+                    "text": "تنظيم ورش العمل والبرامج التدريبية في البحث العلمي.",
+                    "icon": "i-calendar"
+                },
+                {
+                    "text": "دعم إعداد ونشر الأبحاث العلمية.",
+                    "icon": "i-book-open"
+                },
+                {
+                    "text": "الإشراف على المشاريع البحثية الطلابية.",
+                    "icon": "i-clipboard-check"
+                },
+                {
+                    "text": "تعزيز التعاون البحثي مع الجهات المختلفة.",
+                    "icon": "i-handshake"
+                },
+                {
+                    "text": "متابعة جودة المخرجات البحثية وتطويرها.",
+                    "icon": "i-chart"
+                }
+            ],
+            "tasksEn": [
+                {
+                    "text": "Organizing workshops and training programs in scientific research."
+                },
+                {
+                    "text": "Supporting the preparation and publication of scientific research."
+                },
+                {
+                    "text": "Supervising student research projects."
+                },
+                {
+                    "text": "Strengthening research cooperation with various institutions."
+                },
+                {
+                    "text": "Monitoring and developing the quality of research outputs."
+                }
+            ],
+            "comingSoon": false
+        },
+        "unit-advising": {
+            "nameAr": "وحدة الإرشاد الأكاديمي",
+            "nameEn": "Academic Advising and Counseling Unit",
+            "email": "aau@inaya.edu.sa",
+            "aboutAr": [
+                "تقدّم وحدة الإرشاد الأكاديمي في كليات العناية الطبية الدعم والتوجيه للطلبة، وتتابع تقدمهم الدراسي، وتساعدهم على اتخاذ قرارات مناسبة بشأن خططهم لتحقيق نجاحهم الأكاديمي."
+            ],
+            "aboutEn": [
+                "The Academic Advising Unit at Inaya Medical Colleges provides students with academic support and guidance, monitors their academic progress, and assists them in making informed decisions regarding their study plans in order to achieve academic success."
+            ],
+            "goalsAr": [
+                "تقديم التوجيه والإرشاد الأكاديمي للطلبة خلال مسيرتهم التعليمية.",
+                "تعزيز قدرة الطلبة على تحديد أهدافهم التعليمية والتخطيط لتحقيقها.",
+                "متابعة التقدم الأكاديمي للطلبة والتعرف على التحديات التي قد تواجههم.",
+                "مساعدة الطلبة على اتخاذ القرارات المناسبة بشأن خططهم الدراسية.",
+                "تعزيز المسؤولية الذاتية لدى الطلبة وتحفيزهم على تحقيق النجاح الأكاديمي."
+            ],
+            "goalsEn": [
+                "Provide academic guidance and advising to students throughout their educational journey.",
+                "Enhance students' ability to define their educational goals and plan for achieving them.",
+                "Monitor students' academic progress and identify the challenges they may encounter.",
+                "Assist students in making informed decisions regarding their study plans.",
+                "Foster students' self-responsibility and motivate them to achieve academic success."
+            ],
+            "tasksAr": [
+                {
+                    "text": "تقديم جلسات الإرشاد والتوجيه الأكاديمي للطلبة.",
+                    "icon": "i-users"
+                },
+                {
+                    "text": "متابعة الأداء والتقدم الدراسي للطلبة بشكل دوري.",
+                    "icon": "i-chart"
+                },
+                {
+                    "text": "مساعدة الطلبة في اختيار المقررات وتنظيم خططهم الدراسية.",
+                    "icon": "i-book-open"
+                },
+                {
+                    "text": "تحديد الطلبة المتعثرين أكاديمياً وتقديم الدعم والإرشاد المناسب لهم.",
+                    "icon": "i-heart-hand"
+                },
+                {
+                    "text": "التنسيق مع الأقسام الأكاديمية وأعضاء هيئة التدريس لدعم الطلبة وتحسين أدائهم الأكاديمي.",
+                    "icon": "i-handshake"
+                }
+            ],
+            "tasksEn": [
+                {
+                    "text": "Conduct academic advising and guidance sessions for students."
+                },
+                {
+                    "text": "Monitor students' academic performance and progress on a regular basis."
+                },
+                {
+                    "text": "Assist students in selecting courses and organizing their study plans."
+                },
+                {
+                    "text": "Identify academically struggling students and provide them with appropriate support and advising."
+                },
+                {
+                    "text": "Coordinate with academic departments and faculty members to support students and improve their academic performance."
+                }
+            ],
+            "comingSoon": false
+        },
+        "unit-data": {
+            "nameAr": "وحدة البيانات والبحوث المؤسسية",
+            "nameEn": "Data and Institutional Research Unit",
+            "email": "diru@inaya.edu.sa",
+            "aboutAr": [
+                "تتولى وحدة البيانات والبحوث المؤسسية في كليات العناية الطبية جمع البيانات الأكاديمية والإدارية وتحليلها، وإعداد التقارير المؤسسية ومؤشرات الأداء، بما يدعم التخطيط واتخاذ القرارات المبنية على الأدلة."
+            ],
+            "aboutEn": [
+                "The Data and Institutional Research Unit at Inaya Medical Colleges is responsible for collecting and analyzing academic and administrative data and preparing institutional reports and performance indicators, thereby supporting planning and evidence-based decision-making."
+            ],
+            "goalsAr": [
+                "توفير بيانات دقيقة ومحدّثة تدعم الأداء المؤسسي.",
+                "متابعة مؤشرات الأداء الرئيسة ومقارنة النتائج بالمستهدفات.",
+                "دعم التخطيط واتخاذ القرارات المبنية على الأدلة.",
+                "الاستفادة من آراء المستفيدين في تحسين الأداء.",
+                "دعم الكليات في تلبية متطلبات ضمان الجودة والاعتماد الأكاديمي والجهات التنظيمية."
+            ],
+            "goalsEn": [
+                "Provide accurate and up-to-date data to support institutional performance.",
+                "Monitor key performance indicators (KPIs) and compare results against targets.",
+                "Support planning and evidence-based decision-making.",
+                "Utilize stakeholder feedback to improve performance.",
+                "Support the Colleges in meeting quality assurance, academic accreditation, and regulatory requirements."
+            ],
+            "tasksAr": [
+                {
+                    "text": "جمع البيانات الأكاديمية والإدارية وتنظيمها وتحليلها، والتحقق من دقتها.",
+                    "icon": "i-chart"
+                },
+                {
+                    "text": "تحديث قواعد البيانات والسجلات المؤسسية وحفظ الوثائق الداعمة للمؤشرات.",
+                    "icon": "i-file-text"
+                },
+                {
+                    "text": "إعداد التقارير المؤسسية والملخصات الإحصائية ولوحات متابعة المؤشرات وتقارير المقارنات المرجعية.",
+                    "icon": "i-clipboard-check"
+                },
+                {
+                    "text": "تنسيق تنفيذ الاستبانات المؤسسية وتحليل نتائجها.",
+                    "icon": "i-users"
+                },
+                {
+                    "text": "دعم الأقسام والوحدات في تحليل البيانات وإعداد التقارير.",
+                    "icon": "i-handshake"
+                }
+            ],
+            "tasksEn": [
+                {
+                    "text": "Collect, organize, and analyze academic and administrative data, and verify its accuracy."
+                },
+                {
+                    "text": "Update institutional databases and records and maintain documentation supporting performance indicators."
+                },
+                {
+                    "text": "Prepare institutional reports, statistical summaries, KPI dashboards, and benchmarking reports."
+                },
+                {
+                    "text": "Coordinate the administration of institutional surveys and analyze their results."
+                },
+                {
+                    "text": "Support academic and administrative departments and units in data analysis and report preparation."
+                }
+            ],
+            "comingSoon": false
+        },
+        "unit-quality": {
+            "nameAr": "وحدة الجودة والاعتماد",
+            "nameEn": "Quality & Accreditation Unit",
+            "email": "dpqa@inaya.edu.sa",
+            "aboutAr": [
+                "تهدف وحدة الجودة والاعتماد إلى ضمان التزام كليات العناية الطبية المستمر بمعايير الاعتماد الوطنية والدولية، من خلال نظام قوي لضمان الجودة يدعم التحسين المستمر في جميع الوحدات الأكاديمية والإدارية."
+            ],
+            "aboutEn": [
+                "The Quality and Accreditation Unit aims to ensure Inaya Medical Colleges continuous compliance with national and international accreditation standards by maintaining a robust quality assurance system that supports continuous improvement across all academic and administrative units."
+            ],
+            "goalsAr": [
+                "ضمان استيفاء الكليات لمعايير المركز الوطني للتقويم والاعتماد الأكاديمي (NCAAA).",
+                "الالتزام بالمعايير الدولية ذات الصلة.",
+                "الحفاظ على نظام قوي لضمان الجودة في الوحدات الأكاديمية والإدارية.",
+                "دعم التحسين المستمر على مستوى المؤسسة."
+            ],
+            "goalsEn": [
+                "Ensure that the Colleges meet the standards set by the National Center for Academic Accreditation and Evaluation (NCAAA).",
+                "Maintain compliance with relevant international standards.",
+                "Sustain a robust quality assurance system across academic and administrative units.",
+                "Support continuous improvement at the institutional level."
+            ],
+            "tasksAr": [
+                {
+                    "text": "قيادة عمليات الاعتماد المؤسسي والبرامجي.",
+                    "icon": "i-shield-check"
+                },
+                {
+                    "text": "الاحتفاظ بوثائق الجودة وتحديثها.",
+                    "icon": "i-file-text"
+                },
+                {
+                    "text": "متابعة التزام الوحدات الأكاديمية والإدارية بمعايير الجودة.",
+                    "icon": "i-clipboard-check"
+                },
+                {
+                    "text": "تقديم الدعم على مستوى المؤسسة لتعزيز الجودة.",
+                    "icon": "i-handshake"
+                }
+            ],
+            "tasksEn": [
+                {
+                    "text": "Lead institutional and programmatic accreditation processes."
+                },
+                {
+                    "text": "Maintain and update quality documentation."
+                },
+                {
+                    "text": "Monitor the compliance of academic and administrative units with quality standards."
+                },
+                {
+                    "text": "Provide institution-wide support to enhance quality."
+                }
+            ],
+            "comingSoon": false
+        },
+        "unit-community": {
+            "nameAr": "وحدة الشراكة المجتمعية",
+            "nameEn": "Community Partnership Unit",
+            "email": "cpu@inaya.edu.sa",
+            "aboutAr": [
+                "تُعنى وحدة الشراكة المجتمعية بكليات العناية الطبية ببناء شراكات مؤسسية مستدامة مع الجهات الحكومية والخاصة وغير الربحية، وتفعيل المسؤولية المجتمعية والعمل التطوعي، بما يعزز دور الكليات في خدمة المجتمع."
+            ],
+            "aboutEn": [
+                "The Community Partnership Unit at Inaya Medical Colleges is responsible for building sustainable institutional partnerships with governmental, private, and non-profit entities, and for activating social responsibility and volunteer work, thereby strengthening the Colleges' role in serving the community."
+            ],
+            "goalsAr": [
+                "بناء وتطوير شراكات مستدامة مع الجهات الحكومية والخاصة وغير الربحية.",
+                "تعزيز التعاون في تنفيذ المبادرات الصحية والتوعوية والمجتمعية.",
+                "تفعيل المسؤولية المجتمعية والعمل التطوعي لدى منسوبي الكليات.",
+                "توثيق المبادرات وقياس أثرها.",
+                "تعزيز دور الكليات في خدمة المجتمع والمساهمة في التنمية المستدامة."
+            ],
+            "goalsEn": [
+                "Build and develop sustainable partnerships with governmental, private, and non-profit entities.",
+                "Enhance collaboration in implementing health, awareness, and community initiatives.",
+                "Promote social responsibility and volunteerism among the Colleges' students and staff.",
+                "Document initiatives and measure their impact.",
+                "Strengthen the Colleges' role in serving the community and contributing to sustainable development."
+            ],
+            "tasksAr": [
+                {
+                    "text": "إعداد اتفاقيات الشراكة مع الجهات ذات العلاقة ومتابعة تنفيذها.",
+                    "icon": "i-handshake"
+                },
+                {
+                    "text": "التخطيط للمبادرات الصحية والتوعوية والمجتمعية وتنفيذها.",
+                    "icon": "i-heart-hand"
+                },
+                {
+                    "text": "تنظيم برامج العمل التطوعي وتحفيز مشاركة الطلبة والمنسوبين.",
+                    "icon": "i-users"
+                },
+                {
+                    "text": "توثيق المبادرات والفعاليات وإعداد التقارير الدورية.",
+                    "icon": "i-file-text"
+                },
+                {
+                    "text": "قياس أثر المبادرات والشراكات ورفع نتائجها للإدارة العليا.",
+                    "icon": "i-chart"
+                }
+            ],
+            "tasksEn": [
+                {
+                    "text": "Prepare partnership agreements with relevant entities and follow up on their implementation."
+                },
+                {
+                    "text": "Plan and implement health, awareness, and community initiatives."
+                },
+                {
+                    "text": "Organize volunteer programs and encourage participation among students and staff."
+                },
+                {
+                    "text": "Document initiatives and events and prepare periodic reports."
+                },
+                {
+                    "text": "Measure the impact of initiatives and partnerships and submit the findings to senior management."
+                }
+            ],
+            "comingSoon": false
+        },
+        "unit-marketing": {
+            "nameAr": "وحدة التسويق والعلاقات العامة والإعلام",
+            "nameEn": "Marketing & Public Relations Unit",
+            "email": "marketing@inaya.edu.sa",
+            "aboutAr": [
+                "تُعنى الوحدة بالتعريف ببرامج كليات العناية الطبية ومبادراتها، وتنفيذ حملات القبول، وإدارة المحتوى الإعلامي والتواصل الداخلي والخارجي، وتوثيق فعاليات الكليات وإنجازاتها، مع الإشراف على تطبيق الهوية البصرية."
+            ],
+            "aboutEn": [
+                "The unit is responsible for promoting Inaya Medical Colleges' programs and initiatives, implementing admission campaigns, managing media content and internal and external communication, and documenting the Colleges' events and achievements, while overseeing the application of the visual identity."
+            ],
+            "goalsAr": [
+                "التعريف ببرامج الكليات ومبادراتها وتعزيز حضورها الإعلامي.",
+                "دعم استقطاب الطلبة من خلال حملات القبول.",
+                "إبراز فعاليات الكليات وإنجازات الطلبة والمنسوبين.",
+                "تعزيز الاتصال الداخلي والعلاقات الإعلامية.",
+                "ضمان توحيد الهوية البصرية في المواد الإعلامية والتسويقية."
+            ],
+            "goalsEn": [
+                "Promote the Colleges' programs and initiatives and strengthen their media presence.",
+                "Support student recruitment through admission campaigns.",
+                "Highlight the Colleges' events and the achievements of students and staff.",
+                "Enhance internal communication and media relations.",
+                "Ensure consistency of the visual identity across media and marketing materials."
+            ],
+            "tasksAr": [
+                {
+                    "text": "تنفيذ حملات القبول بالتنسيق مع الكليات والأقسام المعنية.",
+                    "icon": "i-graduation-cap"
+                },
+                {
+                    "text": "إدارة المحتوى المنشور عبر الموقع الإلكتروني ومنصات التواصل الاجتماعي.",
+                    "icon": "i-file-text"
+                },
+                {
+                    "text": "تنسيق الاتصال الداخلي والعلاقات الإعلامية.",
+                    "icon": "i-users"
+                },
+                {
+                    "text": "توثيق فعاليات الكليات وإنجازات الطلبة والمنسوبين.",
+                    "icon": "i-calendar-star"
+                },
+                {
+                    "text": "الإشراف على تطبيق الهوية البصرية في المواد الإعلامية والتسويقية.",
+                    "icon": "i-check"
+                }
+            ],
+            "tasksEn": [
+                {
+                    "text": "Implement admission campaigns in coordination with the relevant colleges and departments."
+                },
+                {
+                    "text": "Manage content published on the website and social media platforms."
+                },
+                {
+                    "text": "Coordinate internal communication and media relations."
+                },
+                {
+                    "text": "Document the Colleges' events and the achievements of students and staff."
+                },
+                {
+                    "text": "Oversee the application of the visual identity in media and marketing materials."
+                }
+            ],
+            "comingSoon": false
+        },
+        "unit-risk": {
+            "nameAr": "وحدة إدارة المخاطر",
+            "nameEn": "Risk Management Unit",
+            "email": "rmu@inaya.edu.sa",
+            "aboutAr": [
+                "تُعنى وحدة إدارة المخاطر في كليات العناية الطبية بإرساء إطار مؤسسي لإدارة المخاطر، وتحديدها وتقييمها ومتابعة الحد منها بالتعاون مع الكليات والأقسام والوحدات، بما يدعم تحقيق الأهداف الاستراتيجية ويعزز الجاهزية واستمرارية الأعمال."
+            ],
+            "aboutEn": [
+                "The Risk Management Unit at Inaya Medical Colleges establishes an institutional risk management framework and works with colleges, departments, and units to identify, assess, and monitor risk mitigation, thereby supporting the achievement of strategic objectives and strengthening preparedness and business continuity."
+            ],
+            "goalsAr": [
+                "إرساء إطار مؤسسي فعّال لإدارة المخاطر والمحافظة عليه.",
+                "ترسيخ ثقافة استباقية لإدارة المخاطر ونشر الوعي بها في الكليات.",
+                "دعم اتخاذ القرارات المستنيرة وحماية تحقيق الأهداف الاستراتيجية.",
+                "تعزيز الجاهزية المؤسسية والسلامة واستمرارية الأعمال والمرونة المؤسسية.",
+                "ضمان المتابعة المستمرة والتواصل الفعّال والتوثيق والتقارير الدورية."
+            ],
+            "goalsEn": [
+                "Establish and maintain an effective institutional risk management framework.",
+                "Foster a proactive risk management culture and promote risk awareness across the Colleges.",
+                "Support informed decision-making and safeguard the achievement of strategic objectives.",
+                "Strengthen institutional preparedness, safety, business continuity, and resilience.",
+                "Ensure continuous monitoring, effective communication, documentation, and periodic reporting."
+            ],
+            "tasksAr": [
+                {
+                    "text": "تحديد المخاطر المحتملة التي قد تؤثر على العمليات المؤسسية وتقييمها.",
+                    "icon": "i-shield-check"
+                },
+                {
+                    "text": "التنسيق مع ممثلي إدارة المخاطر المعتمدين في الكليات والأقسام والوحدات.",
+                    "icon": "i-handshake"
+                },
+                {
+                    "text": "متابعة تنفيذ إجراءات الحد من المخاطر وقياس فعاليتها.",
+                    "icon": "i-clipboard-check"
+                },
+                {
+                    "text": "نشر الوعي بالمخاطر وتعزيز ثقافة إدارتها.",
+                    "icon": "i-users"
+                },
+                {
+                    "text": "توثيق المخاطر وإعداد التقارير الدورية ورفعها للجهات المعنية.",
+                    "icon": "i-file-text"
+                }
+            ],
+            "tasksEn": [
+                {
+                    "text": "Identify and assess potential risks that may affect institutional operations."
+                },
+                {
+                    "text": "Coordinate with designated risk management representatives in colleges, departments, and units."
+                },
+                {
+                    "text": "Monitor the implementation of risk mitigation measures and evaluate their effectiveness."
+                },
+                {
+                    "text": "Promote risk awareness and strengthen a culture of risk management."
+                },
+                {
+                    "text": "Document risks and prepare periodic reports for submission to the relevant authorities."
+                }
+            ],
+            "comingSoon": false
+        },
+        "unit-events": {
+            "nameAr": "وحدة إدارة الفعاليات والمناسبات",
+            "nameEn": "Event & Ceremonies Unit",
+            "email": "ecu@inaya.edu.sa",
+            "aboutAr": [
+                "تتولى الوحدة تنظيم وإدارة الفعاليات والمناسبات في كليات العناية الطبية بالتنسيق مع الكليات والأقسام والوحدات المعنية، بدءًا من استقبال الطلبات ومراجعتها واعتمادها، وحتى متابعة التنفيذ وتوثيق النتائج، بما يعزز جودة الفعاليات والهوية المؤسسية للكليات."
+            ],
+            "aboutEn": [
+                "The unit is responsible for organizing and managing events and occasions at Inaya Medical Colleges in coordination with the relevant colleges, departments, and units. Its work spans receiving and reviewing requests through to monitoring implementation and documenting outcomes, thereby enhancing event quality and the Colleges' institutional identity."
+            ],
+            "goalsAr": [
+                "تنظيم فعاليات ومناسبات عالية الجودة وفق اللائحة المعتمدة.",
+                "ضمان كفاءة استخدام الموارد والميزانيات المخصصة للفعاليات.",
+                "تحقيق التنسيق الفعّال مع الكليات والأقسام والوحدات المعنية.",
+                "تعزيز الهوية المؤسسية للكليات من خلال الفعاليات.",
+                "توثيق نتائج الفعاليات والاستفادة منها في التحسين المستمر."
+            ],
+            "goalsEn": [
+                "Organize high-quality events and occasions in accordance with the approved regulation.",
+                "Ensure efficient use of the resources and budgets allocated to events.",
+                "Achieve effective coordination with the relevant colleges, departments, and units.",
+                "Strengthen the Colleges' institutional identity through events.",
+                "Document event outcomes and leverage them for continuous improvement."
+            ],
+            "tasksAr": [
+                {
+                    "text": "استقبال طلبات إقامة الفعاليات عبر النموذج الإلكتروني المعتمد.",
+                    "icon": "i-file-text"
+                },
+                {
+                    "text": "مراجعة المتطلبات والميزانيات وتنسيق إجراءات الموافقة والتنفيذ.",
+                    "icon": "i-clipboard-check"
+                },
+                {
+                    "text": "متابعة جاهزية الفعاليات وتنظيمها وتنسيق احتياجاتها التشغيلية.",
+                    "icon": "i-calendar-star"
+                },
+                {
+                    "text": "توثيق نتائج الفعاليات وإعداد التقارير الخاصة بها.",
+                    "icon": "i-chart"
+                }
+            ],
+            "tasksEn": [
+                {
+                    "text": "Receive event requests through the approved electronic form."
+                },
+                {
+                    "text": "Review requirements and budgets and coordinate approval and implementation procedures."
+                },
+                {
+                    "text": "Monitor event readiness and organization and coordinate operational needs."
+                },
+                {
+                    "text": "Document event outcomes and prepare related reports."
+                }
+            ],
+            "comingSoon": false
+        },
+        "unit-elearning": {
+            "nameAr": "وحدة التعليم الإلكتروني",
+            "nameEn": "E-learning Unit",
+            "email": "lms@inaya.edu.sa",
+            "aboutAr": [
+                "تُعنى وحدة التعليم الإلكتروني في كليات العناية الطبية بتوفير بيئة تعليمية إلكترونية داعمة للتعليم التقليدي، عبر نظام إدارة التعلم والتوظيف الفعال للتقنيات الحديثة وفق معايير الجودة."
+            ],
+            "aboutEn": [
+                "The E-Learning Unit at Inaya Medical Colleges aims to provide a supportive electronic learning environment that complements traditional education, through the Learning Management System (LMS) and the effective use of modern technologies in accordance with quality standards."
+            ],
+            "goalsAr": [
+                "دعم التحول التدريجي نحو توظيف التقنية في تقديم البرامج التعليمية.",
+                "نشر ثقافة التعلم الإلكتروني والتعليم عن بُعد وفق معايير الجودة.",
+                "وضع معايير لتصميم المواد التعليمية الرقمية وإنتاجها ونشرها.",
+                "تشجيع المشروعات المتميزة وتعزيز التعاون مع الجهات ذات العلاقة.",
+                "تمكين أعضاء هيئة التدريس والطلبة من استخدام التقنيات التعليمية."
+            ],
+            "goalsEn": [
+                "Support the gradual transition toward integrating technology into the delivery of educational programs.",
+                "Promote a culture of e-learning and distance education in line with quality standards.",
+                "Establish standards for the design, production, and dissemination of digital learning materials.",
+                "Encourage distinguished projects and strengthen collaboration with relevant entities.",
+                "Empower faculty members and students to use educational technologies effectively."
+            ],
+            "tasksAr": [
+                {
+                    "text": "وضع السياسات والاستراتيجيات الخاصة بالتعليم الإلكتروني.",
+                    "icon": "i-file-text"
+                },
+                {
+                    "text": "دعم أعضاء هيئة التدريس في بناء المقررات الإلكترونية وتطويرها.",
+                    "icon": "i-book-open"
+                },
+                {
+                    "text": "تدريب أعضاء هيئة التدريس والطلبة على نظام إدارة التعلم.",
+                    "icon": "i-graduation-cap"
+                },
+                {
+                    "text": "تنظيم اللقاءات وورش العمل في مجال التعلم الإلكتروني.",
+                    "icon": "i-calendar"
+                },
+                {
+                    "text": "الإشراف على تجهيزات تقنيات التعليم ورفع طلبات الصيانة.",
+                    "icon": "i-clipboard-check"
+                },
+                {
+                    "text": "الإشراف على محتوى موقع الكليات الإلكتروني وتحديثه.",
+                    "icon": "i-portal"
+                },
+                {
+                    "text": "حصر احتياجات الكليات من تقنيات التعليم ورفعها لعميد الكليات.",
+                    "icon": "i-chart"
+                }
+            ],
+            "tasksEn": [
+                {
+                    "text": "Develop policies and strategies for e-learning."
+                },
+                {
+                    "text": "Support faculty members in building and developing electronic courses."
+                },
+                {
+                    "text": "Train faculty members and students on the Learning Management System."
+                },
+                {
+                    "text": "Organize meetings and workshops in the field of e-learning."
+                },
+                {
+                    "text": "Oversee educational technology equipment and submit maintenance requests."
+                },
+                {
+                    "text": "Oversee the content of the Colleges' website and keep it updated."
+                },
+                {
+                    "text": "Identify the Colleges' educational technology needs and submit them to the Dean."
+                }
+            ],
+            "comingSoon": false
+        },
+        "unit-strategy": {
+            "nameAr": "وحدة التخطيط الاستراتيجي",
+            "nameEn": "Strategic Planning Unit",
+            "email": "spu@inaya.edu.sa",
+            "aboutAr": [
+                "أُنشئت وحدة التخطيط الاستراتيجي ضمن إدارة التخطيط وضمان الجودة (DPQA) في كليات العناية الطبية، انسجامًا مع رؤية المملكة 2030، وتتولى إعداد الخطة الاستراتيجية للكليات ومراجعتها وتحديثها بما يتوافق مع التوجهات الوطنية."
+            ],
+            "aboutEn": [
+                "The Strategic Planning Unit was established within the Department of Planning and Quality Assurance (DPQA) at Inaya Medical Colleges, in alignment with Saudi Vision 2030. The unit is responsible for developing, reviewing, and updating the Colleges' strategic plan in line with national directions."
+            ],
+            "goalsAr": [
+                "إعداد خطة استراتيجية للكليات تنسجم مع رؤية المملكة 2030 والتوجهات الوطنية.",
+                "توجيه عمل الكليات نحو تحقيق المحاور الاستراتيجية السبعة.",
+                "ترسيخ ثقافة التخطيط والتحسين المستمر في الكليات.",
+                "دعم اتخاذ القرار المبني على المؤشرات والبيانات.",
+                "تحقيق التكامل بين الخطط التشغيلية للأقسام والخطة الاستراتيجية."
+            ],
+            "goalsEn": [
+                "Develop a strategic plan for the Colleges that is aligned with Saudi Vision 2030 and national directions.",
+                "Guide the Colleges' work toward achieving the seven strategic pillars.",
+                "Promote a culture of planning and continuous improvement across the Colleges.",
+                "Support evidence-based decision-making through indicators and data.",
+                "Ensure alignment between departmental operational plans and the strategic plan."
+            ],
+            "tasksAr": [
+                {
+                    "text": "إعداد الخطة الاستراتيجية للكليات وتحديثها دوريًا.",
+                    "icon": "i-file-text"
+                },
+                {
+                    "text": "مراجعة الخطة بما يتوافق مع التوجهات الوطنية والمستجدات.",
+                    "icon": "i-clipboard-check"
+                },
+                {
+                    "text": "تحديد المبادرات ومؤشرات الأداء الرئيسية (KPIs) المرتبطة بالمحاور الاستراتيجية.",
+                    "icon": "i-chart"
+                },
+                {
+                    "text": "متابعة تنفيذ الخطة وقياس مستوى الإنجاز.",
+                    "icon": "i-check"
+                },
+                {
+                    "text": "إعداد تقارير دورية عن الأداء ورفعها للإدارة العليا.",
+                    "icon": "i-book-open"
+                },
+                {
+                    "text": "التنسيق مع الأقسام والوحدات الأكاديمية والإدارية لضمان مواءمة خططها التشغيلية مع الخطة الاستراتيجية.",
+                    "icon": "i-handshake"
+                }
+            ],
+            "tasksEn": [
+                {
+                    "text": "Develop the Colleges' strategic plan and update it periodically."
+                },
+                {
+                    "text": "Review the plan to ensure alignment with national directions and emerging developments."
+                },
+                {
+                    "text": "Define initiatives and key performance indicators (KPIs) linked to the strategic pillars."
+                },
+                {
+                    "text": "Monitor the implementation of the plan and measure the level of achievement."
+                },
+                {
+                    "text": "Prepare periodic performance reports and submit them to senior management."
+                },
+                {
+                    "text": "Coordinate with academic and administrative departments and units to ensure their operational plans are aligned with the strategic plan."
+                }
+            ],
+            "comingSoon": false
+        },
+        "unit-audit": {
+            "nameAr": "وحدة التدقيق الداخلي",
+            "nameEn": "Internal Auditing Unit",
+            "email": "au@inaya.edu.sa",
+            "aboutAr": [
+                "تتولى وحدة التدقيق الداخلي في كليات العناية الطبية تنسيق أنشطة التدقيق ومراجعة العمليات الأكاديمية والإدارية والمالية والتشغيلية، ودعم الالتزام بالسياسات واللوائح، ومتابعة الإجراءات التصحيحية، وإعداد التقارير والتوصيات التي تعزز الأداء المؤسسي."
+            ],
+            "aboutEn": [
+                "The Internal Auditing Unit at Inaya Medical Colleges coordinates internal audit activities and reviews academic, administrative, financial, and operational processes. It supports compliance with institutional policies and regulations, follows up on corrective actions, and prepares reports and recommendations that strengthen institutional performance."
+            ],
+            "goalsAr": [
+                "تخطيط أنشطة التدقيق الداخلي وتنفيذها بصورة منهجية.",
+                "التحقق من التزام العمليات الأكاديمية والإدارية والمالية والتشغيلية بالسياسات واللوائح.",
+                "دعم التنفيذ في الوقت المناسب للإجراءات التصحيحية والتحسينية.",
+                "إعداد تقارير وتوصيات واضحة تدعم التحسين المؤسسي.",
+                "تعزيز الضوابط الداخلية وإدارة المخاطر ونشر الوعي بمتطلبات الالتزام.",
+                "الإسهام في أنشطة ضمان الجودة والاعتماد."
+            ],
+            "goalsEn": [
+                "Plan and carry out internal audit activities in a systematic manner.",
+                "Verify that academic, administrative, financial, and operational processes comply with institutional policies and regulations.",
+                "Support the timely implementation of corrective and improvement actions.",
+                "Prepare clear reports and recommendations that support institutional improvement.",
+                "Strengthen internal controls and risk management, and raise awareness of compliance requirements.",
+                "Contribute to quality assurance and accreditation activities."
+            ],
+            "tasksAr": [
+                {
+                    "text": "إعداد الخطة السنوية للتدقيق الداخلي وتنفيذها.",
+                    "icon": "i-calendar"
+                },
+                {
+                    "text": "إجراء عمليات التدقيق والمراجعة للعمليات الأكاديمية والإدارية والمالية والتشغيلية.",
+                    "icon": "i-clipboard-check"
+                },
+                {
+                    "text": "متابعة تنفيذ الإجراءات التصحيحية والتحسينية.",
+                    "icon": "i-check"
+                },
+                {
+                    "text": "إعداد تقارير التدقيق وملخصات الالتزام والتوصيات.",
+                    "icon": "i-file-text"
+                },
+                {
+                    "text": "الاحتفاظ بسجلات التدقيق وحفظ سرية المعلومات المؤسسية.",
+                    "icon": "i-shield-check"
+                },
+                {
+                    "text": "التنسيق مع الأقسام واللجان، ودعم أنشطة الجودة والاعتماد.",
+                    "icon": "i-handshake"
+                },
+                {
+                    "text": "تنفيذ أنشطة التوعية بالضوابط الداخلية ومتطلبات الالتزام.",
+                    "icon": "i-users"
+                }
+            ],
+            "tasksEn": [
+                {
+                    "text": "Develop and implement the annual internal audit plan."
+                },
+                {
+                    "text": "Conduct audits and reviews of academic, administrative, financial, and operational processes."
+                },
+                {
+                    "text": "Monitor the implementation of corrective and improvement actions."
+                },
+                {
+                    "text": "Prepare audit reports, compliance summaries, and recommendations."
+                },
+                {
+                    "text": "Maintain audit records and safeguard the confidentiality of institutional information."
+                },
+                {
+                    "text": "Coordinate with departments and committees, and support quality and accreditation activities."
+                },
+                {
+                    "text": "Conduct awareness activities on internal controls and compliance requirements."
+                }
+            ],
+            "comingSoon": false
+        },
+        "unit-teaching": {
+            "nameAr": "وحدة التعليم والتعلم",
+            "nameEn": "Teaching & Learning Unit",
+            "email": null,
+            "aboutAr": [],
+            "aboutEn": [],
+            "goalsAr": [],
+            "goalsEn": [],
+            "tasksAr": [],
+            "tasksEn": [],
+            "comingSoon": true
+        },
+        "unit-awareness": {
+            "nameAr": "وحدة التوعية الفكرية",
+            "nameEn": "Intellectual Awareness Unit",
+            "email": "iau@inaya.edu.sa",
+            "aboutAr": [
+                "تُعنى وحدة التوعية الفكرية بكليات العناية الطبية بتعزيز قيم الوسطية والاعتدال، وتحصين المجتمع التعليمي فكرياً وفق الثوابت الإسلامية والوطنية. وقد تأسست الوحدة بموجب القرار الوزاري رقم (27133) وتاريخ 24/4/1437هـ، المبني على الأمر السامي رقم (27526) وتاريخ 21/6/1436هـ، واعتُمدت قواعدها المنظمة ونموذج عملها بالقرار الوزاري رقم (78549) وتاريخ 27/7/1442هـ، لترتبط تنظيمياً بسعادة المشرف العام على الكليات."
+            ],
+            "aboutEn": [
+                "The Intellectual Awareness Unit at Inaya Medical Colleges is dedicated to promoting the values of moderation and balance, and intellectually safeguarding the educational community in accordance with Islamic and national constants. The unit was established pursuant to Ministerial Resolution No. (27133) dated 24/04/1437 AH, based on Royal Order No. (27526) dated 21/06/1436 AH. Its regulatory rules and operational model were approved under Ministerial Resolution No. (78549) dated 27/07/1442 AH, reporting directly to the General Supervisor of the Colleges."
+            ],
+            "goalsAr": [
+                "تعزيز الولاء للدين ثم لولاة الأمر وتعزيز الانتماء للوطن وقيمه، وتحصين منسوبي الكليات من المهددات الفكرية عبر برامج وقائية.",
+                "بناء شخصية متزنة قادرة على التعايش الإيجابي مع التمسك بالقيم الإسلامية المعتدلة.",
+                "ترسيخ منهج الوسطية والاعتدال، وتهيئة الطلاب للتصدي للأفكار المتطرفة والسلوكيات المنحرفة.",
+                "إبراز مكانة المملكة وإنجازاتها المحلية والدولية، وتفعيل المناسبات الوطنية والعالمية لتعزيز الوعي الفكري."
+            ],
+            "goalsEn": [
+                "Strengthen loyalty to God, then to leadership, reinforce national belonging and values, and safeguard college affiliates against intellectual threats through preventive programs.",
+                "Foster a balanced personality capable of positive coexistence while adhering to moderate Islamic values.",
+                "Promote intellectual moderation and prepare students to confront extremist ideologies and deviant behaviors.",
+                "Highlight the Kingdom’s stature and achievements, and leverage national and international occasions to enhance intellectual awareness."
+            ],
+            "tasksAr": [],
+            "tasksEn": [],
+            "dutiesPending": true,
+            "comingSoon": false
+        }
+    }
+}

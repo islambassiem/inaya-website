@@ -1,0 +1,173 @@
+{
+    "variants": {
+        "program": {
+            "heading": "خطواتك التالية",
+            "cards": [
+                "@parent",
+                "admission",
+                "payment",
+                "academic-calendar"
+            ],
+            "alternates": [
+                "study-plans",
+                "contact"
+            ],
+            "headingEn": "Your Next Steps"
+        },
+        "first-year": {
+            "heading": "خطواتك التالية",
+            "cards": [
+                "college-ams",
+                "college-his",
+                "college-nursing",
+                "admission"
+            ],
+            "alternates": [
+                "payment"
+            ],
+            "headingEn": "Your Next Steps"
+        },
+        "college": {
+            "heading": "خطواتك التالية",
+            "cards": [
+                "admission",
+                "payment",
+                "study-plans",
+                "clinical-training"
+            ],
+            "alternates": [
+                "academic-calendar"
+            ],
+            "headingEn": "Your Next Steps"
+        },
+        "programs-hub": {
+            "heading": "خطواتك التالية",
+            "cards": [
+                "admission",
+                "payment",
+                "study-plans",
+                "academic-calendar"
+            ],
+            "alternates": [
+                "contact"
+            ],
+            "headingEn": "Your Next Steps"
+        },
+        "graduate-hub": {
+            "heading": "خطواتك التالية",
+            "cards": [
+                {
+                    "id": "payment",
+                    "fragment": "fees"
+                },
+                "study-plans",
+                "academic-calendar",
+                "contact"
+            ],
+            "alternates": [
+                "admission"
+            ],
+            "headingEn": "Your Next Steps"
+        },
+        "msc": {
+            "heading": "خطواتك التالية",
+            "cards": [
+                {
+                    "id": "graduate",
+                    "fragment": "admission-requirements",
+                    "label": "متطلبات القبول",
+                    "labelEn": "Admission Requirements"
+                },
+                {
+                    "id": "payment",
+                    "fragment": "fees"
+                },
+                "academic-calendar",
+                "contact"
+            ],
+            "alternates": [
+                "study-plans"
+            ],
+            "headingEn": "Your Next Steps"
+        },
+        "about": {
+            "heading": "استكشف كلياتنا",
+            "cards": [
+                "college-ams",
+                "college-his",
+                "college-nursing",
+                "graduate"
+            ],
+            "alternates": [
+                "programs",
+                "admission"
+            ],
+            "headingEn": "Explore Our Colleges"
+        },
+        "about-page": {
+            "heading": "اكتشف المزيد",
+            "cards": [
+                "accreditations",
+                "leadership"
+            ],
+            "alternates": [],
+            "min": 2,
+            "headingEn": "Discover More"
+        },
+        "academic-hub": {
+            "heading": "روابط ذات صلة",
+            "cards": [
+                "study-plans",
+                "units",
+                "contact"
+            ],
+            "alternates": [
+                "programs"
+            ],
+            "headingEn": "Related Links"
+        },
+        "academic": {
+            "heading": "خدمات ذات صلة",
+            "cards": [
+                "@siblings",
+                "study-plans"
+            ],
+            "alternates": [
+                "contact"
+            ],
+            "headingEn": "Related Services"
+        },
+        "units-hub": {
+            "heading": "اكتشف المزيد",
+            "cards": [
+                "about",
+                "programs",
+                "academic-affairs",
+                "contact"
+            ],
+            "alternates": [],
+            "headingEn": "Discover More"
+        },
+        "unit": {
+            "heading": "وحدات أخرى",
+            "cards": [
+                "@siblings",
+                "contact"
+            ],
+            "alternates": [],
+            "headingEn": "Other Units"
+        },
+        "study-plans": {
+            "heading": "اكتشف المزيد",
+            "cards": [
+                "programs",
+                "admission",
+                "academic-calendar"
+            ],
+            "alternates": [
+                "contact"
+            ],
+            "headingEn": "Discover More"
+        }
+    }
+}

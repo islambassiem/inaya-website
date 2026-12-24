@@ -1,0 +1,494 @@
+<!-- @layout -->
+
+
+<!-- prettier-ignore -->
+<main id="main-content" tabindex="-1">
+    <section class="hero" id="top">
+        <div class="hero-media">
+            <picture>
+                <source
+                    type="image/avif"
+                    media="(max-width: 767px)"
+                    srcset="/assets/images/home/hero-poster-m-832.avif 832w"
+                    sizes="100vw"
+                />
+                <source
+                    type="image/webp"
+                    media="(max-width: 767px)"
+                    srcset="/assets/images/home/hero-poster-m-832.webp 832w"
+                    sizes="100vw"
+                />
+                <source
+                    type="image/avif"
+                    srcset="
+                        /assets/images/home/hero-poster-1280.avif 1280w,
+                        /assets/images/home/hero-poster-1920.avif 1920w
+                    "
+                    sizes="100vw"
+                />
+                <source
+                    type="image/webp"
+                    srcset="/assets/images/home/hero-poster-1280.webp 1280w"
+                    sizes="100vw"
+                />
+                <img
+                    id="heroImg"
+                    src="/assets/images/home/hero-poster-1280.jpg"
+                    width="1280"
+                    height="620"
+                    alt="طبيب بمعطف أبيض وسمّاعة طبية يقف تحت ضوء مسلّط في غرفة سريرية"
+                    fetchpriority="high"
+                />
+            </picture>
+            <video
+                class="hero-video"
+                muted
+                loop
+                playsinline
+                preload="none"
+                aria-hidden="true"
+                tabindex="-1"
+                disablepictureinpicture
+            >
+                <source
+                    media="(max-width: 767px)"
+                    src="/assets/video/hero-832.av1.mp4"
+                    type='video/mp4; codecs="av01.0.05M.08"'
+                />
+                <source
+                    media="(max-width: 767px)"
+                    src="/assets/video/hero-832.vp9.webm"
+                    type='video/webm; codecs="vp9"'
+                />
+                <source
+                    media="(max-width: 767px)"
+                    src="/assets/video/hero-832.h264.mp4"
+                    type='video/mp4; codecs="avc1.640028"'
+                />
+                <source src="/assets/video/hero-1920.av1.mp4" type='video/mp4; codecs="av01.0.08M.08"' />
+                <source src="/assets/video/hero-1920.vp9.webm" type='video/webm; codecs="vp9"' />
+                <source src="/assets/video/hero-1920.h264.mp4" type='video/mp4; codecs="avc1.640028"' />
+            </video>
+        </div>
+
+        <div class="hero-inner">
+            <h1 data-hero>
+                <span class="hw">نصنع</span> <span class="hw">مستقبل</span>
+                <span class="hw hw-blue">الرعاية</span> <span class="hw hw-blue">الصحية</span>
+            </h1>
+            <div class="hero-cta" data-hero>
+                <a href="#programs" class="btn btn-primary"
+                    >استكشف البرامج
+                    <svg
+                        class="arrow"
+                        width="16"
+                        height="12"
+                        viewBox="0 0 16 12"
+                        fill="none"
+                        aria-hidden="true"
+                    >
+                        <use href="#i-arrow" />
+                    </svg>
+                </a>
+                <a
+                    href="https://medgate.inaya.edu.sa/imc/ui/home.faces"
+                    class="btn btn-white"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    ><svg
+                        class="btn-ico"
+                        width="18"
+                        height="18"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        aria-hidden="true"
+                    >
+                        <use href="#i-file-text" /></svg
+                    >قدّم طلبك<span class="sr-only"> (موقع خارجي)</span></a
+                >
+                <a href="/academic-affairs/tuition/" class="btn btn-ghost"
+                    ><svg
+                        class="btn-ico"
+                        width="18"
+                        height="18"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        aria-hidden="true"
+                    >
+                        <use href="#i-wallet" /></svg
+                    >الرسوم الدراسية</a
+                >
+            </div>
+        </div>
+    </section>
+
+    <section class="about section" id="about" aria-labelledby="about-h">
+        <div class="wrap about-grid">
+            <div class="about-copy">
+                <span class="pill reveal">عن كليات العناية</span>
+                <h2 class="reveal in" id="about-h">تعليمٌ طبيّ يبني الكفاءات ويصنع الأثر</h2>
+                <p class="lead reveal">
+                    مؤسسة تعليمية أهلية متخصصة في العلوم الطبية التطبيقية، منذ تأسيسها في الرياض عام 2011م،
+                    تلتزم كليات العناية الطبية بإعداد كوادر صحية مؤهلة تسهم في الارتقاء بالقطاع الصحي وتعزيز
+                    التنمية في المملكة.
+                </p>
+                <a href="/about/#who-we-are" class="btn btn-outline reveal"
+                    >اعرف المزيد
+                    <svg
+                        class="arrow"
+                        width="15"
+                        height="11"
+                        viewBox="0 0 16 12"
+                        fill="none"
+                        aria-hidden="true"
+                    >
+                        <use href="#i-arrow" />
+                    </svg>
+                </a>
+            </div>
+            <div class="about-visual">
+                <figure class="frame">
+                    <picture>
+                        <source
+                            type="image/avif"
+                            srcset="
+                                /assets/images/photos/research-lab-640.avif   640w,
+                                /assets/images/photos/research-lab-960.avif   960w,
+                                /assets/images/photos/research-lab-1280.avif 1280w
+                            "
+                            sizes="(max-width: 1080px) 92vw, 42vw"
+                        />
+                        <source
+                            type="image/webp"
+                            srcset="
+                                /assets/images/photos/research-lab-640.webp   640w,
+                                /assets/images/photos/research-lab-960.webp   960w,
+                                /assets/images/photos/research-lab-1280.webp 1280w
+                            "
+                            sizes="(max-width: 1080px) 92vw, 42vw"
+                        />
+                        <img
+                            src="/assets/images/photos/research-lab-1280.jpg"
+                            width="1280"
+                            height="720"
+                            alt="طالب يستخدم جهاز الطرد المركزي في مختبر الأبحاث"
+                            loading="lazy"
+                            decoding="async"
+                        />
+                    </picture>
+                    <figcaption class="sr-only">
+                        التعليم العملي التطبيقي في مختبرات كليات العناية الطبية
+                    </figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <section class="research section" id="research" aria-labelledby="research-h">
+        <!-- @include partials/edge.html -->
+        <div class="wrap">
+            <div class="research-split">
+                <div class="research-copy">
+                    <h2 class="pill reveal" id="research-h">البحث والابتكار</h2>
+                    <h3 class="reveal">جهاز المجهر الإلكتروني</h3>
+                    <p class="reveal">
+                        يُعد جهاز المجهر الإلكتروني من الأجهزة العلمية المتقدمة المستخدمة في فحص وتصوير العينات
+                        الدقيقة بتكبير عالٍ ودقة فائقة، مما يتيح دراسة التفاصيل والتركيبات الدقيقة للخلايا
+                        والأنسجة والمواد المختلفة التي يصعب رؤيتها باستخدام المجاهر الضوئية التقليدية. ويسهم
+                        الجهاز في دعم العملية التعليمية والبحث العلمي، وتعزيز التطبيقات العملية في المجالات
+                        الطبية والحيوية
+                    </p>
+                </div>
+                <figure class="frame research-visual reveal">
+                    <picture>
+                        <source
+                            type="image/avif"
+                            srcset="
+                                /assets/images/photos/research-microscope-640.avif   640w,
+                                /assets/images/photos/research-microscope-960.avif   960w,
+                                /assets/images/photos/research-microscope-1280.avif 1280w
+                            "
+                            sizes="(max-width: 1080px) 92vw, 46vw"
+                        />
+                        <source
+                            type="image/webp"
+                            srcset="
+                                /assets/images/photos/research-microscope-640.webp   640w,
+                                /assets/images/photos/research-microscope-960.webp   960w,
+                                /assets/images/photos/research-microscope-1280.webp 1280w
+                            "
+                            sizes="(max-width: 1080px) 92vw, 46vw"
+                        />
+                        <img
+                            src="/assets/images/photos/research-microscope-1280.jpg"
+                            width="1280"
+                            height="720"
+                            alt="مختص يشغّل جهاز المجهر الإلكتروني في مختبر الكليات بحضور عدد من الزوار"
+                            loading="lazy"
+                            decoding="async"
+                        />
+                    </picture>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <section class="programs section" id="programs" aria-labelledby="prog-h">
+        <div class="wrap">
+            <div class="sec-head reveal">
+                <div class="t">
+                    <span class="eyebrow">البرامج الأكاديمية</span>
+                    <h2 id="prog-h">مسارات تعليمية تفتح آفاق التخصص الصحي</h2>
+                </div>
+            </div>
+            <ul class="prog-cards" data-stagger>
+                <li>
+                    <a href="/programs/common-first-year/" class="prog-card prog-card-sea">
+                        <div class="pc-panel" aria-hidden="true">
+                            <svg class="pc-icon" viewBox="0 0 24 24" fill="none"><use href="#i-flask" /></svg>
+                            <svg class="leaves" viewBox="0 0 600 140" preserveAspectRatio="none">
+                                <path
+                                    class="lf1"
+                                    d="M0 36C200 36 262 46 300 72C338 46 400 36 600 36V48C400 48 338 58 300 84C262 58 200 48 0 48Z"
+                                />
+                                <path
+                                    class="lf2"
+                                    d="M0 70C200 70 262 80 300 106C338 80 400 70 600 70V84C400 84 338 94 300 120C262 94 200 84 0 84Z"
+                                />
+                                <path
+                                    class="lf3"
+                                    d="M0 104C200 104 262 114 300 140C338 114 400 104 600 104V141H0Z"
+                                />
+                            </svg>
+                        </div>
+                        <div class="pc-body">
+                            <h3>السنة الأولى المشتركة والعلوم الطبية الأساسية</h3>
+                            <span class="more"
+                                >اعرف المزيد
+                                <span class="go"
+                                    ><svg viewBox="0 0 16 12" fill="none" aria-hidden="true">
+                                        <use href="#i-arrow" /></svg
+                                ></span>
+                            </span>
+                        </div>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="/programs/" class="prog-card prog-card-sky">
+                        <div class="pc-panel" aria-hidden="true">
+                            <svg class="pc-icon" viewBox="0 0 24 24" fill="none">
+                                <use href="#i-book-open" />
+                            </svg>
+                            <svg class="leaves" viewBox="0 0 600 140" preserveAspectRatio="none">
+                                <path
+                                    class="lf1"
+                                    d="M0 36C200 36 262 46 300 72C338 46 400 36 600 36V48C400 48 338 58 300 84C262 58 200 48 0 48Z"
+                                />
+                                <path
+                                    class="lf2"
+                                    d="M0 70C200 70 262 80 300 106C338 80 400 70 600 70V84C400 84 338 94 300 120C262 94 200 84 0 84Z"
+                                />
+                                <path
+                                    class="lf3"
+                                    d="M0 104C200 104 262 114 300 140C338 114 400 104 600 104V141H0Z"
+                                />
+                            </svg>
+                        </div>
+                        <div class="pc-body">
+                            <h3>برامج البكالوريوس</h3>
+                            <span class="more"
+                                >استكشف البرامج
+                                <span class="go"
+                                    ><svg viewBox="0 0 16 12" fill="none" aria-hidden="true">
+                                        <use href="#i-arrow" /></svg
+                                ></span>
+                            </span>
+                        </div>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="/programs/graduate-programs/" class="prog-card prog-card-dark">
+                        <div class="pc-panel" aria-hidden="true">
+                            <svg class="pc-icon" viewBox="0 0 24 24" fill="none">
+                                <use href="#i-graduation-cap" />
+                            </svg>
+                            <svg class="leaves" viewBox="0 0 600 140" preserveAspectRatio="none">
+                                <path
+                                    class="lf1"
+                                    d="M0 36C200 36 262 46 300 72C338 46 400 36 600 36V48C400 48 338 58 300 84C262 58 200 48 0 48Z"
+                                />
+                                <path
+                                    class="lf2"
+                                    d="M0 70C200 70 262 80 300 106C338 80 400 70 600 70V84C400 84 338 94 300 120C262 94 200 84 0 84Z"
+                                />
+                                <path
+                                    class="lf3"
+                                    d="M0 104C200 104 262 114 300 140C338 114 400 104 600 104V141H0Z"
+                                />
+                            </svg>
+                        </div>
+                        <div class="pc-body">
+                            <h3>الدراسات العليا</h3>
+                            <span class="more"
+                                >استكشف البرامج
+                                <span class="go"
+                                    ><svg viewBox="0 0 16 12" fill="none" aria-hidden="true">
+                                        <use href="#i-arrow" /></svg
+                                ></span>
+                            </span>
+                        </div>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="practical section" id="practical" aria-labelledby="prac-h">
+        <!-- @include partials/edge.html -->
+        <div class="wrap practical-grid">
+            <div class="practical-visual">
+                <figure class="shield" id="shield">
+                    <div class="lens">
+                        <picture>
+                            <source
+                                type="image/avif"
+                                srcset="
+                                    /assets/images/photos/respiratory-simulation-640.avif   640w,
+                                    /assets/images/photos/respiratory-simulation-960.avif   960w,
+                                    /assets/images/photos/respiratory-simulation-1280.avif 1280w
+                                "
+                                sizes="(max-width: 1080px) 150vw, 1000px"
+                            />
+                            <source
+                                type="image/webp"
+                                srcset="
+                                    /assets/images/photos/respiratory-simulation-640.webp   640w,
+                                    /assets/images/photos/respiratory-simulation-960.webp   960w,
+                                    /assets/images/photos/respiratory-simulation-1280.webp 1280w
+                                "
+                                sizes="(max-width: 1080px) 150vw, 1000px"
+                            />
+                            <img
+                                src="/assets/images/photos/respiratory-simulation-1280.jpg"
+                                width="1280"
+                                height="720"
+                                alt="طالب العلاج التنفسي يتدرّب على أجهزة التنفس والموجات فوق الصوتية في مختبر المحاكاة"
+                                loading="lazy"
+                                decoding="async"
+                            />
+                        </picture>
+                    </div>
+                    <svg class="shield-line" viewBox="0 0 1 1" preserveAspectRatio="none" aria-hidden="true">
+                        <path
+                            id="shieldLine"
+                            d="M0.5055 0L0.4942 0C0.2782 0 0.1104 0.0421 0 0.0769L0 0.3927C0 0.5366 0.0461 0.6791 0.1399 0.796C0.2178 0.8924 0.3365 0.9372 0.5055 1C0.5055 1 0.7826 0.8924 0.8606 0.796C0.9543 0.6791 1 0.5366 1 0.3927L1 0.0769C0.8905 0.0423 0.7155 0.0015 0.5055 0"
+                        />
+                    </svg>
+                    <figcaption class="sr-only">التدريب العملي في مختبرات كليات العناية الطبية</figcaption>
+                </figure>
+            </div>
+            <div class="practical-copy">
+                <span class="eyebrow reveal">التعليم التطبيقي</span>
+                <h2 class="reveal" id="prac-h">تعليم تطبيقي يصنع الخبرة</h2>
+                <p class="lead-p reveal">
+                    نُولي التدريب العملي مكانة محورية في التجربة التعليمية، حيث يتحوّل ما يتعلّمه الطالب نظريًا
+                    إلى مهارة تطبيقية داخل بيئة تحاكي واقع الممارسة الصحية.
+                </p>
+                <div class="feat-list" data-stagger>
+                    <div class="feat">
+                        <span class="fi"
+                            ><svg viewBox="0 0 24 24" fill="none">
+                                <path
+                                    d="M9 3v6l-5 8a2 2 0 0 0 2 3h12a2 2 0 0 0 2-3l-5-8V3M8 3h8"
+                                    stroke="currentColor"
+                                    stroke-width="1.7"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                /></svg
+                        ></span>
+                        <div>
+                            <b>مختبرات حديثة</b
+                            ><span>بيئة معملية مجهّزة تدعم التعلّم الدقيق والتجربة الآمنة.</span>
+                        </div>
+                    </div>
+                    <div class="feat">
+                        <span class="fi"
+                            ><svg viewBox="0 0 24 24" fill="none">
+                                <path
+                                    d="M12 3 3 8l9 5 9-5-9-5ZM3 8v8m18-8v6c0 2-4 4-9 4s-9-2-9-4"
+                                    stroke="currentColor"
+                                    stroke-width="1.7"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                /></svg
+                        ></span>
+                        <div>
+                            <b>ربط المعرفة بالممارسة</b
+                            ><span>جسرٌ متّصل بين المحتوى الأكاديمي والتطبيق الميداني.</span>
+                        </div>
+                    </div>
+                    <div class="feat">
+                        <span class="fi"
+                            ><svg viewBox="0 0 24 24" fill="none">
+                                <path
+                                    d="M12 2a7 7 0 0 0-4 12.7V17a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-2.3A7 7 0 0 0 12 2ZM9 21h6"
+                                    stroke="currentColor"
+                                    stroke-width="1.7"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                /></svg
+                        ></span>
+                        <div>
+                            <b>مهارات تصنع الجاهزية</b><span>إعداد الطالب لسوق العمل الصحي بثقة وكفاءة.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="why section" id="why" aria-labelledby="why-h">
+        <div class="wrap why-grid">
+            <div class="why-head reveal">
+                <h2 class="why-title" id="why-h">لماذا كليات العناية؟</h2>
+                <p>أربع ركائز تشكّل أساس رحلة الطالب من المعرفة إلى الكفاءة، ومن التعلّم إلى الأثر.</p>
+            </div>
+            <div class="why-cards" data-stagger>
+                <div class="wcard">
+                    <!-- @art-photo why-1 -->
+                    <h3>تعليم متخصّص</h3>
+                </div>
+                <div class="wcard">
+                    <!-- @art-photo why-2 -->
+                    <h3>تجربة تعليمية تطبيقية</h3>
+                </div>
+                <div class="wcard">
+                    <!-- @art-photo why-3 -->
+                    <h3>بيئة أكاديمية حديثة</h3>
+                </div>
+                <div class="wcard">
+                    <!-- @art-photo why-4 -->
+                    <h3>تأهيل للقطاع الصحي</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="announce section" id="announce" aria-labelledby="ann-h">
+        <!-- @include partials/edge.html -->
+        <div class="wrap">
+            <div class="sec-head reveal">
+                <div class="t">
+                    <span class="eyebrow">المركز الإعلامي</span>
+                    <h2 class="reveal" id="ann-h">آخر الأخبار</h2>
+                </div>
+                <p>تابعوا آخر أخبار كليات العناية والرسائل الإعلامية والحدث المستمر.</p>
+            </div>
+            <!-- @news-home -->
+        </div>
+    </section>
+
+    <!-- @include partials/chrome/final-cta.html -->
+</main>

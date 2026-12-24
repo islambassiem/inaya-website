@@ -1,0 +1,77 @@
+
+[data-tpl="inner"]
+    :is(
+        .obj,
+        .tile,
+        .link-card,
+        .step-card,
+        .step,
+        .stat-list > li,
+        .file,
+        .contact,
+        .bank,
+        .leader-card,
+        .quick-link,
+        .gallery figure
+    ) {
+    transition:
+        background-color 0.3s var(--ease),
+        border-color 0.3s var(--ease),
+        box-shadow 0.3s var(--ease),
+        translate 0.3s var(--ease);
+}
+
+[data-tpl="inner"]
+    :is(
+        .obj,
+        .tile,
+        .link-card:not(.is-current),
+        .step-card,
+        .step,
+        .stat-list > li,
+        .file,
+        .contact,
+        .bank,
+        .leader-card,
+        .quick-link,
+        .gallery figure
+    ):focus-within {
+    background-color: var(--card-hover-bg);
+    border-color: var(--line-card-hover);
+    box-shadow: var(--shadow-card-lift);
+}
+
+@media (hover: hover) {
+    [data-tpl="inner"]
+        :is(
+            .obj,
+            .tile,
+            .link-card:not(.is-current),
+            .step-card,
+            .step,
+            .stat-list > li,
+            .file,
+            .contact,
+            .bank,
+            .leader-card,
+            .quick-link,
+            .gallery figure
+        ):hover {
+        background-color: var(--card-hover-bg);
+        border-color: var(--line-card-hover);
+        box-shadow: var(--shadow-card-lift);
+    }
+
+    [data-tpl="inner"] .obj:hover::before {
+        background-color: var(--sky);
+    }
+}
+
+@media (width <= 520px) {
+    [data-tpl="inner"] .steps > .step:hover,
+    [data-tpl="inner"] .steps > .step:focus-within {
+        background-color: transparent;
+        border-color: transparent;
+        box-shadow: none;
+    }
+}

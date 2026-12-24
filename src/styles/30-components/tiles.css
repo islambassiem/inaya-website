@@ -1,0 +1,104 @@
+
+
+.tile {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+    padding: var(--space-4) var(--space-5);
+    background: var(--white);
+    border: 1px solid var(--line-soft);
+    border-radius: var(--radius-md);
+    color: var(--ink);
+}
+
+[data-tpl="inner"] .band-white .tile {
+    background: var(--paper);
+}
+
+[data-tpl="inner"] .band-paper .tile {
+    background: var(--white);
+}
+
+.tile-ico {
+    flex: none;
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    border-radius: var(--radius-md);
+    background: color-mix(in srgb, var(--light-4) 22%, transparent);
+    color: var(--sky);
+}
+
+.tile-ico svg {
+    width: 22px;
+    height: 22px;
+}
+
+.tile b {
+    font-family: var(--ff-display);
+    font-weight: 700;
+    font-size: 1rem;
+    line-height: 1.5;
+    color: var(--sea);
+}
+
+.tile .go {
+    flex: none;
+    margin-inline-start: auto;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border-radius: var(--radius-pill);
+    background: var(--paper-2);
+    color: var(--sky);
+    transition:
+        background-color 0.3s var(--ease),
+        color 0.3s var(--ease),
+        transform 0.3s var(--ease);
+}
+
+.tile .go svg {
+    width: 12px;
+    height: 12px;
+}
+
+.tile-grid > li:has(> a.tile) {
+    display: flex;
+}
+
+.tile-grid > li > a.tile {
+    flex: 1;
+    min-inline-size: 0;
+    text-decoration: none;
+}
+
+@media (hover: hover) {
+    a.tile:hover .go {
+        background: var(--sky);
+        color: var(--white);
+        transform: translateX(-4px);
+    }
+}
+
+.tile-grid-text .tile b {
+    font-size: 0.98rem;
+}
+
+[data-tpl="inner"] .desc-card + .tile-grid {
+    margin-block-start: var(--space-6);
+}
+
+@media (width < 420px) {
+    .tile {
+        gap: var(--space-3);
+        padding: var(--space-3) var(--space-4);
+    }
+
+    .tile-ico {
+        width: 40px;
+        height: 40px;
+    }
+}

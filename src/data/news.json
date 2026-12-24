@@ -1,0 +1,1150 @@
+{
+    "displayOrder": [
+        "01-minister-visit",
+        "02-visit-photos-1",
+        "03-visit-photos-2",
+        "04-raaya-medical",
+        "05-national-day-96",
+        "06-fine-arts-society",
+        "07-ensan",
+        "08-graduation",
+        "09-trustees-meeting",
+        "10-hajj-lecture",
+        "11-uk-universities",
+        "12-midtown-hospital",
+        "13-health-specialties",
+        "14-mental-health-forum",
+        "15-military-medicine",
+        "16-moh-agreement",
+        "17-biopac",
+        "18-mandoura-visit",
+        "19-accreditation",
+        "20-edgy-global"
+    ],
+    "sections": [
+        {
+            "id": "priority",
+            "label": null
+        },
+        {
+            "id": "2026",
+            "label": {
+                "ar": "أخبار 2026",
+                "en": "News 2026"
+            }
+        },
+        {
+            "id": "2025",
+            "label": {
+                "ar": "أخبار 2025",
+                "en": "News 2025"
+            }
+        }
+    ],
+    "items": [
+        {
+            "id": "01-minister-visit",
+            "order": 1,
+            "section": "priority",
+            "date": "2025-04-27",
+            "dateLabel": {
+                "ar": "27 أبريل 2025",
+                "en": "27 April 2025"
+            },
+            "title": {
+                "ar": "معالي وزير التعليم يزور كليات العناية الطبية ويشيد بمنجزاتها الأكاديمية والبحثية",
+                "en": "Minister of Education Visits Inaya Colleges and Praises Its Academic and Research Achievements"
+            },
+            "body": {
+                "ar": "معالي وزير التعليم يزور #كليات_العناية_الطبية ويشيد بمنجزاتها الأكاديمية والبحثية.",
+                "en": "His Excellency the Minister of Education visited Inaya Colleges and praised its academic and research achievements."
+            },
+            "source": "https://x.com/Inayacolleges/status/1916407023001911358",
+            "kind": "photo",
+            "mediaCount": 1,
+            "thumb": {
+                "file": "images/03-visit-photos-2/01.jpg",
+                "width": 2048,
+                "height": 1152,
+                "alt": {
+                    "ar": "صور من زيارة وزير التعليم إلى كليات العناية الطبية — المجموعة الثانية — صورة 1",
+                    "en": "Photos from the Minister of Education's Visit — Second Set — image 1"
+                },
+                "from": "03-visit-photos-2"
+            },
+            "frames": [
+                {
+                    "file": "images/01-minister-visit/01.jpg",
+                    "width": 1280,
+                    "height": 2048,
+                    "alt": {
+                        "ar": "معالي وزير التعليم يزور كليات العناية الطبية ويشيد بمنجزاتها الأكاديمية والبحثية — صورة 1",
+                        "en": "Minister of Education Visits Inaya Colleges and Praises Its Academic and Research Achievements — image 1"
+                    }
+                }
+            ],
+            "eventId": "minister-visit"
+        },
+        {
+            "id": "02-visit-photos-1",
+            "order": 2,
+            "section": "priority",
+            "date": "2025-04-27",
+            "dateLabel": {
+                "ar": "27 أبريل 2025",
+                "en": "27 April 2025"
+            },
+            "title": {
+                "ar": "صور من زيارة وزير التعليم إلى كليات العناية الطبية",
+                "en": "Photos from the Minister of Education's Visit to Inaya Colleges"
+            },
+            "body": {
+                "ar": "صور من الزيارة.",
+                "en": "Photos from the visit."
+            },
+            "source": "https://x.com/Inayacolleges/status/1916407626134409658",
+            "kind": "photo",
+            "mediaCount": 4,
+            "thumb": {
+                "file": "images/02-visit-photos-1/01.jpg",
+                "width": 1024,
+                "height": 576,
+                "alt": {
+                    "ar": "صور من زيارة وزير التعليم إلى كليات العناية الطبية — صورة 1",
+                    "en": "Photos from the Minister of Education's Visit to Inaya Colleges — image 1"
+                }
+            },
+            "frames": [
+                {
+                    "file": "images/02-visit-photos-1/01.jpg",
+                    "width": 1024,
+                    "height": 576,
+                    "alt": {
+                        "ar": "صور من زيارة وزير التعليم إلى كليات العناية الطبية — صورة 1",
+                        "en": "Photos from the Minister of Education's Visit to Inaya Colleges — image 1"
+                    }
+                },
+                {
+                    "file": "images/02-visit-photos-1/02.jpg",
+                    "width": 1024,
+                    "height": 576,
+                    "alt": {
+                        "ar": "صور من زيارة وزير التعليم إلى كليات العناية الطبية — صورة 2",
+                        "en": "Photos from the Minister of Education's Visit to Inaya Colleges — image 2"
+                    }
+                },
+                {
+                    "file": "images/02-visit-photos-1/03.jpg",
+                    "width": 1024,
+                    "height": 576,
+                    "alt": {
+                        "ar": "صور من زيارة وزير التعليم إلى كليات العناية الطبية — صورة 3",
+                        "en": "Photos from the Minister of Education's Visit to Inaya Colleges — image 3"
+                    }
+                },
+                {
+                    "file": "images/02-visit-photos-1/04.jpg",
+                    "width": 1024,
+                    "height": 576,
+                    "alt": {
+                        "ar": "صور من زيارة وزير التعليم إلى كليات العناية الطبية — صورة 4",
+                        "en": "Photos from the Minister of Education's Visit to Inaya Colleges — image 4"
+                    }
+                }
+            ],
+            "eventId": "minister-visit"
+        },
+        {
+            "id": "03-visit-photos-2",
+            "order": 3,
+            "section": "priority",
+            "date": "2025-04-27",
+            "dateLabel": {
+                "ar": "27 أبريل 2025",
+                "en": "27 April 2025"
+            },
+            "title": {
+                "ar": "صور من زيارة وزير التعليم إلى كليات العناية الطبية — المجموعة الثانية",
+                "en": "Photos from the Minister of Education's Visit — Second Set"
+            },
+            "body": {
+                "ar": "صور من الزيارة.",
+                "en": "Photos from the visit."
+            },
+            "source": "https://x.com/Inayacolleges/status/1916408084680905128",
+            "kind": "photo",
+            "mediaCount": 4,
+            "thumb": {
+                "file": "images/03-visit-photos-2/02.jpg",
+                "width": 2048,
+                "height": 1152,
+                "alt": {
+                    "ar": "صور من زيارة وزير التعليم إلى كليات العناية الطبية — المجموعة الثانية — صورة 2",
+                    "en": "Photos from the Minister of Education's Visit — Second Set — image 2"
+                }
+            },
+            "frames": [
+                {
+                    "file": "images/03-visit-photos-2/01.jpg",
+                    "width": 2048,
+                    "height": 1152,
+                    "alt": {
+                        "ar": "صور من زيارة وزير التعليم إلى كليات العناية الطبية — المجموعة الثانية — صورة 1",
+                        "en": "Photos from the Minister of Education's Visit — Second Set — image 1"
+                    }
+                },
+                {
+                    "file": "images/03-visit-photos-2/02.jpg",
+                    "width": 2048,
+                    "height": 1152,
+                    "alt": {
+                        "ar": "صور من زيارة وزير التعليم إلى كليات العناية الطبية — المجموعة الثانية — صورة 2",
+                        "en": "Photos from the Minister of Education's Visit — Second Set — image 2"
+                    }
+                },
+                {
+                    "file": "images/03-visit-photos-2/03.jpg",
+                    "width": 2048,
+                    "height": 1152,
+                    "alt": {
+                        "ar": "صور من زيارة وزير التعليم إلى كليات العناية الطبية — المجموعة الثانية — صورة 3",
+                        "en": "Photos from the Minister of Education's Visit — Second Set — image 3"
+                    }
+                },
+                {
+                    "file": "images/03-visit-photos-2/04.jpg",
+                    "width": 2048,
+                    "height": 1152,
+                    "alt": {
+                        "ar": "صور من زيارة وزير التعليم إلى كليات العناية الطبية — المجموعة الثانية — صورة 4",
+                        "en": "Photos from the Minister of Education's Visit — Second Set — image 4"
+                    }
+                }
+            ],
+            "eventId": "minister-visit"
+        },
+        {
+            "id": "04-raaya-medical",
+            "order": 4,
+            "section": "priority",
+            "date": "2026-10-29",
+            "dateLabel": {
+                "ar": "29 أكتوبر 2026",
+                "en": "29 October 2026"
+            },
+            "title": {
+                "ar": "كليات العناية الطبية توقّع اتفاقية تعاون مع رعاية الطبية",
+                "en": "Inaya Colleges Signs a Cooperation Agreement with Ra'aya Medical"
+            },
+            "body": {
+                "ar": "وقّعت كليات العناية الطبية اتفاقية تعاون مع رعاية الطبية، لتعزيز فرص تدريب الخريجين، وتنمية مهاراتهم بما يتوافق مع احتياجات سوق العمل، ويسهم في تأهيل كوادر وطنية متميزة في القطاع الصحي.",
+                "en": "Inaya Colleges signed a cooperation agreement with Ra'aya Medical to enhance graduate training opportunities and develop their skills in line with labour-market needs, contributing to the qualification of distinguished national talent in the health sector."
+            },
+            "source": "https://x.com/Inayacolleges/status/2115702661735731212",
+            "kind": "photo",
+            "mediaCount": 4,
+            "thumb": {
+                "file": "images/04-raaya-medical/01.jpg",
+                "width": 1600,
+                "height": 900,
+                "alt": {
+                    "ar": "كليات العناية الطبية توقّع اتفاقية تعاون مع رعاية الطبية — صورة 1",
+                    "en": "Inaya Colleges Signs a Cooperation Agreement with Ra'aya Medical — image 1"
+                }
+            },
+            "frames": [
+                {
+                    "file": "images/04-raaya-medical/01.jpg",
+                    "width": 1600,
+                    "height": 900,
+                    "alt": {
+                        "ar": "كليات العناية الطبية توقّع اتفاقية تعاون مع رعاية الطبية — صورة 1",
+                        "en": "Inaya Colleges Signs a Cooperation Agreement with Ra'aya Medical — image 1"
+                    }
+                },
+                {
+                    "file": "images/04-raaya-medical/02.jpg",
+                    "width": 1600,
+                    "height": 900,
+                    "alt": {
+                        "ar": "كليات العناية الطبية توقّع اتفاقية تعاون مع رعاية الطبية — صورة 2",
+                        "en": "Inaya Colleges Signs a Cooperation Agreement with Ra'aya Medical — image 2"
+                    }
+                },
+                {
+                    "file": "images/04-raaya-medical/03.jpg",
+                    "width": 1600,
+                    "height": 900,
+                    "alt": {
+                        "ar": "كليات العناية الطبية توقّع اتفاقية تعاون مع رعاية الطبية — صورة 3",
+                        "en": "Inaya Colleges Signs a Cooperation Agreement with Ra'aya Medical — image 3"
+                    }
+                },
+                {
+                    "file": "images/04-raaya-medical/04.jpg",
+                    "width": 1600,
+                    "height": 900,
+                    "alt": {
+                        "ar": "كليات العناية الطبية توقّع اتفاقية تعاون مع رعاية الطبية — صورة 4",
+                        "en": "Inaya Colleges Signs a Cooperation Agreement with Ra'aya Medical — image 4"
+                    }
+                }
+            ]
+        },
+        {
+            "id": "05-national-day-96",
+            "order": 5,
+            "section": "2026",
+            "date": "2026-10-04",
+            "dateLabel": {
+                "ar": "4 أكتوبر 2026",
+                "en": "4 October 2026"
+            },
+            "title": {
+                "ar": "كليات العناية الطبية تحتفي باليوم الوطني السعودي الـ96",
+                "en": "Inaya Colleges Celebrates Saudi National Day 96"
+            },
+            "body": {
+                "ar": "احتفت كليات العناية الطبية بـاليوم الوطني السعودي الـ96 🇸🇦\nفي أجواء وطنية عبّرت عن الفخر والانتماء والاعتزاز بمسيرة وطنٍ شامخ وطموحٍ لا يتوقف.",
+                "en": "Inaya Colleges celebrated Saudi National Day 96 🇸🇦 in a patriotic atmosphere that expressed pride, belonging and appreciation for the journey of a steadfast nation with unrelenting ambition."
+            },
+            "source": "https://x.com/Inayacolleges/status/2106631418805911908",
+            "kind": "video",
+            "mediaCount": 1,
+            "thumb": {
+                "file": "videos/05-national-day-96/poster.jpg",
+                "width": 1920,
+                "height": 1080,
+                "alt": {
+                    "ar": "كليات العناية الطبية تحتفي باليوم الوطني السعودي الـ96 — فيديو",
+                    "en": "Inaya Colleges Celebrates Saudi National Day 96 — video"
+                }
+            },
+            "frames": [
+                {
+                    "file": "videos/05-national-day-96/video.mp4",
+                    "width": 1920,
+                    "height": 1080,
+                    "alt": {
+                        "ar": "كليات العناية الطبية تحتفي باليوم الوطني السعودي الـ96 — فيديو",
+                        "en": "Inaya Colleges Celebrates Saudi National Day 96 — video"
+                    }
+                }
+            ]
+        },
+        {
+            "id": "06-fine-arts-society",
+            "order": 6,
+            "section": "2026",
+            "date": "2026-09-04",
+            "dateLabel": {
+                "ar": "4 سبتمبر 2026",
+                "en": "4 September 2026"
+            },
+            "title": {
+                "ar": "اتفاقية شراكة بين كليات العناية الطبية والجمعية السعودية للفنون التشكيلية",
+                "en": "Partnership Agreement Between Inaya Colleges and the Saudi Society for Fine Arts"
+            },
+            "body": {
+                "ar": "وقّعت #كليات_العناية_الطبية اتفاقية شراكة مع الجمعية السعودية للفنون التشكيلية، بحضور سعادة الدكتورة هناء بنت راشد الشبلي، رئيسة الجمعية، وسعادة الأستاذ الدكتور عبدالله بن محمد البكيري، عميد الكليات.\n\nووقّع الاتفاقية عن الجمعية سعادة الأستاذ عادل المقبل، رئيس لجنة الشؤون المالية",
+                "en": "Inaya Colleges signed a partnership agreement with the Saudi Society for Fine Arts, in the presence of Dr. Hana bint Rashid Al-Shubaili, President of the Society, and Prof. Dr. Abdullah bin Mohammed Al-Bukairi, Dean of the Colleges.\n\nThe agreement was signed on behalf of the Society by Mr. Adel Al-Muqbil, Chairman of the Financial Affairs Committee."
+            },
+            "source": "https://x.com/Inayacolleges/status/2095793146412118406",
+            "kind": "photo",
+            "mediaCount": 3,
+            "thumb": {
+                "file": "images/06-fine-arts-society/01.jpg",
+                "width": 2048,
+                "height": 1153,
+                "alt": {
+                    "ar": "اتفاقية شراكة بين كليات العناية الطبية والجمعية السعودية للفنون التشكيلية — صورة 1",
+                    "en": "Partnership Agreement Between Inaya Colleges and the Saudi Society for Fine Arts — image 1"
+                }
+            },
+            "frames": [
+                {
+                    "file": "images/06-fine-arts-society/01.jpg",
+                    "width": 2048,
+                    "height": 1153,
+                    "alt": {
+                        "ar": "اتفاقية شراكة بين كليات العناية الطبية والجمعية السعودية للفنون التشكيلية — صورة 1",
+                        "en": "Partnership Agreement Between Inaya Colleges and the Saudi Society for Fine Arts — image 1"
+                    }
+                },
+                {
+                    "file": "images/06-fine-arts-society/02.jpg",
+                    "width": 2048,
+                    "height": 1153,
+                    "alt": {
+                        "ar": "اتفاقية شراكة بين كليات العناية الطبية والجمعية السعودية للفنون التشكيلية — صورة 2",
+                        "en": "Partnership Agreement Between Inaya Colleges and the Saudi Society for Fine Arts — image 2"
+                    }
+                },
+                {
+                    "file": "images/06-fine-arts-society/03.jpg",
+                    "width": 2048,
+                    "height": 1153,
+                    "alt": {
+                        "ar": "اتفاقية شراكة بين كليات العناية الطبية والجمعية السعودية للفنون التشكيلية — صورة 3",
+                        "en": "Partnership Agreement Between Inaya Colleges and the Saudi Society for Fine Arts — image 3"
+                    }
+                }
+            ]
+        },
+        {
+            "id": "07-ensan",
+            "order": 7,
+            "section": "2026",
+            "date": "2026-08-16",
+            "dateLabel": {
+                "ar": "16 أغسطس 2026",
+                "en": "16 August 2026"
+            },
+            "title": {
+                "ar": "اتفاقية تعاون بين كليات العناية الطبية وجمعية إنسان لدعم التعليم الجامعي",
+                "en": "Cooperation Agreement Between Inaya Colleges and Ensan Association to Support University Education"
+            },
+            "body": {
+                "ar": "وقّعت كليات العناية الطبية اتفاقية تعاون مع جمعية إنسان، بهدف دعم فرص التعليم الجامعي وتوفير التسهيلات التعليمية للمستفيدين، إلى جانب الإسهام في الجوانب التنموية ورعاية الفعاليات والمناسبات الاجتماعية الموجهة للأيتام.\nمعًا نحو أثرٍ مستدام، ومستقبلٍ واعد.",
+                "en": "Inaya Colleges signed a cooperation agreement with Ensan Association aimed at supporting university education opportunities and providing educational facilities for beneficiaries, alongside contributing to development and sponsoring social events and occasions for orphans.\nTogether towards a sustainable impact and a promising future."
+            },
+            "source": "https://x.com/Inayacolleges/status/2088992430066425987",
+            "kind": "photo",
+            "mediaCount": 2,
+            "thumb": {
+                "file": "images/07-ensan/01.jpg",
+                "width": 1600,
+                "height": 900,
+                "alt": {
+                    "ar": "اتفاقية تعاون بين كليات العناية الطبية وجمعية إنسان لدعم التعليم الجامعي — صورة 1",
+                    "en": "Cooperation Agreement Between Inaya Colleges and Ensan Association to Support University Education — image 1"
+                }
+            },
+            "frames": [
+                {
+                    "file": "images/07-ensan/01.jpg",
+                    "width": 1600,
+                    "height": 900,
+                    "alt": {
+                        "ar": "اتفاقية تعاون بين كليات العناية الطبية وجمعية إنسان لدعم التعليم الجامعي — صورة 1",
+                        "en": "Cooperation Agreement Between Inaya Colleges and Ensan Association to Support University Education — image 1"
+                    }
+                },
+                {
+                    "file": "images/07-ensan/02.jpg",
+                    "width": 1600,
+                    "height": 900,
+                    "alt": {
+                        "ar": "اتفاقية تعاون بين كليات العناية الطبية وجمعية إنسان لدعم التعليم الجامعي — صورة 2",
+                        "en": "Cooperation Agreement Between Inaya Colleges and Ensan Association to Support University Education — image 2"
+                    }
+                }
+            ]
+        },
+        {
+            "id": "08-graduation",
+            "order": 8,
+            "section": "2026",
+            "date": "2026-05-20",
+            "dateLabel": {
+                "ar": "20 مايو 2026",
+                "en": "20 May 2026"
+            },
+            "title": {
+                "ar": "حفل تخرج طلاب كليات العناية الطبية",
+                "en": "Graduation Ceremony of Inaya Colleges Students"
+            },
+            "body": {
+                "ar": "مشاهد تجسد سنواتٍ من الاجتهاد و الطموح من حفل تخرج طلاب كليات العناية الطبية، الذي عُقد بتاريخ 11 مايو 🎓\nلحظات استثنائية امتزج فيها الفخر بالإنجاز، وبداية مرحلة جديدة نحو مستقبل واعد.",
+                "en": "Scenes that capture years of diligence and ambition from the graduation ceremony of Inaya Colleges students, held on 11 May 🎓\nExceptional moments in which pride met achievement, and the start of a new chapter towards a promising future."
+            },
+            "source": "https://x.com/Inayacolleges/status/2057027568855929161",
+            "kind": "video",
+            "mediaCount": 1,
+            "thumb": {
+                "file": "videos/08-graduation/poster.jpg",
+                "width": 1920,
+                "height": 1080,
+                "alt": {
+                    "ar": "حفل تخرج طلاب كليات العناية الطبية — فيديو",
+                    "en": "Graduation Ceremony of Inaya Colleges Students — video"
+                }
+            },
+            "frames": [
+                {
+                    "file": "videos/08-graduation/video.mp4",
+                    "width": 1920,
+                    "height": 1080,
+                    "alt": {
+                        "ar": "حفل تخرج طلاب كليات العناية الطبية — فيديو",
+                        "en": "Graduation Ceremony of Inaya Colleges Students — video"
+                    }
+                }
+            ]
+        },
+        {
+            "id": "09-trustees-meeting",
+            "order": 9,
+            "section": "2026",
+            "date": "2026-04-29",
+            "dateLabel": {
+                "ar": "29 أبريل 2026",
+                "en": "29 April 2026"
+            },
+            "title": {
+                "ar": "مجلس الأمناء بكليات العناية الطبية يعقد جلسته الثانية للعام 1447هـ",
+                "en": "Inaya Colleges Board of Trustees Holds Its Second Meeting of 1447H"
+            },
+            "body": {
+                "ar": "في إطار سعيها المستمر للارتقاء بجودة التعليم الطبي للرعاية الصحية، عقد مجلس الأمناء بكليات العناية الطبية جلسته الثانية للعام 1447هـ – 2026م صباح اليوم، لمناقشة الخطط الاستراتيجية والمبادرات التطويرية، بما يدعم تحقيق مستهدفات الكليات، ويرتقي بمستوى الطلبة، ويعزز جودة مخرجاتها؛ إسهامًا في خدمة المجتمع.",
+                "en": "As part of its continuous efforts to raise the quality of medical education for healthcare, the Board of Trustees of Inaya Colleges held its second meeting for the year 1447H – 2026 this morning to discuss strategic plans and development initiatives, supporting the Colleges' objectives, raising student standards and enhancing the quality of its outcomes in service of the community."
+            },
+            "source": "https://x.com/Inayacolleges/status/2049403566394105878",
+            "kind": "photo",
+            "mediaCount": 2,
+            "thumb": {
+                "file": "images/09-trustees-meeting/01.jpg",
+                "width": 4096,
+                "height": 2304,
+                "alt": {
+                    "ar": "مجلس الأمناء بكليات العناية الطبية يعقد جلسته الثانية للعام 1447هـ — صورة 1",
+                    "en": "Inaya Colleges Board of Trustees Holds Its Second Meeting of 1447H — image 1"
+                }
+            },
+            "frames": [
+                {
+                    "file": "images/09-trustees-meeting/01.jpg",
+                    "width": 4096,
+                    "height": 2304,
+                    "alt": {
+                        "ar": "مجلس الأمناء بكليات العناية الطبية يعقد جلسته الثانية للعام 1447هـ — صورة 1",
+                        "en": "Inaya Colleges Board of Trustees Holds Its Second Meeting of 1447H — image 1"
+                    }
+                },
+                {
+                    "file": "images/09-trustees-meeting/02.jpg",
+                    "width": 4096,
+                    "height": 2304,
+                    "alt": {
+                        "ar": "مجلس الأمناء بكليات العناية الطبية يعقد جلسته الثانية للعام 1447هـ — صورة 2",
+                        "en": "Inaya Colleges Board of Trustees Holds Its Second Meeting of 1447H — image 2"
+                    }
+                }
+            ]
+        },
+        {
+            "id": "10-hajj-lecture",
+            "order": 10,
+            "section": "2026",
+            "date": "2026-04-28",
+            "dateLabel": {
+                "ar": "28 أبريل 2026",
+                "en": "28 April 2026"
+            },
+            "title": {
+                "ar": "محاضرة «تميّز الخدمات الصحية في موسم الحج» في كليات العناية الطبية",
+                "en": "Lecture on “Excellence of Health Services During the Hajj Season” at Inaya Colleges"
+            },
+            "body": {
+                "ar": "تشرفنا في كليات العناية الطبية باستضافة سعادة أ.د. نوفل بن عبدالله الجريان في محاضرة مميزة بعنوان \"تميّز الخدمات الصحية في موسم الحج\"\n\nكانت جلسة ثرية بالمعلومات والخبرات، عكست جهود المملكة في الارتقاء بالخدمات الصحية وخدمة ضيوف الرحمن 🕋🇸🇦\n\nكل الشكر والتقدير لسعادته على حضوره وإثرائه القيّم.",
+                "en": "Inaya Colleges was honoured to host Prof. Dr. Nawaf bin Abdullah Al-Jurayyan in a distinguished lecture titled “Excellence of Health Services During the Hajj Season”.\n\nIt was a session rich in information and expertise, reflecting the Kingdom's efforts to advance health services and serve the Guests of God 🕋🇸🇦\n\nSincere thanks and appreciation to His Excellency for his attendance and valuable contribution."
+            },
+            "source": "https://x.com/Inayacolleges/status/2049053529524883888",
+            "kind": "photo",
+            "mediaCount": 3,
+            "thumb": {
+                "file": "images/10-hajj-lecture/01.jpg",
+                "width": 4096,
+                "height": 2304,
+                "alt": {
+                    "ar": "محاضرة «تميّز الخدمات الصحية في موسم الحج» في كليات العناية الطبية — صورة 1",
+                    "en": "Lecture on “Excellence of Health Services During the Hajj Season” at Inaya Colleges — image 1"
+                }
+            },
+            "frames": [
+                {
+                    "file": "images/10-hajj-lecture/01.jpg",
+                    "width": 4096,
+                    "height": 2304,
+                    "alt": {
+                        "ar": "محاضرة «تميّز الخدمات الصحية في موسم الحج» في كليات العناية الطبية — صورة 1",
+                        "en": "Lecture on “Excellence of Health Services During the Hajj Season” at Inaya Colleges — image 1"
+                    }
+                },
+                {
+                    "file": "images/10-hajj-lecture/02.jpg",
+                    "width": 4096,
+                    "height": 2304,
+                    "alt": {
+                        "ar": "محاضرة «تميّز الخدمات الصحية في موسم الحج» في كليات العناية الطبية — صورة 2",
+                        "en": "Lecture on “Excellence of Health Services During the Hajj Season” at Inaya Colleges — image 2"
+                    }
+                },
+                {
+                    "file": "images/10-hajj-lecture/03.jpg",
+                    "width": 4096,
+                    "height": 2304,
+                    "alt": {
+                        "ar": "محاضرة «تميّز الخدمات الصحية في موسم الحج» في كليات العناية الطبية — صورة 3",
+                        "en": "Lecture on “Excellence of Health Services During the Hajj Season” at Inaya Colleges — image 3"
+                    }
+                }
+            ]
+        },
+        {
+            "id": "11-uk-universities",
+            "order": 11,
+            "section": "2026",
+            "date": "2026-02-09",
+            "dateLabel": {
+                "ar": "9 فبراير 2026",
+                "en": "9 February 2026"
+            },
+            "title": {
+                "ar": "مشاركة كليات العناية الطبية في اجتماع الجامعات البريطانية مع الجامعات السعودية",
+                "en": "Inaya Colleges Participates in the British–Saudi Universities Meeting"
+            },
+            "body": {
+                "ar": "تشرّفت كليات العناية الطبية بالمشاركة في اجتماع الجامعات البريطانية مع الجامعات السعودية، الذي عُقد في جامعة الإمام محمد بن سعود الإسلامية، لمناقشة سبل التعاون الأكاديمي وتبادل الخبرات، بما يعزز الشراكات الدولية ويدعم مستهدفات التعليم والتطوير.",
+                "en": "Inaya Colleges was honoured to participate in the meeting of British universities with Saudi universities, held at Imam Muhammad ibn Saud Islamic University, to discuss academic cooperation and the exchange of expertise, strengthening international partnerships and supporting education and development objectives."
+            },
+            "source": "https://x.com/Inayacolleges/status/2020791761547759693",
+            "kind": "photo",
+            "mediaCount": 1,
+            "thumb": {
+                "file": "images/11-uk-universities/01.jpg",
+                "width": 2048,
+                "height": 1152,
+                "alt": {
+                    "ar": "مشاركة كليات العناية الطبية في اجتماع الجامعات البريطانية مع الجامعات السعودية — صورة 1",
+                    "en": "Inaya Colleges Participates in the British–Saudi Universities Meeting — image 1"
+                }
+            },
+            "frames": [
+                {
+                    "file": "images/11-uk-universities/01.jpg",
+                    "width": 2048,
+                    "height": 1152,
+                    "alt": {
+                        "ar": "مشاركة كليات العناية الطبية في اجتماع الجامعات البريطانية مع الجامعات السعودية — صورة 1",
+                        "en": "Inaya Colleges Participates in the British–Saudi Universities Meeting — image 1"
+                    }
+                }
+            ]
+        },
+        {
+            "id": "12-midtown-hospital",
+            "order": 12,
+            "section": "2026",
+            "date": "2026-01-18",
+            "dateLabel": {
+                "ar": "18 يناير 2026",
+                "en": "18 January 2026"
+            },
+            "title": {
+                "ar": "اتفاقية تعاون بين كليات العناية الطبية ومستشفى ميدتاون في التدريب والتوظيف والبحث العلمي",
+                "en": "Cooperation Agreement Between Inaya Colleges and Midtown Hospital on Training, Employment and Research"
+            },
+            "body": {
+                "ar": "وقّعت كليات العناية الطبية اتفاقية تعاون مع مستشفى ميدتاون في ثلاثة محاور رئيسية تشمل التدريب، والتوظيف، والبحث العلمي، بما يسهم في تأهيل الكفاءات الصحية، ودعم الابتكار البحثي، ومواءمة مخرجات التعليم مع احتياجات سوق العمل في المجال الصحي.",
+                "en": "Inaya Colleges signed a cooperation agreement with Midtown Hospital across three main pillars: training, employment and scientific research, contributing to the qualification of health talent, support for research innovation, and alignment of educational outcomes with labour-market needs in the health sector."
+            },
+            "source": "https://x.com/Inayacolleges/status/2012877457171329424",
+            "kind": "photo",
+            "mediaCount": 4,
+            "thumb": {
+                "file": "images/12-midtown-hospital/01.jpg",
+                "width": 2048,
+                "height": 1152,
+                "alt": {
+                    "ar": "اتفاقية تعاون بين كليات العناية الطبية ومستشفى ميدتاون في التدريب والتوظيف والبحث العلمي — صورة 1",
+                    "en": "Cooperation Agreement Between Inaya Colleges and Midtown Hospital on Training, Employment and Research — image 1"
+                }
+            },
+            "frames": [
+                {
+                    "file": "images/12-midtown-hospital/01.jpg",
+                    "width": 2048,
+                    "height": 1152,
+                    "alt": {
+                        "ar": "اتفاقية تعاون بين كليات العناية الطبية ومستشفى ميدتاون في التدريب والتوظيف والبحث العلمي — صورة 1",
+                        "en": "Cooperation Agreement Between Inaya Colleges and Midtown Hospital on Training, Employment and Research — image 1"
+                    }
+                },
+                {
+                    "file": "images/12-midtown-hospital/02.jpg",
+                    "width": 2048,
+                    "height": 1152,
+                    "alt": {
+                        "ar": "اتفاقية تعاون بين كليات العناية الطبية ومستشفى ميدتاون في التدريب والتوظيف والبحث العلمي — صورة 2",
+                        "en": "Cooperation Agreement Between Inaya Colleges and Midtown Hospital on Training, Employment and Research — image 2"
+                    }
+                },
+                {
+                    "file": "images/12-midtown-hospital/03.jpg",
+                    "width": 2048,
+                    "height": 1152,
+                    "alt": {
+                        "ar": "اتفاقية تعاون بين كليات العناية الطبية ومستشفى ميدتاون في التدريب والتوظيف والبحث العلمي — صورة 3",
+                        "en": "Cooperation Agreement Between Inaya Colleges and Midtown Hospital on Training, Employment and Research — image 3"
+                    }
+                },
+                {
+                    "file": "images/12-midtown-hospital/04.jpg",
+                    "width": 2048,
+                    "height": 1152,
+                    "alt": {
+                        "ar": "اتفاقية تعاون بين كليات العناية الطبية ومستشفى ميدتاون في التدريب والتوظيف والبحث العلمي — صورة 4",
+                        "en": "Cooperation Agreement Between Inaya Colleges and Midtown Hospital on Training, Employment and Research — image 4"
+                    }
+                }
+            ]
+        },
+        {
+            "id": "13-health-specialties",
+            "order": 13,
+            "section": "2025",
+            "date": "2025-12-25",
+            "dateLabel": {
+                "ar": "25 ديسمبر 2025",
+                "en": "25 December 2025"
+            },
+            "title": {
+                "ar": "كليات العناية الطبية تُكرَّم من الهيئة السعودية للتخصصات الصحية كشريك تدريبي",
+                "en": "Inaya Colleges Honoured by the Saudi Commission for Health Specialties as a Training Partner"
+            },
+            "body": {
+                "ar": "حظيت كليات العناية الطبية بتكريم من الهيئة السعودية للتخصصات الصحية، تقديرًا لدورها كشريك تدريبي مع الأكاديمية الصحية، وذلك خلال حفل \"رحلة أثر\" الذي جاء احتفاءً بتجاوز عدد الملتحقين ببرامج الأكاديمية أكثر من 40 ألف متدرب ومتدربة.",
+                "en": "Inaya Colleges was honoured by the Saudi Commission for Health Specialties in recognition of its role as a training partner with the Health Academy, during the “Journey of Impact” ceremony held to celebrate more than 40,000 male and female trainees enrolling in the Academy's programmes."
+            },
+            "source": "https://x.com/Inayacolleges/status/2004210883413836086",
+            "kind": "photo",
+            "mediaCount": 1,
+            "thumb": {
+                "file": "images/13-health-specialties/01.jpg",
+                "width": 2048,
+                "height": 1152,
+                "alt": {
+                    "ar": "كليات العناية الطبية تُكرَّم من الهيئة السعودية للتخصصات الصحية كشريك تدريبي — صورة 1",
+                    "en": "Inaya Colleges Honoured by the Saudi Commission for Health Specialties as a Training Partner — image 1"
+                }
+            },
+            "frames": [
+                {
+                    "file": "images/13-health-specialties/01.jpg",
+                    "width": 2048,
+                    "height": 1152,
+                    "alt": {
+                        "ar": "كليات العناية الطبية تُكرَّم من الهيئة السعودية للتخصصات الصحية كشريك تدريبي — صورة 1",
+                        "en": "Inaya Colleges Honoured by the Saudi Commission for Health Specialties as a Training Partner — image 1"
+                    }
+                }
+            ]
+        },
+        {
+            "id": "14-mental-health-forum",
+            "order": 14,
+            "section": "2025",
+            "date": "2025-12-08",
+            "dateLabel": {
+                "ar": "8 ديسمبر 2025",
+                "en": "8 December 2025"
+            },
+            "title": {
+                "ar": "كليات العناية الطبية تستضيف المنتدى الثاني للتدريب والتعليم في الصحة النفسية وعلاج الإدمان",
+                "en": "Inaya Colleges Hosts the Second Forum for Training and Education in Mental Health and Addiction Treatment"
+            },
+            "body": {
+                "ar": "شاركت كليات العناية الطبية في فعاليات المنتدى الثاني للتدريب والتعليم في مجال الصحة النفسية وعلاج الإدمان، الذي نظمه مجمع إرادة والصحة النفسية بالرياض – عضو تجمع الرياض الصحي الثالث، مستضيفةً أعماله في مقرها.\nمشاركة تعكس التزام الكليات بدعم المبادرات التعليمية والتأهيلية في مجال الصحة النفسية.",
+                "en": "Inaya Colleges participated in the Second Forum for Training and Education in Mental Health and Addiction Treatment, organised by the Eradah and Mental Health Complex in Riyadh — a member of Riyadh Third Health Cluster — and hosted its proceedings at its headquarters.\nThe participation reflects the Colleges' commitment to supporting educational and rehabilitation initiatives in mental health."
+            },
+            "source": "https://x.com/Inayacolleges/status/1998001614708154498",
+            "kind": "photo",
+            "mediaCount": 4,
+            "thumb": {
+                "file": "images/14-mental-health-forum/01.jpg",
+                "width": 2048,
+                "height": 1152,
+                "alt": {
+                    "ar": "كليات العناية الطبية تستضيف المنتدى الثاني للتدريب والتعليم في الصحة النفسية وعلاج الإدمان — صورة 1",
+                    "en": "Inaya Colleges Hosts the Second Forum for Training and Education in Mental Health and Addiction Treatment — image 1"
+                }
+            },
+            "frames": [
+                {
+                    "file": "images/14-mental-health-forum/01.jpg",
+                    "width": 2048,
+                    "height": 1152,
+                    "alt": {
+                        "ar": "كليات العناية الطبية تستضيف المنتدى الثاني للتدريب والتعليم في الصحة النفسية وعلاج الإدمان — صورة 1",
+                        "en": "Inaya Colleges Hosts the Second Forum for Training and Education in Mental Health and Addiction Treatment — image 1"
+                    }
+                },
+                {
+                    "file": "images/14-mental-health-forum/02.jpg",
+                    "width": 2048,
+                    "height": 1152,
+                    "alt": {
+                        "ar": "كليات العناية الطبية تستضيف المنتدى الثاني للتدريب والتعليم في الصحة النفسية وعلاج الإدمان — صورة 2",
+                        "en": "Inaya Colleges Hosts the Second Forum for Training and Education in Mental Health and Addiction Treatment — image 2"
+                    }
+                },
+                {
+                    "file": "images/14-mental-health-forum/03.jpg",
+                    "width": 2048,
+                    "height": 1152,
+                    "alt": {
+                        "ar": "كليات العناية الطبية تستضيف المنتدى الثاني للتدريب والتعليم في الصحة النفسية وعلاج الإدمان — صورة 3",
+                        "en": "Inaya Colleges Hosts the Second Forum for Training and Education in Mental Health and Addiction Treatment — image 3"
+                    }
+                },
+                {
+                    "file": "images/14-mental-health-forum/04.jpg",
+                    "width": 2048,
+                    "height": 1152,
+                    "alt": {
+                        "ar": "كليات العناية الطبية تستضيف المنتدى الثاني للتدريب والتعليم في الصحة النفسية وعلاج الإدمان — صورة 4",
+                        "en": "Inaya Colleges Hosts the Second Forum for Training and Education in Mental Health and Addiction Treatment — image 4"
+                    }
+                }
+            ]
+        },
+        {
+            "id": "15-military-medicine",
+            "order": 15,
+            "section": "2025",
+            "date": "2025-11-20",
+            "dateLabel": {
+                "ar": "20 نوفمبر 2025",
+                "en": "20 November 2025"
+            },
+            "title": {
+                "ar": "مشاركة كليات العناية الطبية في المؤتمر الدولي الرابع للطب العسكري",
+                "en": "Inaya Colleges Participates in the Fourth International Conference on Military Medicine"
+            },
+            "body": {
+                "ar": "تشرّفت كليات العناية الطبية بمشاركتها في المؤتمر الدولي الرابع للطب العسكري، وسعدنا بزيارة معالي نائب رئيس هيئة الأركان العامة الفريق الركن فهد بن عبد الله الغفيلي، وزيارة سعادة اللواء الطبيب ياسر بن حسين مندورة مدير عام الإدارة العامة للخدمات الطبية للقوات المسلحة، والوفد المرافق، لجناح الكليات.",
+                "en": "Inaya Colleges was honoured to participate in the Fourth International Conference on Military Medicine and was pleased by the visit of His Excellency the Deputy Chief of the General Staff, Lt. Gen. Fahd bin Abdullah Al-Ghufaili, and of Maj. Gen. Dr. Yasser bin Hussein Mandoura, Director General of the General Administration of Medical Services for the Armed Forces, and his accompanying delegation, to the Colleges' pavilion."
+            },
+            "source": "https://x.com/Inayacolleges/status/1991458921790218595",
+            "kind": "photo",
+            "mediaCount": 2,
+            "thumb": {
+                "file": "images/15-military-medicine/01.jpg",
+                "width": 2048,
+                "height": 1152,
+                "alt": {
+                    "ar": "مشاركة كليات العناية الطبية في المؤتمر الدولي الرابع للطب العسكري — صورة 1",
+                    "en": "Inaya Colleges Participates in the Fourth International Conference on Military Medicine — image 1"
+                }
+            },
+            "frames": [
+                {
+                    "file": "images/15-military-medicine/01.jpg",
+                    "width": 2048,
+                    "height": 1152,
+                    "alt": {
+                        "ar": "مشاركة كليات العناية الطبية في المؤتمر الدولي الرابع للطب العسكري — صورة 1",
+                        "en": "Inaya Colleges Participates in the Fourth International Conference on Military Medicine — image 1"
+                    }
+                },
+                {
+                    "file": "images/15-military-medicine/02.jpg",
+                    "width": 2048,
+                    "height": 1152,
+                    "alt": {
+                        "ar": "مشاركة كليات العناية الطبية في المؤتمر الدولي الرابع للطب العسكري — صورة 2",
+                        "en": "Inaya Colleges Participates in the Fourth International Conference on Military Medicine — image 2"
+                    }
+                }
+            ]
+        },
+        {
+            "id": "16-moh-agreement",
+            "order": 16,
+            "section": "2025",
+            "date": "2025-10-28",
+            "dateLabel": {
+                "ar": "28 أكتوبر 2025",
+                "en": "28 October 2025"
+            },
+            "title": {
+                "ar": "اتفاقية تعاون بين كليات العناية الطبية ووكالة التخطيط والتحول بوزارة الصحة",
+                "en": "Cooperation Agreement Between Inaya Colleges and the Ministry of Health's Planning and Transformation Agency"
+            },
+            "body": {
+                "ar": "وقّعت كليات العناية الطبية اتفاقية تعاون مع وكالة التخطيط والتحول بوزارة الصحة (الإدارة العامة للتميز المؤسسي) خلال #ملتقى_الصحة_العالمي، لتعزيز التميز المؤسسي عبر التدريب وتبادل الخبرات والخدمات الاستشارية، دعمًا لمستهدفات #رؤية_2030.",
+                "en": "Inaya Colleges signed a cooperation agreement with the Planning and Transformation Agency at the Ministry of Health (General Administration for Institutional Excellence) during the Global Health Forum, to enhance institutional excellence through training, the exchange of expertise and consultancy services, in support of Vision 2030 objectives."
+            },
+            "source": "https://x.com/Inayacolleges/status/1983096512004464783",
+            "kind": "photo",
+            "mediaCount": 1,
+            "thumb": {
+                "file": "images/16-moh-agreement/01.jpg",
+                "width": 3277,
+                "height": 4096,
+                "alt": {
+                    "ar": "اتفاقية تعاون بين كليات العناية الطبية ووكالة التخطيط والتحول بوزارة الصحة — صورة 1",
+                    "en": "Cooperation Agreement Between Inaya Colleges and the Ministry of Health's Planning and Transformation Agency — image 1"
+                }
+            },
+            "frames": [
+                {
+                    "file": "images/16-moh-agreement/01.jpg",
+                    "width": 3277,
+                    "height": 4096,
+                    "alt": {
+                        "ar": "اتفاقية تعاون بين كليات العناية الطبية ووكالة التخطيط والتحول بوزارة الصحة — صورة 1",
+                        "en": "Cooperation Agreement Between Inaya Colleges and the Ministry of Health's Planning and Transformation Agency — image 1"
+                    }
+                }
+            ]
+        },
+        {
+            "id": "17-biopac",
+            "order": 17,
+            "section": "2025",
+            "date": "2025-10-14",
+            "dateLabel": {
+                "ar": "14 أكتوبر 2025",
+                "en": "14 October 2025"
+            },
+            "title": {
+                "ar": "كليات العناية توفّر أحدث أجهزة الهندسة الطبية الحيوية من BIOPAC لطلابها",
+                "en": "Inaya Colleges Provides the Latest BIOPAC Biomedical Engineering Devices to Its Students"
+            },
+            "body": {
+                "ar": "كليات العناية توفر أحدث الأجهزة في مجال الهندسة الطبية الحيوية من شركة BIOPAC، لتمنح طلابها تجربة تعليمية وبحثية متقدمة تعتمد على الذكاء الاصطناعي وتحاكي بيئة العمل المستقبلية في علوم الحياة والصحة.",
+                "en": "Inaya Colleges provides the latest biomedical engineering devices from BIOPAC, giving its students an advanced educational and research experience that relies on artificial intelligence and simulates the future work environment in the life and health sciences."
+            },
+            "source": "https://x.com/Inayacolleges/status/1978068471658275268",
+            "kind": "photo",
+            "mediaCount": 2,
+            "thumb": {
+                "file": "images/17-biopac/01.jpg",
+                "width": 4096,
+                "height": 2304,
+                "alt": {
+                    "ar": "كليات العناية توفّر أحدث أجهزة الهندسة الطبية الحيوية من BIOPAC لطلابها — صورة 1",
+                    "en": "Inaya Colleges Provides the Latest BIOPAC Biomedical Engineering Devices to Its Students — image 1"
+                }
+            },
+            "frames": [
+                {
+                    "file": "images/17-biopac/01.jpg",
+                    "width": 4096,
+                    "height": 2304,
+                    "alt": {
+                        "ar": "كليات العناية توفّر أحدث أجهزة الهندسة الطبية الحيوية من BIOPAC لطلابها — صورة 1",
+                        "en": "Inaya Colleges Provides the Latest BIOPAC Biomedical Engineering Devices to Its Students — image 1"
+                    }
+                },
+                {
+                    "file": "images/17-biopac/02.jpg",
+                    "width": 4096,
+                    "height": 2304,
+                    "alt": {
+                        "ar": "كليات العناية توفّر أحدث أجهزة الهندسة الطبية الحيوية من BIOPAC لطلابها — صورة 2",
+                        "en": "Inaya Colleges Provides the Latest BIOPAC Biomedical Engineering Devices to Its Students — image 2"
+                    }
+                }
+            ]
+        },
+        {
+            "id": "18-mandoura-visit",
+            "order": 18,
+            "section": "2025",
+            "date": "2025-10-07",
+            "dateLabel": {
+                "ar": "7 أكتوبر 2025",
+                "en": "7 October 2025"
+            },
+            "title": {
+                "ar": "زيارة اللواء الطبيب ياسر بن حسين مندورة إلى كليات العناية الطبية",
+                "en": "Maj. Gen. Dr. Yasser bin Hussein Mandoura Visits Inaya Colleges"
+            },
+            "body": {
+                "ar": "تشرفت كليات العناية الطبية اليوم بزيارة سعادة اللواء الطبيب ياسر بن حسين مندورة والوفد المرافق من الخدمات الطبية العسكرية للقوات المسلحة، وذلك لمناقشة شؤون الطلبة والاطلاع على سير العملية التعليمية، بالإضافة إلى جولة في مرافق الكليات، حيث تم تبادل وجهات النظر حول سبل تعزيز التعاون.",
+                "en": "Inaya Colleges was honoured today by the visit of Maj. Gen. Dr. Yasser bin Hussein Mandoura and the accompanying delegation from the Armed Forces Medical Services, to discuss student affairs and review the progress of the educational process, along with a tour of the Colleges' facilities, where views were exchanged on ways to enhance cooperation."
+            },
+            "source": "https://x.com/Inayacolleges/status/1975440244246786559",
+            "kind": "photo",
+            "mediaCount": 4,
+            "thumb": {
+                "file": "images/18-mandoura-visit/01.jpg",
+                "width": 2048,
+                "height": 1152,
+                "alt": {
+                    "ar": "زيارة اللواء الطبيب ياسر بن حسين مندورة إلى كليات العناية الطبية — صورة 1",
+                    "en": "Maj. Gen. Dr. Yasser bin Hussein Mandoura Visits Inaya Colleges — image 1"
+                }
+            },
+            "frames": [
+                {
+                    "file": "images/18-mandoura-visit/01.jpg",
+                    "width": 2048,
+                    "height": 1152,
+                    "alt": {
+                        "ar": "زيارة اللواء الطبيب ياسر بن حسين مندورة إلى كليات العناية الطبية — صورة 1",
+                        "en": "Maj. Gen. Dr. Yasser bin Hussein Mandoura Visits Inaya Colleges — image 1"
+                    }
+                },
+                {
+                    "file": "images/18-mandoura-visit/02.jpg",
+                    "width": 2048,
+                    "height": 1152,
+                    "alt": {
+                        "ar": "زيارة اللواء الطبيب ياسر بن حسين مندورة إلى كليات العناية الطبية — صورة 2",
+                        "en": "Maj. Gen. Dr. Yasser bin Hussein Mandoura Visits Inaya Colleges — image 2"
+                    }
+                },
+                {
+                    "file": "images/18-mandoura-visit/03.jpg",
+                    "width": 2048,
+                    "height": 1152,
+                    "alt": {
+                        "ar": "زيارة اللواء الطبيب ياسر بن حسين مندورة إلى كليات العناية الطبية — صورة 3",
+                        "en": "Maj. Gen. Dr. Yasser bin Hussein Mandoura Visits Inaya Colleges — image 3"
+                    }
+                },
+                {
+                    "file": "images/18-mandoura-visit/04.jpg",
+                    "width": 2048,
+                    "height": 1152,
+                    "alt": {
+                        "ar": "زيارة اللواء الطبيب ياسر بن حسين مندورة إلى كليات العناية الطبية — صورة 4",
+                        "en": "Maj. Gen. Dr. Yasser bin Hussein Mandoura Visits Inaya Colleges — image 4"
+                    }
+                }
+            ]
+        },
+        {
+            "id": "19-accreditation",
+            "order": 19,
+            "section": "2025",
+            "date": "2025-09-07",
+            "dateLabel": {
+                "ar": "7 سبتمبر 2025",
+                "en": "7 September 2025"
+            },
+            "title": {
+                "ar": "توقيع عقد تنفيذ مشروع الاعتماد المؤسسي لثلاث كليات من كليات العناية الطبية",
+                "en": "Institutional Accreditation Project Contract Signed for Three Inaya Colleges"
+            },
+            "body": {
+                "ar": "تم توقيع عقد تنفيذ مشروع الاعتماد المؤسسي لكليات العناية الطبية:\n- كلية العناية الأهلية للعلوم الطبية (تجديد الاعتماد).\n- كلية العناية لعلوم التمريض الأهلية.\n- كلية العناية الأهلية لنظم المعلومات الصحية.",
+                "en": "A contract for the institutional accreditation project of Inaya Colleges was signed:\n- Inaya Private College of Medical Sciences (accreditation renewal).\n- Inaya Private College of Nursing Sciences.\n- Inaya Private College of Health Information Systems."
+            },
+            "source": "https://x.com/Inayacolleges/status/1964657545215365501",
+            "kind": "photo",
+            "mediaCount": 3,
+            "thumb": {
+                "file": "images/19-accreditation/01.jpg",
+                "width": 4096,
+                "height": 2304,
+                "alt": {
+                    "ar": "توقيع عقد تنفيذ مشروع الاعتماد المؤسسي لثلاث كليات من كليات العناية الطبية — صورة 1",
+                    "en": "Institutional Accreditation Project Contract Signed for Three Inaya Colleges — image 1"
+                }
+            },
+            "frames": [
+                {
+                    "file": "images/19-accreditation/01.jpg",
+                    "width": 4096,
+                    "height": 2304,
+                    "alt": {
+                        "ar": "توقيع عقد تنفيذ مشروع الاعتماد المؤسسي لثلاث كليات من كليات العناية الطبية — صورة 1",
+                        "en": "Institutional Accreditation Project Contract Signed for Three Inaya Colleges — image 1"
+                    }
+                },
+                {
+                    "file": "images/19-accreditation/02.jpg",
+                    "width": 4096,
+                    "height": 2304,
+                    "alt": {
+                        "ar": "توقيع عقد تنفيذ مشروع الاعتماد المؤسسي لثلاث كليات من كليات العناية الطبية — صورة 2",
+                        "en": "Institutional Accreditation Project Contract Signed for Three Inaya Colleges — image 2"
+                    }
+                },
+                {
+                    "file": "images/19-accreditation/03.jpg",
+                    "width": 4096,
+                    "height": 2304,
+                    "alt": {
+                        "ar": "توقيع عقد تنفيذ مشروع الاعتماد المؤسسي لثلاث كليات من كليات العناية الطبية — صورة 3",
+                        "en": "Institutional Accreditation Project Contract Signed for Three Inaya Colleges — image 3"
+                    }
+                }
+            ]
+        },
+        {
+            "id": "20-edgy-global",
+            "order": 20,
+            "section": "2025",
+            "date": "2025-02-17",
+            "dateLabel": {
+                "ar": "17 فبراير 2025",
+                "en": "17 February 2025"
+            },
+            "title": {
+                "ar": "شراكة عالمية بين كليات العناية الطبية وEdgy Global Management Group في الطب الرياضي",
+                "en": "Global Partnership Between Inaya Colleges and Edgy Global Management Group in Sports Medicine"
+            },
+            "body": {
+                "ar": "بحضور الرؤساء التنفيذيين: د. سامي العبدالكريم والسيد إدوارد فريزر، وقّعت شركة العناية والعلوم الطبية (#كليات_العناية_الطبية) اتفاقية شراكة عالمية مع Edgy Global Management Group لتقديم دورات تدريبية معتمدة في الطب الرياضي.\n\nمبادرة مبتكرة وذات تأثير، تسهم في تطوير المهارات وخلق",
+                "en": "In the presence of the Chief Executives, Dr. Sami Al-Abdulkarim and Mr. Edward Frazier, Inaya and Medical Sciences Company (#كليات_العناية_الطبية) signed a global partnership agreement with Edgy Global Management Group to deliver accredited training courses in sports medicine.\n\nAn innovative, high-impact initiative that contributes to developing skills and creating"
+            },
+            "source": "https://x.com/Inayacolleges/status/1891481577617539405",
+            "kind": "photo",
+            "mediaCount": 4,
+            "thumb": {
+                "file": "images/20-edgy-global/01.jpg",
+                "width": 2048,
+                "height": 1152,
+                "alt": {
+                    "ar": "شراكة عالمية بين كليات العناية الطبية وEdgy Global Management Group في الطب الرياضي — صورة 1",
+                    "en": "Global Partnership Between Inaya Colleges and Edgy Global Management Group in Sports Medicine — image 1"
+                }
+            },
+            "frames": [
+                {
+                    "file": "images/20-edgy-global/01.jpg",
+                    "width": 2048,
+                    "height": 1152,
+                    "alt": {
+                        "ar": "شراكة عالمية بين كليات العناية الطبية وEdgy Global Management Group في الطب الرياضي — صورة 1",
+                        "en": "Global Partnership Between Inaya Colleges and Edgy Global Management Group in Sports Medicine — image 1"
+                    }
+                },
+                {
+                    "file": "images/20-edgy-global/02.jpg",
+                    "width": 2048,
+                    "height": 1152,
+                    "alt": {
+                        "ar": "شراكة عالمية بين كليات العناية الطبية وEdgy Global Management Group في الطب الرياضي — صورة 2",
+                        "en": "Global Partnership Between Inaya Colleges and Edgy Global Management Group in Sports Medicine — image 2"
+                    }
+                },
+                {
+                    "file": "images/20-edgy-global/03.jpg",
+                    "width": 2048,
+                    "height": 1152,
+                    "alt": {
+                        "ar": "شراكة عالمية بين كليات العناية الطبية وEdgy Global Management Group في الطب الرياضي — صورة 3",
+                        "en": "Global Partnership Between Inaya Colleges and Edgy Global Management Group in Sports Medicine — image 3"
+                    }
+                },
+                {
+                    "file": "images/20-edgy-global/04.jpg",
+                    "width": 2048,
+                    "height": 1152,
+                    "alt": {
+                        "ar": "شراكة عالمية بين كليات العناية الطبية وEdgy Global Management Group في الطب الرياضي — صورة 4",
+                        "en": "Global Partnership Between Inaya Colleges and Edgy Global Management Group in Sports Medicine — image 4"
+                    }
+                }
+            ]
+        }
+    ],
+    "feature": "01-minister-visit"
+}

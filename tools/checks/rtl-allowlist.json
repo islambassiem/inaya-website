@@ -1,0 +1,15 @@
+{
+    "note": "Physical horizontal properties that are intentional. Every entry needs a reason; the audit fails for anything else. Keep the list tiny.",
+    "allow": [
+        {
+            "file": "src/styles/30-components/direction.css",
+            "line": "left: calc(20px + env(safe-area-inset-left, 0px));",
+            "reason": "The floating WhatsApp button keeps its approved physical corner in both languages; a logical inset would swap it with the tour dock in English."
+        },
+        {
+            "file": "src/styles/30-components/direction.css",
+            "line": "right: calc(20px + env(safe-area-inset-right, 0px));",
+            "reason": "The floating tour dock keeps its approved physical corner in both languages; a logical inset would swap it with the WhatsApp button in English."
+        }
+    ]
+}

@@ -1,0 +1,48 @@
+<!-- @layout -->
+
+<!-- prettier-ignore -->
+<main id="main-content" tabindex="-1">
+    <!-- @include partials/page-hero.html -->
+    <div class="wrap doc">
+        <!-- @toc -->
+        <div class="doc-body">
+            <section class="section" id="overview" aria-labelledby="overview-h">
+                <h2 id="overview-h">وصف البرنامج</h2>
+                <div class="prose">
+                    <p>
+                        صفحة ابن تجريبية تشغّل التوجيهين <code>@toc</code> (فهرس من عناوين <code>h2</code> داخل
+                        <code>main</code>) و<code>@siblings</code> (قائمة الشقيقات مع وسم الصفحة الحالية).
+                    </p>
+                </div>
+            </section>
+            <section class="section" id="objectives" aria-labelledby="objectives-h">
+                <h2 id="objectives-h">الأهداف</h2>
+                <ol class="vm-list" data-stagger>
+                    <li class="vm-item">
+                        <span class="vm-node" aria-hidden="true"
+                            ><svg viewBox="0 0 24 24" fill="none"><use href="#i-check" /></svg
+                        ></span>
+                        <div class="vm-body">
+                            <h4>هدف تجريبي أول</h4>
+                            <p>نص توضيحي قصير لاختبار المسار الزمني المرقّم.</p>
+                        </div>
+                    </li>
+                    <li class="vm-item">
+                        <span class="vm-node" aria-hidden="true"
+                            ><svg viewBox="0 0 24 24" fill="none"><use href="#i-check" /></svg
+                        ></span>
+                        <div class="vm-body">
+                            <h4>هدف تجريبي ثانٍ</h4>
+                            <p>نص توضيحي قصير لاختبار المسار الزمني المرقّم.</p>
+                        </div>
+                    </li>
+                </ol>
+            </section>
+        </div>
+    </div>
+    <section class="section" aria-label="التنقل بين الشقيقات">
+        <div class="wrap">
+            <!-- @siblings -->
+        </div>
+    </section>
+</main>

@@ -1,0 +1,138 @@
+{
+    "plans": [
+        {
+            "id": "prog-nmt",
+            "path": "/programs/applied-medical-sciences/nuclear-medicine-technology/",
+            "files": [
+                "/assets/docs/study-plans/nmt-ar.pdf",
+                "/assets/docs/study-plans/nmt-en.pdf"
+            ]
+        },
+        {
+            "id": "prog-cls",
+            "path": "/programs/applied-medical-sciences/clinical-laboratory-sciences/",
+            "files": [
+                "/assets/docs/study-plans/cls-ar.pdf",
+                "/assets/docs/study-plans/cls-en.pdf"
+            ]
+        },
+        {
+            "id": "prog-bmt",
+            "path": "/programs/applied-medical-sciences/biomedical-technology/",
+            "files": [
+                "/assets/docs/study-plans/bmt-ar.pdf",
+                "/assets/docs/study-plans/bmt-en.pdf"
+            ]
+        },
+        {
+            "id": "prog-rt",
+            "path": "/programs/applied-medical-sciences/respiratory-therapy/",
+            "files": [
+                "/assets/docs/study-plans/rts-ar.pdf",
+                "/assets/docs/study-plans/rts-en.pdf"
+            ]
+        },
+        {
+            "id": "prog-dhc",
+            "path": "/programs/applied-medical-sciences/dental-health-care/",
+            "files": [
+                "/assets/docs/study-plans/dnt-ar.pdf",
+                "/assets/docs/study-plans/dnt-en.pdf"
+            ]
+        },
+        {
+            "id": "prog-ems",
+            "path": "/programs/applied-medical-sciences/emergency-medical-services/",
+            "files": [
+                "/assets/docs/study-plans/ems-ar.pdf",
+                "/assets/docs/study-plans/ems-en.pdf"
+            ]
+        },
+        {
+            "id": "prog-rad",
+            "path": "/programs/applied-medical-sciences/radiological-sciences/",
+            "files": [
+                "/assets/docs/study-plans/rad-ar.pdf",
+                "/assets/docs/study-plans/rad-en.pdf"
+            ]
+        },
+        {
+            "id": "prog-hi",
+            "path": "/programs/health-information-systems/health-informatics/",
+            "files": [
+                "/assets/docs/study-plans/hinf-ar.pdf",
+                "/assets/docs/study-plans/hinf-en.pdf"
+            ]
+        },
+        {
+            "id": "prog-ha",
+            "path": "/programs/health-information-systems/health-administration/",
+            "files": [
+                "/assets/docs/study-plans/hsa-ar.pdf",
+                "/assets/docs/study-plans/hsa-en.pdf"
+            ]
+        },
+        {
+            "id": "college-nursing",
+            "path": "/programs/nursing-sciences/",
+            "files": [
+                "/assets/docs/study-plans/nur-ar.pdf",
+                "/assets/docs/study-plans/nur-en.pdf"
+            ]
+        },
+        {
+            "id": "grad-cls",
+            "path": "/programs/graduate-programs/msc-clinical-laboratory-sciences/",
+            "tracks": [
+                {
+                    "id": "infection-control",
+                    "title": "مكافحة العدوى والوقاية منها",
+                    "files": [
+                        "/assets/docs/study-plans/grad-cls-infection-control-ar.pdf",
+                        "/assets/docs/study-plans/grad-cls-infection-control-en.pdf"
+                    ]
+                },
+                {
+                    "id": "clinical-microbiology",
+                    "title": "علم الأحياء الدقيقة السريري",
+                    "files": [
+                        "/assets/docs/study-plans/grad-cls-clinical-microbiology-ar.pdf",
+                        "/assets/docs/study-plans/grad-cls-clinical-microbiology-en.pdf"
+                    ]
+                },
+                {
+                    "id": "clinical-chemistry",
+                    "title": "الكيمياء السريرية",
+                    "files": [
+                        "/assets/docs/study-plans/grad-cls-clinical-chemistry-ar.pdf",
+                        "/assets/docs/study-plans/grad-cls-clinical-chemistry-en.pdf"
+                    ]
+                },
+                {
+                    "id": "hematology",
+                    "title": "علم أمراض الدم",
+                    "files": [
+                        "/assets/docs/study-plans/grad-cls-hematology-ar.pdf",
+                        "/assets/docs/study-plans/grad-cls-hematology-en.pdf"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "grad-nmt",
+            "path": "/programs/graduate-programs/msc-nuclear-medicine-technology/",
+            "files": [
+                "/assets/docs/study-plans/grad-nmt-ar.pdf",
+                "/assets/docs/study-plans/grad-nmt-en.pdf"
+            ]
+        },
+        {
+            "id": "grad-rt",
+            "path": "/programs/graduate-programs/msc-respiratory-therapy/",
+            "files": [
+                "/assets/docs/study-plans/grad-rt-ar.pdf",
+                "/assets/docs/study-plans/grad-rt-en.pdf"
+            ]
+        }
+    ]
+}

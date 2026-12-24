@@ -1,0 +1,568 @@
+{
+    "widths": [
+        640,
+        1280
+    ],
+    "items": {
+        "01-minister-visit": [
+            {
+                "name": "01-minister-visit-f01",
+                "file": "images/03-visit-photos-2/01.jpg",
+                "sha256": "473a91facddf8e4035350fe47d3989755b093c9fc2c45c41a83174e5beaac7ef",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360,
+                "alt": "صور من زيارة وزير التعليم إلى كليات العناية الطبية — المجموعة الثانية — صورة 1"
+            },
+            {
+                "name": "01-minister-visit-f02",
+                "file": "images/01-minister-visit/01.jpg",
+                "sha256": "f543c8c97ce564d6b2bca1c79f05e927f2846619f3450c2788580cca55af98a8",
+                "width": 1280,
+                "height": 2048,
+                "smallWidth": 640,
+                "smallHeight": 1024,
+                "alt": "معالي وزير التعليم يزور كليات العناية الطبية ويشيد بمنجزاتها الأكاديمية والبحثية — صورة 1"
+            }
+        ],
+        "02-visit-photos-1": [
+            {
+                "name": "02-visit-photos-1-f01",
+                "file": "images/02-visit-photos-1/01.jpg",
+                "sha256": "2fdad70f829b50eef1a4a4cc62d80425e4538abc788d0547810bc5d8282df3fd",
+                "width": 1024,
+                "height": 576,
+                "smallWidth": 640,
+                "smallHeight": 360,
+                "alt": "صور من زيارة وزير التعليم إلى كليات العناية الطبية — صورة 1"
+            },
+            {
+                "name": "02-visit-photos-1-f02",
+                "file": "images/02-visit-photos-1/02.jpg",
+                "sha256": "db221e1bfac449b8894d60c3419bab1ec7841f860e0335e674c3a341e077fccb",
+                "width": 1024,
+                "height": 576,
+                "smallWidth": 640,
+                "smallHeight": 360,
+                "alt": "صور من زيارة وزير التعليم إلى كليات العناية الطبية — صورة 2"
+            },
+            {
+                "name": "02-visit-photos-1-f03",
+                "file": "images/02-visit-photos-1/03.jpg",
+                "sha256": "e1a9abd58d60aacf938d52b87dab881ab490c21cd5dc879d0958aa5df59bb98c",
+                "width": 1024,
+                "height": 576,
+                "smallWidth": 640,
+                "smallHeight": 360,
+                "alt": "صور من زيارة وزير التعليم إلى كليات العناية الطبية — صورة 3"
+            },
+            {
+                "name": "02-visit-photos-1-f04",
+                "file": "images/02-visit-photos-1/04.jpg",
+                "sha256": "5a1a06366f72d0e2acfec7dc386af8ec53e04efd7057957d39cce4025b442550",
+                "width": 1024,
+                "height": 576,
+                "smallWidth": 640,
+                "smallHeight": 360,
+                "alt": "صور من زيارة وزير التعليم إلى كليات العناية الطبية — صورة 4"
+            }
+        ],
+        "03-visit-photos-2": [
+            {
+                "name": "03-visit-photos-2-f01",
+                "file": "images/03-visit-photos-2/02.jpg",
+                "sha256": "eac54eeb4254ec01c15abbf3dc609bcc180d99795a78b396af1d84ca2315a4f2",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360,
+                "alt": "صور من زيارة وزير التعليم إلى كليات العناية الطبية — المجموعة الثانية — صورة 2"
+            },
+            {
+                "name": "03-visit-photos-2-f02",
+                "file": "images/03-visit-photos-2/01.jpg",
+                "sha256": "473a91facddf8e4035350fe47d3989755b093c9fc2c45c41a83174e5beaac7ef",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360,
+                "alt": "صور من زيارة وزير التعليم إلى كليات العناية الطبية — المجموعة الثانية — صورة 1"
+            },
+            {
+                "name": "03-visit-photos-2-f03",
+                "file": "images/03-visit-photos-2/03.jpg",
+                "sha256": "08f48b8ee4c6a18895a78d6ee53ae36cf31ae0f68122ade4bc862111f827483b",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360,
+                "alt": "صور من زيارة وزير التعليم إلى كليات العناية الطبية — المجموعة الثانية — صورة 3"
+            },
+            {
+                "name": "03-visit-photos-2-f04",
+                "file": "images/03-visit-photos-2/04.jpg",
+                "sha256": "8cb5f62ccb492349043abb7ee56533d0acd1993d87f2729a120f89fb14e458a8",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360,
+                "alt": "صور من زيارة وزير التعليم إلى كليات العناية الطبية — المجموعة الثانية — صورة 4"
+            }
+        ],
+        "04-raaya-medical": [
+            {
+                "name": "04-raaya-medical-f01",
+                "file": "images/04-raaya-medical/01.jpg",
+                "sha256": "4d14db65786bb782c24dbe0094a5926c4150029932184d7b29c611c999ada4bd",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360,
+                "alt": "كليات العناية الطبية توقّع اتفاقية تعاون مع رعاية الطبية — صورة 1"
+            },
+            {
+                "name": "04-raaya-medical-f02",
+                "file": "images/04-raaya-medical/02.jpg",
+                "sha256": "17cdf55ddd043a204e6a7304a4a0035b9c6035535c3a5a3d0ed42b213429cdb3",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360,
+                "alt": "كليات العناية الطبية توقّع اتفاقية تعاون مع رعاية الطبية — صورة 2"
+            },
+            {
+                "name": "04-raaya-medical-f03",
+                "file": "images/04-raaya-medical/03.jpg",
+                "sha256": "d528a5055d451f2a3a14386e8e0b6c7bf7e2b2a2a3925f65547a618c502250c1",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360,
+                "alt": "كليات العناية الطبية توقّع اتفاقية تعاون مع رعاية الطبية — صورة 3"
+            },
+            {
+                "name": "04-raaya-medical-f04",
+                "file": "images/04-raaya-medical/04.jpg",
+                "sha256": "c49eebad6ffbe269898d3a1b7de2b641906960a7ca3a1e42d4f6dff6c805b752",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360,
+                "alt": "كليات العناية الطبية توقّع اتفاقية تعاون مع رعاية الطبية — صورة 4"
+            }
+        ],
+        "05-national-day-96": [
+            {
+                "name": "05-national-day-96-f01",
+                "file": "videos/05-national-day-96/poster.jpg",
+                "sha256": "fff3e85268bcc26990bc83d2e677c7e34b68789c82199aaa10b369a7655cf329",
+                "width": 1200,
+                "height": 675,
+                "smallWidth": 640,
+                "smallHeight": 360,
+                "alt": "كليات العناية الطبية تحتفي باليوم الوطني السعودي الـ96 — فيديو"
+            }
+        ],
+        "06-fine-arts-society": [
+            {
+                "name": "06-fine-arts-society-f01",
+                "file": "images/06-fine-arts-society/01.jpg",
+                "sha256": "4e958a1630abbdc0275d905d6ef06acd037b97a718f3d5be0fd97d0b43caae28",
+                "width": 1280,
+                "height": 721,
+                "smallWidth": 640,
+                "smallHeight": 360,
+                "alt": "اتفاقية شراكة بين كليات العناية الطبية والجمعية السعودية للفنون التشكيلية — صورة 1"
+            },
+            {
+                "name": "06-fine-arts-society-f02",
+                "file": "images/06-fine-arts-society/02.jpg",
+                "sha256": "5210ff34a06d89efdb61d9d6725b16b08870934862027a9190d66b5df8945dd2",
+                "width": 1280,
+                "height": 721,
+                "smallWidth": 640,
+                "smallHeight": 360,
+                "alt": "اتفاقية شراكة بين كليات العناية الطبية والجمعية السعودية للفنون التشكيلية — صورة 2"
+            },
+            {
+                "name": "06-fine-arts-society-f03",
+                "file": "images/06-fine-arts-society/03.jpg",
+                "sha256": "b77e5bb6264608093852242244e9473326dd1c940eba6024672e8ffc3f632c46",
+                "width": 1280,
+                "height": 721,
+                "smallWidth": 640,
+                "smallHeight": 360,
+                "alt": "اتفاقية شراكة بين كليات العناية الطبية والجمعية السعودية للفنون التشكيلية — صورة 3"
+            }
+        ],
+        "07-ensan": [
+            {
+                "name": "07-ensan-f01",
+                "file": "images/07-ensan/01.jpg",
+                "sha256": "2a4e71a7853a9231f60ab10cec9916d6d8251e929227ddbd42a57ac74dcbb5d2",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360,
+                "alt": "اتفاقية تعاون بين كليات العناية الطبية وجمعية إنسان لدعم التعليم الجامعي — صورة 1"
+            },
+            {
+                "name": "07-ensan-f02",
+                "file": "images/07-ensan/02.jpg",
+                "sha256": "c17d8e5c3d2658c85708cd0df1fc1216233fdf42881f71dffa638b21ec4e66b7",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360,
+                "alt": "اتفاقية تعاون بين كليات العناية الطبية وجمعية إنسان لدعم التعليم الجامعي — صورة 2"
+            }
+        ],
+        "08-graduation": [
+            {
+                "name": "08-graduation-f01",
+                "file": "videos/08-graduation/poster.jpg",
+                "sha256": "7c504a00f3e7d75dab01590c16d81a5432bb2dafcefbdb49e26fc986d0c3b108",
+                "width": 1200,
+                "height": 675,
+                "smallWidth": 640,
+                "smallHeight": 360,
+                "alt": "حفل تخرج طلاب كليات العناية الطبية — فيديو"
+            }
+        ],
+        "09-trustees-meeting": [
+            {
+                "name": "09-trustees-meeting-f01",
+                "file": "images/09-trustees-meeting/01.jpg",
+                "sha256": "89b5356e8b59de47f7a79b70f4bb041f40797481a5e8e965ead380dfe665b6dd",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360,
+                "alt": "مجلس الأمناء بكليات العناية الطبية يعقد جلسته الثانية للعام 1447هـ — صورة 1"
+            },
+            {
+                "name": "09-trustees-meeting-f02",
+                "file": "images/09-trustees-meeting/02.jpg",
+                "sha256": "65ad101e63d2b2ddc1b73cf1919a58c8398b822ca1e700c76a4134e9ecdeb0b5",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360,
+                "alt": "مجلس الأمناء بكليات العناية الطبية يعقد جلسته الثانية للعام 1447هـ — صورة 2"
+            }
+        ],
+        "10-hajj-lecture": [
+            {
+                "name": "10-hajj-lecture-f01",
+                "file": "images/10-hajj-lecture/01.jpg",
+                "sha256": "648eb39e1fe2b73a468e1e79216c6ae40ce66e9c5ba137ea05add11f38f324c5",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360,
+                "alt": "محاضرة «تميّز الخدمات الصحية في موسم الحج» في كليات العناية الطبية — صورة 1"
+            },
+            {
+                "name": "10-hajj-lecture-f02",
+                "file": "images/10-hajj-lecture/02.jpg",
+                "sha256": "bbbd90ec31cf90a580f7d3724eb7194b86e7ee4b5f0bbf70c8fb1c48c8f34388",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360,
+                "alt": "محاضرة «تميّز الخدمات الصحية في موسم الحج» في كليات العناية الطبية — صورة 2"
+            },
+            {
+                "name": "10-hajj-lecture-f03",
+                "file": "images/10-hajj-lecture/03.jpg",
+                "sha256": "b91c5c1ad67748f70b1e1e430dcb9b6d4188527d621131ea1700cef27bc54210",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360,
+                "alt": "محاضرة «تميّز الخدمات الصحية في موسم الحج» في كليات العناية الطبية — صورة 3"
+            }
+        ],
+        "11-uk-universities": [
+            {
+                "name": "11-uk-universities-f01",
+                "file": "images/11-uk-universities/01.jpg",
+                "sha256": "592f35949b7bdb329edd9afdcb795b0d3511188c5248dcd2cac4546c8735cdbc",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360,
+                "alt": "مشاركة كليات العناية الطبية في اجتماع الجامعات البريطانية مع الجامعات السعودية — صورة 1"
+            }
+        ],
+        "12-midtown-hospital": [
+            {
+                "name": "12-midtown-hospital-f01",
+                "file": "images/12-midtown-hospital/01.jpg",
+                "sha256": "48040a3060cd550089b0809f4eec6937c575526cba9f5d5defcdf5aee03c20d6",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360,
+                "alt": "اتفاقية تعاون بين كليات العناية الطبية ومستشفى ميدتاون في التدريب والتوظيف والبحث العلمي — صورة 1"
+            },
+            {
+                "name": "12-midtown-hospital-f02",
+                "file": "images/12-midtown-hospital/02.jpg",
+                "sha256": "f83bc6c6571efda2376d1ca9e5e60ca6228b455d5244f31d52f45862d411aadb",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360,
+                "alt": "اتفاقية تعاون بين كليات العناية الطبية ومستشفى ميدتاون في التدريب والتوظيف والبحث العلمي — صورة 2"
+            },
+            {
+                "name": "12-midtown-hospital-f03",
+                "file": "images/12-midtown-hospital/03.jpg",
+                "sha256": "eaf2b293ee247c2d448840eeffbe2805a8466b9d4b11dd07c9a5152d680d01b6",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360,
+                "alt": "اتفاقية تعاون بين كليات العناية الطبية ومستشفى ميدتاون في التدريب والتوظيف والبحث العلمي — صورة 3"
+            },
+            {
+                "name": "12-midtown-hospital-f04",
+                "file": "images/12-midtown-hospital/04.jpg",
+                "sha256": "c62f62c27f471314198ccdc27984c391079a05194f455e586321e65f3c8ec5a2",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360,
+                "alt": "اتفاقية تعاون بين كليات العناية الطبية ومستشفى ميدتاون في التدريب والتوظيف والبحث العلمي — صورة 4"
+            }
+        ],
+        "13-health-specialties": [
+            {
+                "name": "13-health-specialties-f01",
+                "file": "images/13-health-specialties/01.jpg",
+                "sha256": "44cb98d9017a3afd9598f871027fce786b4882bddbd4958b152f88e626733fcd",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360,
+                "alt": "كليات العناية الطبية تُكرَّم من الهيئة السعودية للتخصصات الصحية كشريك تدريبي — صورة 1"
+            }
+        ],
+        "14-mental-health-forum": [
+            {
+                "name": "14-mental-health-forum-f01",
+                "file": "images/14-mental-health-forum/01.jpg",
+                "sha256": "7363d0d8ea2dd21cbd6157b6c202fa36de127c92309da1e8364316215b4f29a5",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360,
+                "alt": "كليات العناية الطبية تستضيف المنتدى الثاني للتدريب والتعليم في الصحة النفسية وعلاج الإدمان — صورة 1"
+            },
+            {
+                "name": "14-mental-health-forum-f02",
+                "file": "images/14-mental-health-forum/02.jpg",
+                "sha256": "b778c894bcf974fdba4a52eb6bc6c39d7081dbcba7bc1c15114e92a7e794d851",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360,
+                "alt": "كليات العناية الطبية تستضيف المنتدى الثاني للتدريب والتعليم في الصحة النفسية وعلاج الإدمان — صورة 2"
+            },
+            {
+                "name": "14-mental-health-forum-f03",
+                "file": "images/14-mental-health-forum/03.jpg",
+                "sha256": "2a59f0fe00de9dc916ebaf9d6fbfcd6e37aadb28523de6055d3219c08aba9e04",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360,
+                "alt": "كليات العناية الطبية تستضيف المنتدى الثاني للتدريب والتعليم في الصحة النفسية وعلاج الإدمان — صورة 3"
+            },
+            {
+                "name": "14-mental-health-forum-f04",
+                "file": "images/14-mental-health-forum/04.jpg",
+                "sha256": "b365892fbd2d77ddc485eedf54ab1698f92843eaf11a7396f66cb381332727f1",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360,
+                "alt": "كليات العناية الطبية تستضيف المنتدى الثاني للتدريب والتعليم في الصحة النفسية وعلاج الإدمان — صورة 4"
+            }
+        ],
+        "15-military-medicine": [
+            {
+                "name": "15-military-medicine-f01",
+                "file": "images/15-military-medicine/01.jpg",
+                "sha256": "12ed9c0ce929856150b07ed82fadc547874ac3ad97e92e68f46bcc5726da4f69",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360,
+                "alt": "مشاركة كليات العناية الطبية في المؤتمر الدولي الرابع للطب العسكري — صورة 1"
+            },
+            {
+                "name": "15-military-medicine-f02",
+                "file": "images/15-military-medicine/02.jpg",
+                "sha256": "3f8e0eb5edafbc833292ab23ee1ceaf2bb14614fe12990e8dd88ffd04bc032df",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360,
+                "alt": "مشاركة كليات العناية الطبية في المؤتمر الدولي الرابع للطب العسكري — صورة 2"
+            }
+        ],
+        "16-moh-agreement": [
+            {
+                "name": "16-moh-agreement-f01",
+                "file": "images/16-moh-agreement/01.jpg",
+                "sha256": "f9997d881d132b8e62844bbb02232ef4f92966b79719be744a063abddc21b390",
+                "width": 1280,
+                "height": 1600,
+                "smallWidth": 640,
+                "smallHeight": 800,
+                "alt": "اتفاقية تعاون بين كليات العناية الطبية ووكالة التخطيط والتحول بوزارة الصحة — صورة 1"
+            }
+        ],
+        "17-biopac": [
+            {
+                "name": "17-biopac-f01",
+                "file": "images/17-biopac/01.jpg",
+                "sha256": "240d317a609667d07a7e321ed0395106aa2b48c5f567ac596a486939cc71252d",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360,
+                "alt": "كليات العناية توفّر أحدث أجهزة الهندسة الطبية الحيوية من BIOPAC لطلابها — صورة 1"
+            },
+            {
+                "name": "17-biopac-f02",
+                "file": "images/17-biopac/02.jpg",
+                "sha256": "4533ddb18a2e9a88715797c13228f6bc8540ef51798f752b98dc26fbfe3b6d3e",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360,
+                "alt": "كليات العناية توفّر أحدث أجهزة الهندسة الطبية الحيوية من BIOPAC لطلابها — صورة 2"
+            }
+        ],
+        "18-mandoura-visit": [
+            {
+                "name": "18-mandoura-visit-f01",
+                "file": "images/18-mandoura-visit/01.jpg",
+                "sha256": "bfec5ac4d6bca9edbf30d980472b0d0e4981a6d18a69516b129e9dab124955b6",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360,
+                "alt": "زيارة اللواء الطبيب ياسر بن حسين مندورة إلى كليات العناية الطبية — صورة 1"
+            },
+            {
+                "name": "18-mandoura-visit-f02",
+                "file": "images/18-mandoura-visit/02.jpg",
+                "sha256": "bfa7c881dfbbc07b57661851460e142b2a61aecebcfae5519f3ee2284f13458c",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360,
+                "alt": "زيارة اللواء الطبيب ياسر بن حسين مندورة إلى كليات العناية الطبية — صورة 2"
+            },
+            {
+                "name": "18-mandoura-visit-f03",
+                "file": "images/18-mandoura-visit/03.jpg",
+                "sha256": "dfab7c8c0b0abccc312c11e94c2da6c8a4ebf8b80da736a51e3e10a3dc8941b0",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360,
+                "alt": "زيارة اللواء الطبيب ياسر بن حسين مندورة إلى كليات العناية الطبية — صورة 3"
+            },
+            {
+                "name": "18-mandoura-visit-f04",
+                "file": "images/18-mandoura-visit/04.jpg",
+                "sha256": "2f2f356f5af4046ae3567bd865cbd1d9371d29a4cd1010913a31f32369b5b507",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360,
+                "alt": "زيارة اللواء الطبيب ياسر بن حسين مندورة إلى كليات العناية الطبية — صورة 4"
+            }
+        ],
+        "19-accreditation": [
+            {
+                "name": "19-accreditation-f01",
+                "file": "images/19-accreditation/01.jpg",
+                "sha256": "e51d495a5b0c95e3a8e2d1bc1f404a22e448a9adf41eb77115fae118660cee64",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360,
+                "alt": "توقيع عقد تنفيذ مشروع الاعتماد المؤسسي لثلاث كليات من كليات العناية الطبية — صورة 1"
+            },
+            {
+                "name": "19-accreditation-f02",
+                "file": "images/19-accreditation/02.jpg",
+                "sha256": "8b8af60ddb10606bcdab209a614c13e2ecd7cd58df3b17285acfe93414ce2aa3",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360,
+                "alt": "توقيع عقد تنفيذ مشروع الاعتماد المؤسسي لثلاث كليات من كليات العناية الطبية — صورة 2"
+            },
+            {
+                "name": "19-accreditation-f03",
+                "file": "images/19-accreditation/03.jpg",
+                "sha256": "b9d012341b7d981d92a7f23d43937270c175952c879c8aa984b2052f457d2976",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360,
+                "alt": "توقيع عقد تنفيذ مشروع الاعتماد المؤسسي لثلاث كليات من كليات العناية الطبية — صورة 3"
+            }
+        ],
+        "20-edgy-global": [
+            {
+                "name": "20-edgy-global-f01",
+                "file": "images/20-edgy-global/01.jpg",
+                "sha256": "fd891cfe7648ccc9e29762d5e937fa286e4b0de79db761ffd4c987b8ccb7439f",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360,
+                "alt": "شراكة عالمية بين كليات العناية الطبية وEdgy Global Management Group في الطب الرياضي — صورة 1"
+            },
+            {
+                "name": "20-edgy-global-f02",
+                "file": "images/20-edgy-global/02.jpg",
+                "sha256": "4bd78bbca7682fc107f021eb0595804efbb59fb8fce68f2c1ae3a1217cfc08c0",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360,
+                "alt": "شراكة عالمية بين كليات العناية الطبية وEdgy Global Management Group في الطب الرياضي — صورة 2"
+            },
+            {
+                "name": "20-edgy-global-f03",
+                "file": "images/20-edgy-global/03.jpg",
+                "sha256": "8bec0005e811d5c72039fa1b5905c799afa3482e5c6c1c48325452c025088182",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360,
+                "alt": "شراكة عالمية بين كليات العناية الطبية وEdgy Global Management Group في الطب الرياضي — صورة 3"
+            },
+            {
+                "name": "20-edgy-global-f04",
+                "file": "images/20-edgy-global/04.jpg",
+                "sha256": "6ffd075716b522075a10ed0d0ff9ccafbf5f091f35043983d0ad08e7fa8e5312",
+                "width": 1280,
+                "height": 720,
+                "smallWidth": 640,
+                "smallHeight": 360,
+                "alt": "شراكة عالمية بين كليات العناية الطبية وEdgy Global Management Group في الطب الرياضي — صورة 4"
+            }
+        ]
+    }
+}

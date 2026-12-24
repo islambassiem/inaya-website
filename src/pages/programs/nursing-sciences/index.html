@@ -1,0 +1,133 @@
+<!-- @layout -->
+
+<!-- prettier-ignore -->
+<main id="main-content" tabindex="-1">
+    <!-- @include partials/page-hero.html -->
+    <section class="section band-white" id="overview" aria-labelledby="overview-h">
+        <div class="wrap">
+            <header class="sec-head">
+                <div class="t">
+                    <h2 id="overview-h">وصف الكلية</h2>
+                </div>
+            </header>
+            <div class="overview-split">
+                <div class="statement statement-paper">
+                    <p>
+                        تأسست كلية علوم التمريض عام 2011 كأحد الأقسام الأكاديمية في كليات العناية الطبية، وشهدت
+                        تطورًا حتى أصبحت عام 2022 كلية مستقلة متكاملة تضم أربعة أقسام أكاديمية. وتمنح الكلية
+                        درجة البكالوريوس في التمريض العام من خلال برنامج أكاديمي يجمع بين التعليم النظري
+                        والتدريب العملي والتطبيقي، ويسهم في إعداد كوادر تمريضية مؤهلة وفق المعايير المهنية، مع
+                        التركيز على جودة التعليم والاعتماد الأكاديمي، والتوسع في الدراسات العليا والبحث العلمي
+                        بما يلبي احتياجات القطاع الصحي في المملكة.
+                    </p>
+                </div>
+                <div class="facts-band">
+                    <dl>
+                        <div class="fact">
+                            <dt>سنة التأسيس</dt>
+                            <dd class="num">2011 · 2022</dd>
+                        </div>
+                        <div class="fact">
+                            <dt>عدد البرامج</dt>
+                            <dd class="num">{{childCount}}</dd>
+                        </div>
+                    </dl>
+                </div>
+            </div>
+            <!-- @program-photo college-nursing -->
+        </div>
+    </section>
+    <section class="section band-paper" id="departments" aria-labelledby="departments-h">
+        <div class="wrap">
+            <header class="sec-head">
+                <div class="t">
+                    <h2 id="departments-h">الأقسام الأكاديمية</h2>
+                </div>
+            </header>
+            <div class="prose">
+                <p>وتضم الكلية أربعة أقسام أكاديمية رئيسية:</p>
+            </div>
+            <!-- @children -->
+        </div>
+    </section>
+    <!-- @labs college-nursing -->
+    <section class="section band-white" id="team" aria-labelledby="faculty">
+        <div class="wrap">
+            <header class="sec-head">
+                <div class="t">
+                    <h2 id="faculty">أعضاء هيئة التدريس</h2>
+                </div>
+            </header>
+            <!-- @coordinator college-nursing -->
+            <!-- @faculty college-nursing -->
+        </div>
+    </section>
+    <section class="section band-white" id="study-plan" aria-labelledby="study-plan-h">
+        <div class="wrap">
+            <header class="sec-head">
+                <div class="t">
+                    <h2 id="study-plan-h">الخطة الدراسية</h2>
+                </div>
+            </header>
+            <div class="plan">{{planFiles:college-nursing}}</div>
+        </div>
+    </section>
+    <!-- @apply band -->
+    <!-- @include partials/endings/college.html -->
+    <script type="application/ld+json" data-page-graph>
+        [
+            {
+                "@type": "CollegeOrUniversity",
+                "@id": "#college",
+                "name": "كلية علوم التمريض",
+                "foundingDate": "2022",
+                "parentOrganization": "#org"
+            },
+            {
+                "@type": "ItemList",
+                "@id": "#departments",
+                "name": "الأقسام الأكاديمية",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "قسم إدارة وتعليم التمريض",
+                        "url": "/programs/nursing-sciences/nursing-administration-education/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "قسم التمريض الباطني والجراحي",
+                        "url": "/programs/nursing-sciences/medical-surgical-nursing/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 3,
+                        "name": "قسم تمريض صحة المجتمع والصحة النفسية والعقلية",
+                        "url": "/programs/nursing-sciences/community-mental-health-nursing/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 4,
+                        "name": "قسم تمريض الأمومة والطفولة",
+                        "url": "/programs/nursing-sciences/maternity-child-nursing/"
+                    }
+                ]
+            },
+            {
+                "@type": "EducationalOccupationalProgram",
+                "@id": "#program",
+                "name": "التمريض العام",
+                "alternateName": ["Nursing", "BSN"],
+                "provider": "#college",
+                "educationalCredentialAwarded": "بكالوريوس",
+                "offers": {
+                    "@type": "Offer",
+                    "name": "البرنامج الاكاديمي لكل فصل دراسي",
+                    "price": 27500,
+                    "priceCurrency": "SAR"
+                }
+            }
+        ]
+    </script>
+</main>

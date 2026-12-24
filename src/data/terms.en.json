@@ -1,0 +1,702 @@
+{
+  "updated": "2026-11-03",
+  "organization": {
+    "ar": "كليات العناية الطبية",
+    "en": "Inaya Medical Colleges"
+  },
+  "colleges": [
+    {
+      "id": "college-ams",
+      "ar": "كلية العلوم الطبية التطبيقية",
+      "en": "College of Applied Medical Sciences"
+    },
+    {
+      "id": "college-his",
+      "ar": "كلية نظم المعلومات الصحية",
+      "en": "College of Health Information Systems"
+    },
+    {
+      "id": "college-nursing",
+      "ar": "كلية علوم التمريض",
+      "en": "College of Nursing Sciences"
+    },
+    {
+      "id": "graduate",
+      "ar": "الدراسات العليا",
+      "en": "Graduate Programs"
+    }
+  ],
+  "programmes": [
+    {
+      "id": "first-year",
+      "ar": "السنة الأولى المشتركة والعلوم الطبية الأساسية",
+      "en": "Common First Year and Basic Medical Sciences"
+    },
+    {
+      "id": "prog-nmt",
+      "ar": "تقنيات الطب النووي",
+      "en": "Nuclear Medicine Technologies"
+    },
+    {
+      "id": "prog-cls",
+      "ar": "علوم المختبرات الإكلينيكية",
+      "en": "Clinical Laboratory Sciences"
+    },
+    {
+      "id": "prog-bmt",
+      "ar": "التقنية الطبية الحيوية",
+      "en": "Biomedical Technology"
+    },
+    {
+      "id": "prog-rt",
+      "ar": "العلاج التنفسي",
+      "en": "Respiratory Therapy"
+    },
+    {
+      "id": "prog-dhc",
+      "ar": "صحة الفم والأسنان",
+      "en": "Dental Health Care"
+    },
+    {
+      "id": "prog-ems",
+      "ar": "الخدمات الطبية الطارئة",
+      "en": "Emergency Medical Services"
+    },
+    {
+      "id": "prog-rad",
+      "ar": "العلوم الإشعاعية",
+      "en": "Radiological Sciences"
+    },
+    {
+      "id": "prog-hi",
+      "ar": "المعلوماتية الصحية",
+      "en": "Health Informatics"
+    },
+    {
+      "id": "prog-ha",
+      "ar": "الإدارة الصحية",
+      "en": "Health Administration"
+    },
+    {
+      "id": "college-nursing-programme",
+      "ar": "التمريض العام",
+      "en": "General Nursing"
+    },
+    {
+      "id": "grad-nmt",
+      "ar": "ماجستير العلوم في تقنيات الطب النووي",
+      "en": "Master of Science in Nuclear Medicine Technology"
+    },
+    {
+      "id": "grad-rt",
+      "ar": "ماجستير العلوم في العلاج التنفسي",
+      "en": "Master of Science in Respiratory Therapy"
+    },
+    {
+      "id": "grad-cls",
+      "ar": "ماجستير العلوم في علوم المختبرات الإكلينيكية",
+      "en": "Master of Science in Clinical Laboratory Sciences"
+    },
+    {
+      "id": "prog-nursing-bridging",
+      "ar": "تجسيير التمريض",
+      "en": "Nursing Bridging Program"
+    }
+  ],
+  "tracks": [
+    {
+      "ar": "مكافحة العدوى والوقاية منها",
+      "en": "Infection Prevention and Control"
+    },
+    {
+      "ar": "علم الأحياء الدقيقة السريري",
+      "en": "Clinical Microbiology"
+    },
+    {
+      "ar": "الكيمياء السريرية",
+      "en": "Clinical Chemistry"
+    },
+    {
+      "ar": "علم أمراض الدم",
+      "en": "Hematology"
+    }
+  ],
+  "departments": [
+    {
+      "id": "dept-nur-admin-edu",
+      "ar": "قسم إدارة وتعليم التمريض",
+      "en": "Nursing Administration and Education"
+    },
+    {
+      "id": "dept-nur-medsurg",
+      "ar": "قسم التمريض الباطني والجراحي",
+      "en": "Medical-Surgical Nursing"
+    },
+    {
+      "id": "dept-nur-community",
+      "ar": "قسم تمريض صحة المجتمع والصحة النفسية والعقلية",
+      "en": "Community and Mental Health Nursing"
+    },
+    {
+      "id": "dept-nur-mch",
+      "ar": "قسم تمريض الأمومة والطفولة",
+      "en": "Maternity and Child Nursing"
+    }
+  ],
+  "units": [
+    {
+      "id": "unit-alumni",
+      "ar": "وحدة الخريجين والإرشاد المهني",
+      "en": "Alumni and Career Guidance Unit"
+    },
+    {
+      "id": "unit-activities",
+      "ar": "وحدة النشاط الطلابي",
+      "en": "Student Activities Unit"
+    },
+    {
+      "id": "clinical-training",
+      "ar": "وحدة التدريب الإكلينيكي والامتياز",
+      "en": "Internship & Clinical Training Unit (ICTU)"
+    },
+    {
+      "id": "unit-development",
+      "ar": "وحدة التطوير المهني",
+      "en": "Professional Development Unit"
+    },
+    {
+      "id": "unit-research",
+      "ar": "وحدة البحث العلمي",
+      "en": "Scientific Research, Development & Innovation Unit"
+    },
+    {
+      "id": "unit-advising",
+      "ar": "وحدة الإرشاد الأكاديمي",
+      "en": "Academic Advising and Counseling Unit"
+    },
+    {
+      "id": "unit-data",
+      "ar": "وحدة البيانات والبحوث المؤسسية",
+      "en": "Data and Institutional Research Unit"
+    },
+    {
+      "id": "unit-quality",
+      "ar": "وحدة الجودة والاعتماد",
+      "en": "Quality & Accreditation Unit"
+    },
+    {
+      "id": "unit-community",
+      "ar": "وحدة الشراكة المجتمعية",
+      "en": "Community Partnership Unit"
+    },
+    {
+      "id": "unit-marketing",
+      "ar": "وحدة التسويق والعلاقات العامة والإعلام",
+      "en": "Marketing & Public Relations Unit"
+    },
+    {
+      "id": "unit-risk",
+      "ar": "وحدة إدارة المخاطر",
+      "en": "Risk Management Unit"
+    },
+    {
+      "id": "unit-events",
+      "ar": "وحدة إدارة الفعاليات والمناسبات",
+      "en": "Event & Ceremonies Unit"
+    },
+    {
+      "id": "unit-elearning",
+      "ar": "وحدة التعليم الإلكتروني",
+      "en": "E-learning Unit"
+    },
+    {
+      "id": "unit-strategy",
+      "ar": "وحدة التخطيط الاستراتيجي",
+      "en": "Strategic Planning Unit"
+    },
+    {
+      "id": "unit-audit",
+      "ar": "وحدة التدقيق الداخلي",
+      "en": "Internal Auditing Unit"
+    },
+    {
+      "id": "unit-teaching",
+      "ar": "وحدة التعليم والتعلم",
+      "en": "Teaching & Learning Unit"
+    },
+    {
+      "id": "unit-awareness",
+      "ar": "وحدة التوعية الفكرية",
+      "en": "Intellectual Awareness Unit"
+    }
+  ],
+  "pages": [
+    {
+      "id": "home",
+      "ar": "الرئيسية",
+      "en": "Home"
+    },
+    {
+      "id": "about",
+      "ar": "من نحن",
+      "en": "About"
+    },
+    {
+      "id": "accreditations",
+      "ar": "الاعتمادات الأكاديمية",
+      "en": "Academic Accreditations"
+    },
+    {
+      "id": "leadership",
+      "ar": "الإدارة",
+      "en": "Leadership"
+    },
+    {
+      "id": "programs",
+      "ar": "البرامج الأكاديمية",
+      "en": "Academic Programs"
+    },
+    {
+      "id": "study-plans",
+      "ar": "الخطط الدراسية",
+      "en": "Study Plans"
+    },
+    {
+      "id": "academic-affairs",
+      "ar": "الشؤون الأكاديمية والطلابية",
+      "en": "Academic and Student Affairs"
+    },
+    {
+      "id": "academic-advising",
+      "ar": "الإرشاد الأكاديمي",
+      "en": "Academic Advising"
+    },
+    {
+      "id": "academic-calendar",
+      "ar": "التقويم الأكاديمي",
+      "en": "Academic Calendar"
+    },
+    {
+      "id": "admission",
+      "ar": "القبول والتسجيل",
+      "en": "Admission and Registration"
+    },
+    {
+      "id": "payment",
+      "ar": "الرسوم الدراسية",
+      "en": "Tuition"
+    },
+    {
+      "id": "units",
+      "ar": "الوحدات",
+      "en": "Units"
+    },
+    {
+      "id": "library",
+      "ar": "المكتبة",
+      "en": "Library"
+    },
+    {
+      "id": "careers",
+      "ar": "التوظيف",
+      "en": "Careers"
+    },
+    {
+      "id": "contact",
+      "ar": "تواصل معنا",
+      "en": "Contact Us"
+    }
+  ],
+  "labs": [
+    {
+      "id": "bmt-maintenance-workshop",
+      "ar": "معمل ورشة الصيانة",
+      "en": "Maintenance Workshop Lab"
+    },
+    {
+      "id": "bmt-circuits-fundamentals",
+      "ar": "معمل اساسيات الدوائر الكهربية",
+      "en": "Electronic Lab"
+    },
+    {
+      "id": "bmt-electronics",
+      "ar": "معمل الإلكترونيات",
+      "en": "Electronic Lab"
+    },
+    {
+      "id": "bmt-design-manufacturing",
+      "ar": "معمل التصميم والتصنيع",
+      "en": "Design and manufacturing Lab"
+    },
+    {
+      "id": "bmt-biomedical-measurements",
+      "ar": "معمل القياسات الحيوية الطبية",
+      "en": "Biomedical Measurements Lab"
+    },
+    {
+      "id": "bmt-computer-lab",
+      "ar": "معمل الحاسب الآلي",
+      "en": "Computer Lab"
+    },
+    {
+      "id": "fy-biology",
+      "ar": "معمل علم الأحياء",
+      "en": "Biology Lab"
+    },
+    {
+      "id": "fy-chemistry",
+      "ar": "معمل علم الكيمياء",
+      "en": "Chemistry Lab"
+    },
+    {
+      "id": "fy-physics",
+      "ar": "معمل الفيزياء العامة",
+      "en": "General Physics Lab"
+    },
+    {
+      "id": "fy-computer-lab",
+      "ar": "معمل علم الحاسب الآلي",
+      "en": "Computer Lab"
+    },
+    {
+      "id": "fy-anatomy-histology",
+      "ar": "معمل علم التشريح والأجنة والأنسجة",
+      "en": "Anatomy, Embryology and Histology Lab"
+    },
+    {
+      "id": "fy-physiology",
+      "ar": "معمل علم وظائف الأعضاء",
+      "en": "Physiology Lab"
+    },
+    {
+      "id": "fy-biochemistry",
+      "ar": "معمل الكيمياء الحيوية",
+      "en": "Biochemistry Lab"
+    },
+    {
+      "id": "rad-conventional-xray",
+      "ar": "معمل الأشعة التشخصية",
+      "en": "Conventional X-ray Machine"
+    },
+    {
+      "id": "rad-processing-reader",
+      "ar": "معمل معالجة اسس الصور الأشعاعية",
+      "en": "Computerized Processing Reader"
+    },
+    {
+      "id": "rad-angio-emergency",
+      "ar": "محطة عمل فحوصات",
+      "en": "Angiographic and Emergency Work station"
+    },
+    {
+      "id": "rad-anatomy-workstation",
+      "ar": "محطة تدريب",
+      "en": "Radiographic Anatomy Work station"
+    },
+    {
+      "id": "rad-ultrasound-simulator",
+      "ar": "جهاز موجات فوق الصوتية",
+      "en": "Soni Sim Ultra-Sound Simulator For Emergency Cases and pathology"
+    },
+    {
+      "id": "rad-ct-simulator",
+      "ar": "معمل محاكاة للأشعة المقطعية",
+      "en": "Computed Tomography Simulator"
+    },
+    {
+      "id": "rad-mri-simulator",
+      "ar": "معمل محاكاة للرنين المغنطيسي",
+      "en": "Magnetic Resonance Imaging Simulator"
+    },
+    {
+      "id": "dhc-infection-control",
+      "ar": "غرفة مكافحة العدوى",
+      "en": "Infection Control Room"
+    },
+    {
+      "id": "dhc-phantom-lab",
+      "ar": "معمل المحاكاة",
+      "en": "Phantom Lab"
+    },
+    {
+      "id": "dhc-hygiene-clinic",
+      "ar": "عيادة صحة الفم والأسنان",
+      "en": "Dental Hygiene Clinic"
+    },
+    {
+      "id": "dhc-pouring-room",
+      "ar": "معمل الصب",
+      "en": "Pouring Room"
+    },
+    {
+      "id": "rt-mechanical-ventilation",
+      "ar": "معمل التنفس الالي",
+      "en": "Mechanical Ventilation Lab"
+    },
+    {
+      "id": "rt-simulation-lab",
+      "ar": "معمل المحاكاة",
+      "en": "Simulation Lab"
+    },
+    {
+      "id": "nmt-gamma-camera",
+      "ar": "جهاز الجاما كاميرا",
+      "en": "Gamma Camera"
+    },
+    {
+      "id": "nmt-computer-workstations",
+      "ar": "اجهزة الكمبيوتر الملحقة بجهاز الجاما كاميرا",
+      "en": "Gamma Camera Workstations"
+    },
+    {
+      "id": "nmt-radiopharmacy",
+      "ar": "جهاز التدريب على تحضير المواد المشعة",
+      "en": "Radiopharmacy Preparation Training Device"
+    },
+    {
+      "id": "nmt-dose-measurement",
+      "ar": "اجهزة قياس وتحضير المواد المشعة",
+      "en": "Radioactive Material Measurement and Preparation Devices"
+    },
+    {
+      "id": "ems-field-equipment",
+      "ar": "الأدوات والأجهزة الميدانية",
+      "en": "Field Equipment and Devices"
+    },
+    {
+      "id": "ems-high-fidelity-simulation",
+      "ar": "محاكاة عالية الواقعية",
+      "en": "High-Fidelity Simulation"
+    },
+    {
+      "id": "cls-histopathology",
+      "ar": "مختبر الأنسجة المريضة و الخلايا",
+      "en": "Histopathology, and Cytology lab"
+    },
+    {
+      "id": "cls-clinical-biochemistry",
+      "ar": "مختبر الكيمياء الحيوية السريرية",
+      "en": "Clinical Biochemistry lab"
+    },
+    {
+      "id": "cls-microbiology",
+      "ar": "مختبر الأحياء الدقيقة",
+      "en": "Microbiology lab"
+    },
+    {
+      "id": "hi-computer-lab",
+      "ar": "معمل الحاسب الآلي",
+      "en": "Computer lab"
+    },
+    {
+      "id": "nur-medsurg",
+      "ar": "معامل قسم التمريض الباطني والجراحي",
+      "en": "Medical-Surgical Nursing Laboratories"
+    },
+    {
+      "id": "nur-mch",
+      "ar": "معمل تمريض الأمومة والطفولة",
+      "en": "Maternity and Child Nursing Laboratory"
+    },
+    {
+      "id": "nur-simulation",
+      "ar": "معمل المحاكاة التمريضية",
+      "en": "Nursing Simulation Laboratory"
+    }
+  ],
+  "roles": [
+    {
+      "ar": "أ.",
+      "en": "Mr."
+    },
+    {
+      "ar": "د.",
+      "en": "Dr."
+    },
+    {
+      "ar": "أ.د.",
+      "en": "Prof."
+    }
+  ],
+  "terms": [
+    {
+      "ar": "الخطة الدراسية",
+      "en": "Degree Plan"
+    },
+    {
+      "ar": "الخطط الدراسية",
+      "en": "Study Plans"
+    },
+    {
+      "ar": "المستوى",
+      "en": "Level"
+    },
+    {
+      "ar": "المقرر",
+      "en": "Course"
+    },
+    {
+      "ar": "رمز المقرر",
+      "en": "Course Code"
+    },
+    {
+      "ar": "الساعات المعتمدة",
+      "en": "Credit Hours"
+    },
+    {
+      "ar": "المتطلب السابق",
+      "en": "Prerequisite"
+    },
+    {
+      "ar": "المتطلب المتزامن",
+      "en": "Co-requisite"
+    },
+    {
+      "ar": "نظري",
+      "en": "Theory"
+    },
+    {
+      "ar": "عملي",
+      "en": "Practical"
+    },
+    {
+      "ar": "سريري",
+      "en": "Clinical"
+    },
+    {
+      "ar": "الفصل الدراسي",
+      "en": "Semester"
+    },
+    {
+      "ar": "الدرجة",
+      "en": "Degree"
+    },
+    {
+      "ar": "برنامج",
+      "en": "Program"
+    },
+    {
+      "ar": "قسم أكاديمي",
+      "en": "Academic Department"
+    },
+    {
+      "ar": "وحدة",
+      "en": "Unit"
+    },
+    {
+      "ar": "معمل",
+      "en": "Lab"
+    },
+    {
+      "ar": "غرفة",
+      "en": "Room"
+    },
+    {
+      "ar": "عيادة",
+      "en": "Clinic"
+    },
+    {
+      "ar": "محطة عمل",
+      "en": "Workstation"
+    },
+    {
+      "ar": "التقويم الأكاديمي",
+      "en": "Academic Calendar"
+    },
+    {
+      "ar": "التسجيل في المقررات",
+      "en": "Registration of Courses"
+    },
+    {
+      "ar": "بداية الفصل الدراسي",
+      "en": "Beginning of the Semester"
+    },
+    {
+      "ar": "الإضافة والحذف",
+      "en": "Addition & Drop of Courses"
+    },
+    {
+      "ar": "الانسحاب من الفصل أو المقررات",
+      "en": "Withdrawal of Semester or Courses"
+    },
+    {
+      "ar": "الاختبارات الفصلية",
+      "en": "Midterm Assessment"
+    },
+    {
+      "ar": "الحرمان من الاختبار النهائي",
+      "en": "Denial from Final Exams"
+    },
+    {
+      "ar": "الاختبارات النهائية",
+      "en": "Final Exams"
+    },
+    {
+      "ar": "إجازة منتصف العام",
+      "en": "Mid-Year Vacation"
+    },
+    {
+      "ar": "إجازة الصيف",
+      "en": "Summer Vacation"
+    }
+  ],
+  "documents": {
+    "downloadAr": {
+      "ar": "عربي",
+      "en": "Arabic"
+    },
+    "downloadEn": {
+      "ar": "إنجليزي",
+      "en": "English"
+    },
+    "arabicDocument": {
+      "ar": "عربي",
+      "en": "Arabic"
+    },
+    "pdf": {
+      "ar": "PDF",
+      "en": "PDF"
+    }
+  },
+  "notices": {
+    "externalSite": "(external site)"
+  },
+  "microcopy": {
+    "skipToContent": {
+      "ar": "تخط إلى المحتوى الرئيسي",
+      "en": "Skip to main content"
+    },
+    "learnMore": {
+      "ar": "اعرف المزيد",
+      "en": "Learn More"
+    },
+    "explorePrograms": {
+      "ar": "استكشف البرامج",
+      "en": "Explore Programs"
+    },
+    "readMore": {
+      "ar": "اقرأ المزيد",
+      "en": "Read More"
+    },
+    "mainNav": {
+      "ar": "التنقل الرئيسي",
+      "en": "Main navigation"
+    },
+    "openMenu": {
+      "ar": "فتح القائمة",
+      "en": "Open menu"
+    },
+    "closeMenu": {
+      "ar": "إغلاق القائمة",
+      "en": "Close menu"
+    },
+    "breadcrumb": {
+      "ar": "مسار التصفح",
+      "en": "Breadcrumb"
+    },
+    "languageSwitch": {
+      "ar": "تغيير اللغة",
+      "en": "Change language"
+    }
+  }
+}

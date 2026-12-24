@@ -1,0 +1,81 @@
+
+@media print {
+    .site-header,
+    .mobile-nav,
+    .site-footer,
+    .wa-fab,
+    .tour-dock,
+    .skip-link,
+    .crumbs,
+    .toc,
+    .siblings,
+    .final,
+    .next-steps {
+        display: none !important;
+    }
+
+    body {
+        background: var(--white);
+        color: var(--ink);
+    }
+
+    a {
+        color: var(--ink);
+        text-decoration: underline;
+    }
+
+    .hero .hero-media {
+        display: none;
+    }
+
+    .page-hero {
+        min-height: 0;
+        height: auto;
+    }
+
+    .table-scroll {
+        overflow: visible !important;
+        border: 0;
+    }
+
+    .table {
+        min-width: 0;
+        width: 100%;
+        font-size: 8.5pt;
+    }
+
+    .table th,
+    .table td {
+        padding: 0.3rem 0.4rem;
+    }
+
+    .table th[scope="row"] {
+        position: static;
+    }
+
+    details::details-content {
+        content-visibility: visible !important;
+    }
+
+    details > summary .chev,
+    details > summary .acc-chev {
+        display: none;
+    }
+
+    .plan-track,
+    tr,
+    img,
+    figure {
+        break-inside: avoid;
+    }
+
+    h1,
+    h2,
+    h3 {
+        break-after: avoid;
+    }
+
+    @page {
+        margin: 12mm;
+    }
+}

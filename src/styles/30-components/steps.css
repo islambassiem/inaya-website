@@ -1,0 +1,208 @@
+
+.steps {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: clamp(0.8rem, 1.4vw, 1.1rem);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: none;
+}
+
+.steps:has(> :nth-child(7):last-child) {
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+}
+
+.step {
+    position: relative;
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 1.4rem 1.05rem;
+    text-align: center;
+}
+
+.step::after {
+    content: "";
+    position: absolute;
+    inset-block-start: 50%;
+    inset-inline-start: calc(clamp(0.8rem, 1.4vw, 1.1rem) * -1);
+    inline-size: clamp(0.8rem, 1.4vw, 1.1rem);
+    block-size: 1px;
+    background: var(--line-node);
+}
+
+.step:first-child::after {
+    display: none;
+}
+
+.step-n {
+    display: block;
+    font-family: var(--ff-display);
+    font-weight: 700;
+    font-size: 0.82rem;
+    letter-spacing: 0.08em;
+    color: var(--num-soft);
+}
+
+.step-ico {
+    display: block;
+    width: 46px;
+    height: 46px;
+    margin: 0.7rem auto 0.2rem;
+    color: var(--sky);
+}
+
+.step p {
+    margin-block-start: 0.45rem;
+    color: var(--ink-soft);
+    font-size: 0.9rem;
+    line-height: 1.75;
+}
+
+@media (width <= 1080px) {
+    .steps,
+    .steps:has(> :nth-child(7):last-child) {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1rem 1.6rem;
+    }
+
+    .steps:has(> :nth-child(7):last-child) {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .step::after {
+        display: none;
+    }
+}
+
+@media (width <= 520px) {
+    .steps {
+        display: block;
+        position: relative;
+        padding-inline-start: 0;
+    }
+
+    .steps::before {
+        content: "";
+        position: absolute;
+        inset-inline-start: 19.5px;
+        inset-block: 22px 18px;
+        inline-size: 1px;
+        background: linear-gradient(180deg, var(--rail-sea), var(--rail-light-soft));
+    }
+
+    .step {
+        display: grid;
+        grid-template-columns: 40px minmax(0, 1fr);
+        column-gap: 1.1rem;
+        align-items: start;
+        text-align: start;
+        background: none;
+        border: 0;
+        box-shadow: none;
+        padding: 0;
+    }
+
+    .step + .step {
+        margin-block-start: 1.7rem;
+    }
+
+    .step-n {
+        grid-row: 1;
+        grid-column: 1;
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        border: 1px solid var(--line-node);
+        background: var(--white);
+        color: var(--sky);
+        line-height: 38px;
+        text-align: center;
+        letter-spacing: 0;
+        box-shadow: var(--shadow-node);
+    }
+
+    .step-ico {
+        grid-row: 1;
+        grid-column: 2;
+        margin: 0;
+        width: 34px;
+        height: 34px;
+    }
+
+    .step p {
+        grid-column: 2;
+        margin-block-start: 0.3rem;
+    }
+}
+
+.steps.steps-rail {
+    display: block;
+    position: relative;
+    max-inline-size: 70ch;
+    padding-inline-start: 0;
+}
+
+.steps-rail::before {
+    content: "";
+    position: absolute;
+    inset-inline-start: 19.5px;
+    inset-block: 22px 18px;
+    inline-size: 1px;
+    background: linear-gradient(180deg, var(--rail-sea), var(--rail-light-soft));
+}
+
+.steps-rail > .step {
+    display: grid;
+    grid-template-columns: 40px minmax(0, 1fr);
+    column-gap: 1.1rem;
+    align-items: start;
+    text-align: start;
+    background: none;
+    border: 0;
+    box-shadow: none;
+    padding: 0;
+}
+
+.steps-rail > .step + .step {
+    margin-block-start: 1.5rem;
+}
+
+.steps-rail > .step::after {
+    display: none;
+}
+
+.steps-rail .step-n {
+    grid-row: 1;
+    grid-column: 1;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid var(--line-node);
+    background: var(--white);
+    color: var(--sky);
+    line-height: 38px;
+    text-align: center;
+    letter-spacing: 0;
+    box-shadow: var(--shadow-node);
+}
+
+.steps-rail .step-ico {
+    display: none;
+}
+
+.steps-rail .step p {
+    grid-row: 1;
+    grid-column: 2;
+    margin: 0;
+    padding-block-start: 0.4rem;
+    color: var(--ink);
+    font-size: var(--fs-body);
+}
+
+[data-tpl="inner"] .steps-rail > .step:is(:hover, :focus-within) {
+    background: none;
+    border-color: transparent;
+    box-shadow: none;
+}

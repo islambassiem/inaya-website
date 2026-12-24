@@ -1,0 +1,58 @@
+<!-- @layout -->
+
+<!-- prettier-ignore -->
+<main id="main-content" tabindex="-1">
+    <!-- @include partials/page-hero.html -->
+    <section class="section" id="overview" aria-labelledby="overview-h">
+        <div class="wrap">
+            <header class="sec-head">
+                <div class="t">
+                    <span class="eyebrow">تجريبي</span>
+                    <h2 id="overview-h">وصف الصفحة الأب</h2>
+                </div>
+            </header>
+            <div class="prose">
+                <p>
+                    صفحة أب تجريبية تشغّل التوجيه <code>@children</code> من سجل الصفحات: تُبنى بطاقات الأبناء من
+                    عنوان كل صفحة وملخصها، وتُوسم الصفحة الأب بنوع <code>CollectionPage</code> في بيانات
+                    JSON-LD.
+                </p>
+            </div>
+        </div>
+    </section>
+    <section class="section bg-paper" id="children" aria-labelledby="children-h">
+        <div class="wrap">
+            <header class="sec-head">
+                <div class="t">
+                    <span class="eyebrow">@children</span>
+                    <h2 id="children-h">البرامج</h2>
+                </div>
+            </header>
+            <!-- @children -->
+        </div>
+    </section>
+    <script type="application/ld+json" data-page-graph>
+        [
+            {
+                "@type": "ItemList",
+                "@id": "#children",
+                "name": "البرامج التجريبية",
+                "isPartOf": "#website",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "برنامج ألف",
+                        "url": "https://example.invalid/_styleguide/demo/program-a/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "برنامج باء",
+                        "url": "https://example.invalid/_styleguide/demo/program-b/"
+                    }
+                ]
+            }
+        ]
+    </script>
+</main>

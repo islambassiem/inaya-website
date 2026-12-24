@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="{{lang}}" dir="{{dir}}">
+    <head>
+        <!-- @include partials/head.html -->
+        {{slot:head-extra}}
+    </head>
+
+    <body>
+        <!-- @include partials/icons.svg.html -->
+        <a href="#main-content" class="skip-link">{{t:layout.skipLink}}</a>
+
+        <!-- @include partials/chrome/header.html -->
+        <!-- @include partials/chrome/mobile-nav.html -->
+
+        {{content}}
+
+        <!-- @include partials/chrome/footer.html -->
+        <!-- @include partials/scripts.html -->
+        {{slot:body-extra}}
+    </body>
+</html>

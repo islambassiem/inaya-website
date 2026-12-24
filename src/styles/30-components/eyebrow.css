@@ -1,0 +1,28 @@
+
+.eyebrow {
+    font-family: var(--ff-body);
+    font-weight: 600;
+    font-size: 0.82rem;
+    letter-spacing: 0.06em;
+    color: var(--sky);
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    text-transform: none;
+}
+
+.eyebrow::before {
+    content: "";
+    width: 26px;
+    height: 1px;
+    background: var(--light);
+    display: inline-block;
+}
+
+.eyebrow.on-dark {
+    color: var(--light-tint-1);
+}
+
+.eyebrow.on-dark::before {
+    background: var(--light);
+}

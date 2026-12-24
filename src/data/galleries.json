@@ -1,0 +1,274 @@
+{
+    "galleries": {
+        "unit-activities": {
+            "slug": "student-activities",
+            "source": "client archive «صور الانشطه الطلابيه.zip» (36 JPEG, 1.jpg … 36.jpg), received 2026-11-05",
+            "heading": {
+                "ar": "صور من الأنشطة",
+                "en": "Activity Photos"
+            },
+            "note": {
+                "ar": "للإطلاع على آخر أخبار وإعلانات الأنشطة الطلابية، من خلال زيارة الصفحة عبر منصة X",
+                "en": "For the latest Student Activities news and announcements, visit the page on X"
+            },
+            "account": {
+                "href": "https://x.com/InayaClub",
+                "handle": "@InayaClub"
+            },
+            "photos": [
+                {
+                    "file": "1.jpg",
+                    "alt": {
+                        "ar": "مجموعة من طلاب كليات العناية الطبية في جناح الكليات خلال إحدى الفعاليات",
+                        "en": "A group of Inaya Medical Colleges students at the colleges' stand during an event"
+                    }
+                },
+                {
+                    "file": "2.jpg",
+                    "alt": {
+                        "ar": "طلاب يقيسون السكر وضغط الدم لزوار نشاط توعوي صحي",
+                        "en": "Students checking blood sugar and blood pressure for visitors at a health awareness activity"
+                    }
+                },
+                {
+                    "file": "3.jpg",
+                    "alt": {
+                        "ar": "طلاب ومشرفون بجانب ركن توعوي عن مرض السكري",
+                        "en": "Students and supervisors beside a diabetes awareness stand"
+                    }
+                },
+                {
+                    "file": "4.jpg",
+                    "alt": {
+                        "ar": "طلاب في ركن توعوي داخل بهو الكليات",
+                        "en": "Students at an awareness stand in the colleges' hall"
+                    }
+                },
+                {
+                    "file": "5.jpg",
+                    "alt": {
+                        "ar": "طالب يشرح لأحد الزوار ملصقًا علميًا عن الكشف عن سرطان الجلد",
+                        "en": "A student explains a research poster on skin cancer detection to a visitor"
+                    }
+                },
+                {
+                    "file": "6.jpg",
+                    "alt": {
+                        "ar": "زوار يتجولون بين أركان معرض طلابي داخل الكليات",
+                        "en": "Visitors touring the stands of a student exhibition at the colleges"
+                    }
+                },
+                {
+                    "file": "7.jpg",
+                    "alt": {
+                        "ar": "طلاب يعرضون أجهزة طبية لزوار المعرض",
+                        "en": "Students demonstrating medical devices to exhibition visitors"
+                    }
+                },
+                {
+                    "file": "8.jpg",
+                    "alt": {
+                        "ar": "طلاب بجانب مشروع عن تصميم الأطراف الصناعية",
+                        "en": "Students beside a project on prosthetic limb design"
+                    }
+                },
+                {
+                    "file": "9.jpg",
+                    "alt": {
+                        "ar": "طالب يسحب الدم من متبرع في حملة للتبرع بالدم",
+                        "en": "A student draws blood from a donor during a blood donation drive"
+                    }
+                },
+                {
+                    "file": "10.jpg",
+                    "alt": {
+                        "ar": "ركن التسجيل في حملة للتبرع بالدم داخل الكليات",
+                        "en": "The registration desk of a blood donation drive at the colleges"
+                    }
+                },
+                {
+                    "file": "11.jpg",
+                    "alt": {
+                        "ar": "طالبان يلعبان كرة القدم الإلكترونية أمام شاشة",
+                        "en": "Two students playing a football video game in front of a screen"
+                    }
+                },
+                {
+                    "file": "12.jpg",
+                    "alt": {
+                        "ar": "طالب يلعب الشطرنج",
+                        "en": "A student playing chess"
+                    }
+                },
+                {
+                    "file": "13.jpg",
+                    "alt": {
+                        "ar": "طلاب يلعبون لعبة لوحية جماعية",
+                        "en": "Students playing a board game together"
+                    }
+                },
+                {
+                    "file": "14.jpg",
+                    "alt": {
+                        "ar": "طالبان بالزي التقليدي في ركن تراثي احتفالًا بيوم التأسيس",
+                        "en": "Two students in traditional dress at a heritage corner celebrating Founding Day"
+                    }
+                },
+                {
+                    "file": "15.jpg",
+                    "alt": {
+                        "ar": "طلاب بالزي التقليدي يحتفلون بيوم التأسيس",
+                        "en": "Students in traditional dress celebrating Founding Day"
+                    }
+                },
+                {
+                    "file": "16.jpg",
+                    "alt": {
+                        "ar": "ضيوف يتجولون بين أركان احتفال يوم التأسيس",
+                        "en": "Guests touring the stands of the Founding Day celebration"
+                    }
+                },
+                {
+                    "file": "17.jpg",
+                    "alt": {
+                        "ar": "طلاب في ركن تراثي ضمن احتفال يوم التأسيس",
+                        "en": "Students at a heritage corner during the Founding Day celebration"
+                    }
+                },
+                {
+                    "file": "18.jpg",
+                    "alt": {
+                        "ar": "فريق كرة قدم يحتفل بالكأس والميداليات بعد البطولة",
+                        "en": "A football team celebrating with the trophy and medals after a tournament"
+                    }
+                },
+                {
+                    "file": "19.jpg",
+                    "alt": {
+                        "ar": "تكريم اللاعبين بالميداليات في ختام بطولة كرة القدم",
+                        "en": "Players receiving medals at the close of a football tournament"
+                    }
+                },
+                {
+                    "file": "20.jpg",
+                    "alt": {
+                        "ar": "لاعبون يرفعون كأس البطولة",
+                        "en": "Players lifting the tournament trophy"
+                    }
+                },
+                {
+                    "file": "21.jpg",
+                    "alt": {
+                        "ar": "لاعب خلال مباراة كرة قدم",
+                        "en": "A player during a football match"
+                    }
+                },
+                {
+                    "file": "22.jpg",
+                    "alt": {
+                        "ar": "مشارك يرفع ميداليته بعد سباق جري",
+                        "en": "A participant holding up his medal after a running race"
+                    }
+                },
+                {
+                    "file": "23.jpg",
+                    "alt": {
+                        "ar": "ثلاثة مشاركين بميدالياتهم بعد سباق جري",
+                        "en": "Three participants with their medals after a running race"
+                    }
+                },
+                {
+                    "file": "24.jpg",
+                    "alt": {
+                        "ar": "ميدالية سباق جري",
+                        "en": "A running race medal"
+                    }
+                },
+                {
+                    "file": "25.jpg",
+                    "alt": {
+                        "ar": "طالبان يعرضان نماذج تشريحية في ركن توعوي عن أضرار التدخين",
+                        "en": "Two students presenting anatomical models at an awareness stand on the harms of smoking"
+                    }
+                },
+                {
+                    "file": "26.jpg",
+                    "alt": {
+                        "ar": "صورة جماعية لطالبات وطلاب ومنسوبين في إحدى قاعات الكليات",
+                        "en": "A group photo of students and staff in a hall at the colleges"
+                    }
+                },
+                {
+                    "file": "27.jpg",
+                    "alt": {
+                        "ar": "حضور في محاضرة داخل إحدى قاعات الكليات",
+                        "en": "Attendees at a talk in a hall at the colleges"
+                    }
+                },
+                {
+                    "file": "28.jpg",
+                    "alt": {
+                        "ar": "طالبات في جولة داخل إحدى القاعات",
+                        "en": "Students on a tour of a hall"
+                    }
+                },
+                {
+                    "file": "29.jpg",
+                    "alt": {
+                        "ar": "زوار في جولة داخل معرض",
+                        "en": "Visitors on a tour of an exhibition"
+                    }
+                },
+                {
+                    "file": "30.jpg",
+                    "alt": {
+                        "ar": "طلاب يعرضون أجهزة الرعاية التنفسية ودمى التدريب لزملائهم",
+                        "en": "Students demonstrating respiratory care devices and training manikins to fellow students"
+                    }
+                },
+                {
+                    "file": "31.jpg",
+                    "alt": {
+                        "ar": "طالب يشرح نموذجًا تعليميًا لزوار ركن الرعاية التنفسية",
+                        "en": "A student explains a teaching model to visitors at a respiratory care stand"
+                    }
+                },
+                {
+                    "file": "32.jpg",
+                    "alt": {
+                        "ar": "طلاب يتدربون على الإنعاش القلبي الرئوي باستخدام دمى تدريبية",
+                        "en": "Students practising CPR on training manikins"
+                    }
+                },
+                {
+                    "file": "33.jpg",
+                    "alt": {
+                        "ar": "نموذج تشريحي للرئتين في ركن الرعاية التنفسية",
+                        "en": "An anatomical model of the lungs at the respiratory care stand"
+                    }
+                },
+                {
+                    "file": "34.jpg",
+                    "alt": {
+                        "ar": "تكريم الفائزين في بطولة البادل",
+                        "en": "Winners being honoured at a padel tournament"
+                    }
+                },
+                {
+                    "file": "35.jpg",
+                    "alt": {
+                        "ar": "الفائزون في بطولة البادل بكؤوسهم مع منسوبي الكليات",
+                        "en": "Padel tournament winners with their trophies and college staff"
+                    }
+                },
+                {
+                    "file": "36.jpg",
+                    "alt": {
+                        "ar": "مباراة بادل في الملعب",
+                        "en": "A padel match on court"
+                    }
+                }
+            ]
+        }
+    }
+}

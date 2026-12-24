@@ -1,0 +1,128 @@
+<!-- @layout -->
+
+<!-- prettier-ignore -->
+<main id="main-content" tabindex="-1">
+    <!-- @include partials/page-hero.html -->
+    <section class="section band-white" id="overview" aria-labelledby="overview-h">
+        <div class="wrap">
+            <header class="sec-head">
+                <div class="t">
+                    <h2 id="overview-h">Program Description</h2>
+                </div>
+            </header>
+            <div class="overview-split">
+                <div class="prose desc-card">
+                    <p>
+                        Nuclear medicine is one of the specialties that plays a role in the diagnosis, follow-up
+                        and treatment of patients through a range of diagnostic and therapeutic examinations.
+                        The Nuclear Medicine Technologies (NMT) program at Inaya Medical Colleges was designed
+                        to provide students with knowledge, skills and values in the field of nuclear medicine.
+                    </p>
+                    <p>
+                        Nuclear medicine examinations use very small, defined amounts of radioactive materials,
+                        or radiopharmaceuticals, to examine organ function and structure in order to determine
+                        the severity of disease or treat a variety of conditions. Because nuclear medicine
+                        examinations can identify molecular activity within the body, they provide the ability
+                        to detect disease in its early stages as well as to follow the patient's immediate
+                        response after therapeutic interventions.
+                    </p>
+                </div>
+                <div class="program-aside">
+                    <aside class="quick-facts" id="study-plan" aria-labelledby="study-plan-h">
+                        <h3 id="study-plan-h">Study Plans</h3>
+                        <ul class="qf-list">
+                            <li class="qf-files">{{planFiles:prog-nmt}}</li>
+                        </ul>
+                    </aside>
+                    <aside class="accred-box" id="accreditation" aria-labelledby="accreditation-h">
+                        <h3 id="accreditation-h">Accreditation</h3>
+                        <a class="qf-link" href="/en/about/accreditations/#ahpgs">
+                            <span class="qf-ico" aria-hidden="true"
+                                ><svg viewBox="0 0 24 24" fill="none"><use href="#i-shield-check" /></svg
+                            ></span>
+                            <span>AHPGS Program Accreditation</span>
+                            <span class="go" aria-hidden="true"
+                                ><svg viewBox="0 0 12 12" fill="none"><use href="#i-go" /></svg
+                            ></span>
+                        </a>
+                    </aside>
+                    <!-- @apply aside -->
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section band-paper" id="objectives" aria-labelledby="objectives-h">
+        <div class="wrap">
+            <header class="sec-head">
+                <div class="t">
+                    <h2 id="objectives-h">Program Objectives</h2>
+                </div>
+            </header>
+            <!-- @program-photo prog-nmt -->
+            <ol class="obj-grid">
+                <li class="obj">
+                    <p>
+                        To prepare a nuclear medicine technology specialist with the knowledge, skills and
+                        values needed to practice the nuclear medicine technology profession.
+                    </p>
+                </li>
+                <li class="obj">
+                    <p>
+                        To provide a suitable environment for disseminating scientific research in nuclear
+                        medicine.
+                    </p>
+                </li>
+                <li class="obj">
+                    <p>
+                        To contribute effectively to serving and developing Saudi society in the field of
+                        nuclear medicine.
+                    </p>
+                </li>
+                <li class="obj">
+                    <p>
+                        To strengthen effective partnerships with educational institutions and research centers
+                        of excellence locally and globally in the field of nuclear medicine.
+                    </p>
+                </li>
+            </ol>
+        </div>
+    </section>
+    <section class="section band-white" id="team" aria-labelledby="faculty">
+        <div class="wrap">
+            <header class="sec-head">
+                <div class="t">
+                    <h2 id="faculty">Faculty</h2>
+                </div>
+            </header>
+            <!-- @coordinator prog-nmt -->
+            <!-- @faculty prog-nmt -->
+        </div>
+    </section>
+    <!-- @labs prog-nmt -->
+    <!-- @apply band -->
+    <!-- @include partials/en/endings/program.html -->
+    <script type="application/ld+json" data-page-graph>
+        [
+            {
+                "@type": "EducationalOccupationalProgram",
+                "@id": "#program",
+                "name": "Nuclear Medicine Technologies",
+                "alternateName": ["Nuclear Medicine Technology", "NMT"],
+                "provider": "#college",
+                "educationalCredentialAwarded": "Bachelor's Degree",
+                "offers": {
+                    "@type": "Offer",
+                    "name": "Academic Program per Semester",
+                    "price": 27500,
+                    "priceCurrency": "SAR"
+                }
+            },
+            {
+                "@type": "CollegeOrUniversity",
+                "@id": "#college",
+                "name": "College of Applied Medical Sciences",
+                "parentOrganization": "#org"
+            }
+        ]
+    </script>
+</main>
