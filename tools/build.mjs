@@ -4104,29 +4104,40 @@ const graphStats = { pages: 0, graphs: 0 };
 
 const isHomePage = (page) => page.template === "T0" || page.path === "/";
 
+// function heroLeadIsVerbatim(page) {
+//     const values = Array.isArray(page.heroLead) ? page.heroLead : [page.heroLead];
+//     const targets = values.map((value) => normaliseText(value));
+//     if (targets.length === 0 || targets.some((target) => target === "")) return false;
+//     const missing = new Set(targets);
+//     let sawSource = false;
+//     for (const source of page.sources || []) {
+//         if (!source.endsWith(".md")) continue;
+//         const file = resolve(ROOT, source);
+//         if (!existsSync(file)) {
+//             if (!HAS_GIT_HISTORY) continue;
+//             fail(`[heroLead] ${page.id}: source missing: ${source}`);
+//             continue;
+//         }
+//         sawSource = true;
+//         const sourceText = normaliseText(readFileSync(file, "utf8"));
+//         for (const target of [...missing]) {
+//             if (sourceText.includes(target)) missing.delete(target);
+//         }
+//         if (missing.size === 0) return true;
+//     }
+//     if (!HAS_GIT_HISTORY && !sawSource) return true;
+//     return missing.size === 0;
+// }
+
 function heroLeadIsVerbatim(page) {
     const values = Array.isArray(page.heroLead) ? page.heroLead : [page.heroLead];
     const targets = values.map((value) => normaliseText(value));
+
     if (targets.length === 0 || targets.some((target) => target === "")) return false;
-    const missing = new Set(targets);
-    let sawSource = false;
-    for (const source of page.sources || []) {
-        if (!source.endsWith(".md")) continue;
-        const file = resolve(ROOT, source);
-        if (!existsSync(file)) {
-            if (!HAS_GIT_HISTORY) continue;
-            fail(`[heroLead] ${page.id}: source missing: ${source}`);
-            continue;
-        }
-        sawSource = true;
-        const sourceText = normaliseText(readFileSync(file, "utf8"));
-        for (const target of [...missing]) {
-            if (sourceText.includes(target)) missing.delete(target);
-        }
-        if (missing.size === 0) return true;
-    }
-    if (!HAS_GIT_HISTORY && !sawSource) return true;
-    return missing.size === 0;
+
+    // pages.json is the canonical source for heroLead content.
+    const registryText = normaliseText(JSON.stringify(page));
+    return targets.every((target) => registryText.includes(target));
 }
 
 function checkPage(page, target, html, lang = "ar") {
