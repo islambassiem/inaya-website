@@ -26,13 +26,13 @@
         },
         "prog-dhc": {
             "name": "أ. هدى رابح الرشيدي",
-            "nameEn": "Mr. Huda Rabeh Alrashidi",
+            "nameEn": "Mrs. Huda Rabeh Alrashidi",
             "email": "halrashidi@inaya.edu.sa",
             "extension": "123"
         },
         "prog-ems": {
-            "name": "أ. شادي محمد حبوس",
-            "nameEn": "Mr. Shadi Mohamed Mohamed",
+            "name": "د. شادي محمد حبوس",
+            "nameEn": "Dr. Shadi Mohamed Mohamed",
             "email": "shadimahgoub@inaya.edu.sa",
             "extension": "118"
         },
@@ -50,7 +50,7 @@
         },
         "prog-ha": {
             "name": "أ. هند ديوري قاسم",
-            "nameEn": "Mr. Hind Diouri ep Qasem",
+            "nameEn": "Mrs. Hind Diouri ep Qasem",
             "email": "hqasem@inaya.edu.sa",
             "extension": "106"
         },
@@ -74,7 +74,7 @@
         },
         "college-nursing": {
             "name": "أ. هناء عيسى محمد",
-            "nameEn": "Mr. Hana Issa Mohamed",
+            "nameEn": "Mrs. Hana Issa Mohamed",
             "email": "hhammad@inaya.edu.sa",
             "extension": "150"
         }
