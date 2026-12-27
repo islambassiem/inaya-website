@@ -2327,7 +2327,7 @@ function readFaculty() {
         return null;
     }
 
-    const rowKeys = new Set(["name", "nameEn", "email", "extension"]);
+    const rowKeys = new Set(["name", "nameEn", "email", "extension", "rankGroup", "rankAr", "rankEn"]);
     const arabicName = /^[\u0621-\u064A\s.]+$/;
     for (const [id, rows] of Object.entries(data.programs)) {
         if (!facultyEligibleIds.has(id)) {
@@ -2339,6 +2339,19 @@ function readFaculty() {
         }
         const seenRows = new Set();
         rows.forEach((row, index) => {
+            if (row.rankGroup !== undefined &&
+                !["prof", "dr", "lect"].includes(row.rankGroup)) {
+                fail(`[faculty] ${where}: "rankGroup" must be prof, dr or lect`);
+            }
+            for (const key of ["rankAr", "rankEn"]) {
+                if (row[key] !== undefined &&
+                    (typeof row[key] !== "string" ||
+                    row[key] !== row[key].trim() ||
+                    row[key].length < 2 ||
+                    row[key].length > 60)) {
+                    fail(`[faculty] ${where}: "${key}" must be 2–60 characters`);
+                }
+            }
             const where = `${id} row ${index + 1}`;
             if (!row || typeof row !== "object" || Array.isArray(row)) {
                 fail(`[faculty] ${where}: a row must be an object`);
@@ -2560,16 +2573,31 @@ const FACULTY_COPY = {
         ext: "Extension",
     },
 };
+// const facultyRank = (row) => {
+//     const name = String(row.name || "").trim();
+//     if (name.startsWith("أ.د.") || name.startsWith("أ. د.")) return "prof";
+//     if (name.startsWith("د.")) return "dr";
+//     return "lect";
+// };
+
 const facultyRank = (row) => {
+    if (row.rankGroup) return row.rankGroup;
+
+    // Backward compatibility for existing records
     const name = String(row.name || "").trim();
     if (name.startsWith("أ.د.") || name.startsWith("أ. د.")) return "prof";
     if (name.startsWith("د.")) return "dr";
     return "lect";
 };
+
 const FACULTY_VARIANTS = ["table", "a", "b", "c"];
 function renderFacultyVariant(variant, page, lang, rows) {
     const c = FACULTY_COPY[lang];
     const nameOf = (row) => escapeHtml(lang === "en" && row.nameEn ? row.nameEn : row.name);
+    const rankOf = (row) =>
+    lang === "en"
+        ? (row.rankEn || c.ranks[facultyRank(row)])
+        : (row.rankAr || c.ranks[facultyRank(row)]);
     const mail = (row) =>
         row.email ? `<a href="mailto:${escapeHtml(row.email)}" lang="en" dir="ltr">${escapeHtml(row.email)}</a>` : "—";
     const ext = (row) => (row.extension ? `<span class="num" dir="ltr">${escapeHtml(row.extension)}</span>` : "—");
@@ -2579,7 +2607,7 @@ function renderFacultyVariant(variant, page, lang, rows) {
             (row) =>
                 `<li class="fac-card">\n` +
                 `    <p class="fac-name">${nameOf(row)}</p>\n` +
-                `    <p class="fac-rank">${c.ranks[facultyRank(row)]}</p>\n` +
+                `    <p class="fac-rank">${rankOf(row)}</p>\n` +
                 `    <p class="fac-line"><span class="fac-k">${c.email}</span> ${mail(row)}</p>\n` +
                 `    <p class="fac-line"><span class="fac-k">${c.ext}</span> ${ext(row)}</p>\n` +
                 `</li>`,
@@ -2610,7 +2638,7 @@ function renderFacultyVariant(variant, page, lang, rows) {
         const slide = (row) =>
             `<li class="fac-card fac-slide">\n` +
             `    <div class="fs-head">\n` +
-            `        <span class="fs-chip">${c.ranks[facultyRank(row)]}</span>\n` +
+            `        <span class="fs-chip">${rankOf(row)}</span>\n` +
             `        <span class="fs-ico">${icon("i-graduation-cap")}</span>\n` +
             `    </div>\n` +
             `    <div class="fs-body">\n` +
