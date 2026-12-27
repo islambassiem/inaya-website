@@ -11,55 +11,73 @@
                 "name": "أ.د. إبراهيم السيد أحمد",
                 "email": "i_elsayed@inaya.edu.sa",
                 "extension": "164",
-                "nameEn": "Prof. Ibrahim Elsayed Ahmed"
+                "nameEn": "Prof. Ibrahim Elsayed Ahmed",
+                "rankAr": "Professor",
+                "rankEn": "أستاذ"
             },
             {
                 "name": "د. حسن صلاح سراج الدين",
                 "email": "hassan.salah@inaya.edu.sa",
                 "extension": "185",
-                "nameEn": "Dr. Hassan Salah Serajeldeen"
+                "nameEn": "Dr. Hassan Salah Serajeldeen",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "أ. مصطفى السيد السيد",
                 "email": "mostafamosad@inaya.edu.sa",
                 "extension": "186",
-                "nameEn": "Mr. Mustafa Elsayed Elsayed"
+                "nameEn": "Mr. Mustafa Elsayed Elsayed",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             },
             {
                 "name": "أ. أميمة آدم أحمد",
                 "email": "omima@inaya.edu.sa",
                 "extension": "149",
-                "nameEn": "Mr. Omima Adam Ahmed"
+                "nameEn": "Mrs. Omima Adam Ahmed",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             },
             {
                 "name": "د. آية أحمد سعيد",
                 "email": "ayasaeed@inaya.edu.sa",
                 "extension": "274",
-                "nameEn": "Dr. Aya Ahmed Saeed"
+                "nameEn": "Dr. Aya Ahmed Saeed",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "د. حازم محي الدين طنطاوى",
                 "email": "hazem.mohie@inaya.edu.sa",
                 "extension": "187",
-                "nameEn": "Dr. Hazem Mohieldin Tantawy"
+                "nameEn": "Dr. Hazem Mohieldin Tantawy",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "د. محمد أحمد محمد علي",
                 "email": "msaid@inaya.edu.sa",
                 "extension": "184",
-                "nameEn": "Dr. Mohammed Ahmed Said ali"
+                "nameEn": "Dr. Mohammed Ahmed Said ali",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "أ. إسراء سلام علي",
                 "email": "eali@inaya.edu.sa",
                 "extension": "255",
-                "nameEn": "Mr. Esra Salam Ali"
+                "nameEn": "Mrs. Esra Salam Ali",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             },
             {
                 "name": "د. سارة أحمد محمد",
                 "email": "smohamed@inaya.edu.sa",
                 "extension": "262",
-                "nameEn": "Dr. Sara Ahmed Mohamed"
+                "nameEn": "Dr. Sara Ahmed Mohamed",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             }
         ],
         "prog-cls": [
@@ -67,79 +85,105 @@
                 "name": "أ. معتصم أحمد العطيه",
                 "email": "m.alatieh@inaya.edu.sa",
                 "extension": "166",
-                "nameEn": "Mr. Motasem Ahmad Al atieh"
+                "nameEn": "Mr. Motasem Ahmad Al atieh",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             },
             {
                 "name": "أ.د. داليا محمد محسن",
                 "email": "dr.dalia@inaya.edu.sa",
                 "extension": "201",
-                "nameEn": "Prof. Dalia Mohmmed Mohsen"
+                "nameEn": "Prof. Dalia Mohmmed Mohsen",
+                "rankAr": "أستاذ",
+                "rankEn": "Professor"
             },
             {
                 "name": "أ. محمود الطاهر التيجاني",
                 "email": "altigani@inaya.edu.sa",
                 "extension": "174",
-                "nameEn": "Mr. Mahmoud Eltaher Eltagani"
+                "nameEn": "Mr. Mahmoud Eltaher Eltagani",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             },
             {
                 "name": "أ. داليا كمال الدين حسين",
                 "email": "dkmohammed@inaya.edu.sa",
                 "extension": "260",
-                "nameEn": "Mr. Dalia Kamal eldien Hussain"
+                "nameEn": "Mrs. Dalia Kamal eldien Hussain",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             },
             {
                 "name": "أ. محمد حسين عثمان",
                 "email": "husseinfagir@inaya.edu.sa",
                 "extension": "232",
-                "nameEn": "Mr. Mohammed Hussien Osman"
+                "nameEn": "Mr. Mohammed Hussien Osman",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             },
             {
                 "name": "أ. محمد بابكر يوسف",
                 "email": "m_yousif@inaya.edu.sa",
                 "extension": "243",
-                "nameEn": "Mr. Mohammed Babakr Yousef"
+                "nameEn": "Mr. Mohammed Babakr Yousef",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             },
             {
                 "name": "د. نها خالد الاخميمي",
                 "email": "nalekhmimi@inaya.edu.sa",
                 "extension": "193",
-                "nameEn": "Dr. Nuha Khalid Alekhmimi"
+                "nameEn": "Dr. Nuha Khalid Alekhmimi",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "أ. زينب علوي الخباز",
                 "email": "zalkhabbaz@inaya.edu.sa",
                 "extension": "216",
-                "nameEn": "Mr. Zainab Alawi Alkhabbaz"
+                "nameEn": "Mr. Zainab Alawi Alkhabbaz",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             },
             {
                 "name": "د. مريم خليف الشمري",
                 "email": "malshammari@inaya.edu.sa",
                 "extension": "197",
-                "nameEn": "Dr. Maryam Khulaif Alshammari"
+                "nameEn": "Dr. Maryam Khulaif Alshammari",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "د. رهام عبدالله شندي",
                 "email": "rshindi@inaya.edu.sa",
                 "extension": "156",
-                "nameEn": "Dr. Reham Abdullah Shindi"
+                "nameEn": "Dr. Reham Abdullah Shindi",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "د. ايهاب محمد احمد",
                 "email": "e_ahmed@inaya.edu.sa",
                 "extension": "209",
-                "nameEn": "Dr. Ehab Mohammed Ahmed"
+                "nameEn": "Dr. Ehab Mohammed Ahmed",
+                "rankAr": "أستاذ مشارك",
+                "rankEn": "Associate Professor"
             },
             {
                 "name": "د. نوف سالم الجعيد",
                 "email": "naljuaid@inaya.edu.sa",
                 "extension": "256",
-                "nameEn": "Dr. Nouf Salem Aljuaid"
+                "nameEn": "Dr. Nouf Salem Aljuaid",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "د. عبير فرحان العنزي",
                 "email": "abeeralanazi@inaya.edu.sa",
                 "extension": "180",
-                "nameEn": "Dr. Abeer Farhan Alanazi"
+                "nameEn": "Dr. Abeer Farhan Alanazi",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             }
         ],
         "prog-bmt": [
@@ -147,43 +191,57 @@
                 "name": "أ. الأمير أبو عبيدة عثمان",
                 "email": "e.osman@inaya.edu.sa",
                 "extension": "182",
-                "nameEn": "Mr. El amir Abu Osman"
+                "nameEn": "Mr. El amir Abu Osman",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             },
             {
                 "name": "أ. داليا ميرغني سعدابي",
                 "email": "daliamirghani@inaya.edu.sa",
                 "extension": "270",
-                "nameEn": "Mr. Dalia Mirghani Saadabi"
+                "nameEn": "Mrs. Dalia Mirghani Saadabi",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             },
             {
                 "name": "أ. محمود الطاهر علي السيد",
                 "email": "mahmoud.ali@inaya.edu.sa",
                 "extension": "181",
-                "nameEn": "Mr. Mahmoud Eltaher Alseed"
+                "nameEn": "Mr. Mahmoud Eltaher Alseed",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             },
             {
                 "name": "د. عمر عثمان سعيد",
                 "email": "osaeed@inaya.edu.sa",
                 "extension": "214",
-                "nameEn": "Dr. Omer Osman Saeed"
+                "nameEn": "Dr. Omer Osman Saeed",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "د. حمد إبراهيم البدر",
                 "email": "halbadr@inaya.edu.sa",
                 "extension": "183",
-                "nameEn": "Dr. Hamad Ibrahim Albadr"
+                "nameEn": "Dr. Hamad Ibrahim Albadr",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "د. عمر محمد النور الشيخ محمد",
                 "email": "oalsheikmohammed@inaya.edu.sa",
                 "extension": "116",
-                "nameEn": "Dr. Omer Mohammedalnour Alsheikmohammed"
+                "nameEn": "Dr. Omer Mohammedalnour Alsheikmohammed",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "د. راميشواري بورنيما جاناردنان",
                 "email": "rjanardanan@inaya.edu.sa",
                 "extension": "147",
-                "nameEn": "Dr. Rameshwari Poornima Janardanan"
+                "nameEn": "Dr. Rameshwari Poornima Janardanan",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             }
         ],
         "prog-rt": [
@@ -191,61 +249,81 @@
                 "name": "د. خالد علي العوام",
                 "email": "kalawam@inaya.edu.sa",
                 "extension": "108",
-                "nameEn": "Dr. Khalid Ali Al awam"
+                "nameEn": "Dr. Khalid Ali Al awam",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "أ. عبد الوهاب سعيد الأحمري",
                 "email": "aalahmari@inaya.edu.sa",
                 "extension": "175",
-                "nameEn": "Mr. Abdulwahab Saeed Alahmary"
+                "nameEn": "Mr. Abdulwahab Saeed Alahmary",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             },
             {
                 "name": "أ. حسن محمد العبد الله",
                 "email": "halshagag@inaya.edu.sa",
                 "extension": "157",
-                "nameEn": "Mr. Hassan Mohammed Alabdullah"
+                "nameEn": "Mr. Hassan Mohammed Alabdullah",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             },
             {
                 "name": "أ. أمل أحمد الخلفان",
                 "email": "aalkhalfan@inaya.edu.sa",
                 "extension": "145",
-                "nameEn": "Mr. Amal Ahmed Alkhalfan"
+                "nameEn": "Mrs. Amal Ahmed Alkhalfan",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             },
             {
                 "name": "أ. راهين شيخ بانو",
                 "email": "rbanu@inaya.edu.sa",
                 "extension": "162",
-                "nameEn": "Mr. Rahin Shaikh Banu"
+                "nameEn": "Mrs. Rahin Shaikh Banu",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             },
             {
                 "name": "أ. مصطفى علي الحسن",
                 "email": "malhassan@inaya.edu.sa",
                 "extension": "230",
-                "nameEn": "Mr. Mustafa Ali Al hassan"
+                "nameEn": "Mr. Mustafa Ali Al hassan",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             },
             {
                 "name": "أ. ساره بشير الأحمد",
                 "email": "salahmed@inaya.edu.sa",
                 "extension": "264",
-                "nameEn": "Mr. Sara Basheer Alahmed"
+                "nameEn": "Mrs. Sara Basheer Alahmed",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             },
             {
                 "name": "أ. عبد الله ناصر العتيبي",
                 "email": "aalotaibi@inaya.edu.sa",
                 "extension": "258",
-                "nameEn": "Mr. Abdullah Nasser Alotaibi"
+                "nameEn": "Mr. Abdullah Nasser Alotaibi",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "أ. فاطمة حبيب الجعفر",
                 "email": "faljafar@inaya.edu.sa",
                 "extension": "154",
-                "nameEn": "Mr. Fatima Habib Aljafar"
+                "nameEn": "Mrs. Fatima Habib Aljafar",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             },
             {
                 "name": "أ. شموخ احمد المزيني",
                 "email": "salmuzaini@inaya.edu.sa",
                 "extension": "292",
-                "nameEn": "Mr. Shamoukh Ahmed Almuzaini"
+                "nameEn": "Mrs. Shamoukh Ahmed Almuzaini",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             }
         ],
         "prog-dhc": [
@@ -253,75 +331,99 @@
                 "name": "أ. هدى رابح الرشيدي",
                 "email": "halrashidi@inaya.edu.sa",
                 "extension": "123",
-                "nameEn": "Mr. Huda Rabeh Alrashidi"
+                "nameEn": "Mrs. Huda Rabeh Alrashidi",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             },
             {
                 "name": "د. نمارق سمساعة فضل",
                 "email": "nfadl@inaya.edu.sa",
                 "extension": "271",
-                "nameEn": "Dr. Namarig Samsaa Fadl"
+                "nameEn": "Dr. Namarig Samsaa Fadl",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "أ. عبير ضيف الله العمري",
                 "email": "aalamri@inaya.edu.sa",
                 "extension": "279",
-                "nameEn": "Mr. Abeer Daifallah Alamri"
+                "nameEn": "Mrs. Abeer Daifallah Alamri",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             }
         ],
         "prog-ems": [
             {
-                "name": "أ. شادي محمد حبوس",
+                "name": "د. شادي محمد حبوس",
                 "email": "shadimahgoub@inaya.edu.sa",
                 "extension": "118",
-                "nameEn": "Mr. Shadi Mohamed Mohamed"
+                "nameEn": "Dr. Shadi Mohamed Mohamed",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             },
             {
-                "name": "أ. فتحي اسماعيل سالم",
+                "name": "د. فتحي اسماعيل سالم",
                 "email": "fathiesmael@inaya.edu.sa",
                 "extension": "231",
-                "nameEn": "Mr. Fathi Esmael Salem"
+                "nameEn": "Dr. Fathi Esmael Salem",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             },
             {
                 "name": "أ. أحمدراجا بوتنج أبو بكر",
                 "email": "aabubakar@inaya.edu.sa",
                 "extension": "172",
-                "nameEn": "Mr. Ahmedraja Putong Abubakar"
+                "nameEn": "Mr. Ahmedraja Putong Abubakar",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             },
             {
                 "name": "أ. هيثم هاني الغامدي",
                 "email": "halghamdi@inaya.edu.sa",
                 "extension": "248",
-                "nameEn": "Mr. Haitham Hani Alghamdi"
+                "nameEn": "Mr. Haitham Hani Alghamdi",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             },
             {
                 "name": "أ. مريم عبدالله احمد",
                 "email": "m_ahmed@inaya.edu.sa",
                 "extension": "244",
-                "nameEn": "Mr. Maryam Abdullah Ahmed"
+                "nameEn": "Mr. Maryam Abdullah Ahmed",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             },
             {
                 "name": "أ. صالح خالد الغفيص",
                 "email": "salghafis@inaya.edu.sa",
                 "extension": "237",
-                "nameEn": "Mr. Saleh Khalid Alghafis"
+                "nameEn": "Mr. Saleh Khalid Alghafis",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             },
             {
                 "name": "أ. حصه عبد الرحمن النفيسة",
                 "email": "halnafisah@inaya.edu.sa",
                 "extension": "280",
-                "nameEn": "Mr. Hessah Ali Alnafisah"
+                "nameEn": "Mr. Hessah Ali Alnafisah",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             },
             {
                 "name": "د. البراء علي جبريل",
                 "email": "ajebreel@inaya.edu.sa",
                 "extension": "257",
-                "nameEn": "Dr. Albaraa Ali Jebreel"
+                "nameEn": "Dr. Albaraa Ali Jebreel",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             },
             {
                 "name": "د. علياء محمد محمد",
                 "email": "a_mohamed@inaya.edu.sa",
                 "extension": "212",
-                "nameEn": "Dr. Aliaa Mohamed Mohamed"
+                "nameEn": "Dr. Aliaa Mohamed Mohamed",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             }
         ],
         "prog-rad": [
@@ -329,37 +431,49 @@
                 "name": "د. عبده محمد منصور",
                 "email": "a_mansour@inaya.edu.sa",
                 "extension": "158",
-                "nameEn": "Dr. Abdo Mohammed Mansour"
+                "nameEn": "Dr. Abdo Mohammed Mansour",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "أ. سيد منصور محمد",
                 "email": "abbas@inaya.edu.sa",
                 "extension": "239",
-                "nameEn": "Mr. Sayed Mansour Mohammed"
+                "nameEn": "Mr. Sayed Mansour Mohammed",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             },
             {
                 "name": "أ. احمد على سليمان",
                 "email": "babiker@inaya.edu.sa",
                 "extension": "146",
-                "nameEn": "Mr. Ahmed Ali Soliman"
+                "nameEn": "Mr. Ahmed Ali Soliman",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             },
             {
                 "name": "د. رفيدة البشري أحمد",
                 "email": "rahmed@inaya.edu.sa",
                 "extension": "249",
-                "nameEn": "Dr. Rufida Elbushra Ahemd"
+                "nameEn": "Dr. Rufida Elbushra Ahemd",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
-                "name": "أ. مرام محمد أحمد",
+                "name": "د. مرام محمد أحمد",
                 "email": "mahmed@inaya.edu.sa",
                 "extension": "281",
-                "nameEn": "Mr. Maram Mohammed Ahmed"
+                "nameEn": "Dr. Maram Mohammed Ahmed",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "أ. الشقحاء ناصر السبيعي",
                 "email": "aalsubaie@inaya.edu.sa",
                 "extension": "286",
-                "nameEn": "Mr. Alshaqhaa Nasser Alsubaie"
+                "nameEn": "Mrs. Alshaqhaa Nasser Alsubaie",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             }
         ],
         "prog-hi": [
@@ -367,37 +481,49 @@
                 "name": "د. شرفي مصطفى مصطفى",
                 "email": "sharfi@inaya.edu.sa",
                 "extension": "241",
-                "nameEn": "Dr. Sharfi Mustafa Mustafa"
+                "nameEn": "Dr. Sharfi Mustafa Mustafa",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "أ. هيفاء طلال الدامري",
                 "email": "haldamiri@inaya.edu.sa",
                 "extension": "189",
-                "nameEn": "Mr. Haifa Talal Aldamiri"
+                "nameEn": "Mrs. Haifa Talal Aldamiri",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             },
             {
                 "name": "د. زوليخه عبدالكريم الصومالي",
                 "email": "zalsomali@inaya.edu.sa",
                 "extension": "265",
-                "nameEn": "Dr. Zawlikhah Abdulkarim Alsomali"
+                "nameEn": "Dr. Zawlikhah Abdulkarim Alsomali",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "د. محمد علي النيل",
                 "email": "malneel@inaya.edu.sa",
                 "extension": "268",
-                "nameEn": "Dr. Mohammed Mahgoub Alneel"
+                "nameEn": "Dr. Mohammed Mahgoub Alneel",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "أ. زياد سفر أبومديني",
                 "email": "zabumadini@inaya.edu.sa",
                 "extension": "234",
-                "nameEn": "Mr. Ziyad Safar Abumadini"
+                "nameEn": "Mr. Ziyad Safar Abumadini",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             },
             {
                 "name": "أ. فدوى كنعان الكنعان",
                 "email": "falkanaan@inaya.edu.sa",
                 "extension": "196",
-                "nameEn": "Mr. Fadwa Kanaan AlKanaan"
+                "nameEn": "Mrs. Fadwa Kanaan AlKanaan",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             }
         ],
         "prog-ha": [
@@ -405,25 +531,33 @@
                 "name": "أ. هند ديوري قاسم",
                 "email": "hqasem@inaya.edu.sa",
                 "extension": "106",
-                "nameEn": "Mr. Hind Diouri ep Qasem"
+                "nameEn": "Mrs. Hind Diouri ep Qasem",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             },
             {
                 "name": "د. محمد نور عكور",
                 "email": "mokour@inaya.edu.sa",
                 "extension": "247",
-                "nameEn": "Dr. Mohammad Noor Okour"
+                "nameEn": "Dr. Mohammad Noor Okour",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "د. جافيد رئيس خان",
                 "email": "jkhan@inaya.edu.sa",
                 "extension": "235",
-                "nameEn": "Dr. Javed Rais Khan"
+                "nameEn": "Dr. Javed Rais Khan",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "د. رفيع الدين شيخ محمد",
                 "email": "rmohammed@inaya.edu.sa",
                 "extension": "152",
-                "nameEn": "Dr. Rafiuddin Shaik Mohammed"
+                "nameEn": "Dr. Rafiuddin Shaik Mohammed",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             }
         ],
         "college-nursing": [
@@ -431,115 +565,153 @@
                 "name": "أ. هناء عيسى محمد",
                 "email": "hhammad@inaya.edu.sa",
                 "extension": "150",
-                "nameEn": "Mr. Hana Issa Mohamed"
+                "nameEn": "Mrs. Hana Issa Mohamed",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             },
             {
                 "name": "د. روحيه صلاح دغيم",
                 "email": "dr.rawhia@inaya.edu.sa",
                 "extension": "210",
-                "nameEn": "Dr. Rawhia Salah Elsayed"
+                "nameEn": "Dr. Rawhia Salah Elsayed",
+                "rankAr": "أستاذ مشارك",
+                "rankEn": "Associate Professor"
             },
             {
                 "name": "أ. ألفونسا ماري جوزيف",
                 "email": "ajoseph@inaya.edu.sa",
                 "extension": "272",
-                "nameEn": "Mr. Alphonsa  Mary Joseph"
+                "nameEn": "Mrs. Alphonsa  Mary Joseph",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             },
             {
                 "name": "د. أماني إبراهيم عزالدين",
                 "email": "aezzeldin@inaya.edu.sa",
                 "extension": "275",
-                "nameEn": "Dr. Amany Ibrahim Ezzeldin"
+                "nameEn": "Dr. Amany Ibrahim Ezzeldin",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "د. عبده منصور الحصامي",
                 "email": "aalhusami@inaya.edu.sa",
                 "extension": "246",
-                "nameEn": "Dr. Abdo Mansoor Alhusami"
+                "nameEn": "Dr. Abdo Mansoor Alhusami",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "د. سعد الله عبد الله عبد الله",
                 "email": "aabdala@inaya.edu.sa",
                 "extension": "173",
-                "nameEn": "Dr. Saad alla Abdad alla Abd ala"
+                "nameEn": "Dr. Saad alla Abdad alla Abd ala",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "د. دعاء لطفي القرش",
                 "email": "doaa@inaya.edu.sa",
                 "extension": "139",
-                "nameEn": "Dr. Doaa Lotfi Alqersh"
+                "nameEn": "Dr. Doaa Lotfi Alqersh",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "د. هبه إبراهيم إبراهيم",
                 "email": "hebamohamed@inaya.edu.sa",
                 "extension": "198",
-                "nameEn": "Dr. Heba Ibrahim Ibrahim"
+                "nameEn": "Dr. Heba Ibrahim Ibrahim",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "د. إيمان حافظ هجرسي",
                 "email": "ehagrasy@inaya.edu.sa",
                 "extension": "125",
-                "nameEn": "Dr. Eman Hafez Hagrasy"
+                "nameEn": "Dr. Eman Hafez Hagrasy",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "أ. تغريد عبدالله الزهراني",
                 "email": "talzahrani@inaya.edu.sa",
                 "extension": "159",
-                "nameEn": "Mr. Taghreed Abdullah Alzahrani"
+                "nameEn": "Mrs. Taghreed Abdullah Alzahrani",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             },
             {
                 "name": "د. فردوسه جان",
                 "email": "fjan@inaya.edu.sa",
                 "extension": "225",
-                "nameEn": "Dr. Firdousa Jan"
+                "nameEn": "Dr. Firdousa Jan",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "د. منيره سمير غراب",
                 "email": "mghorab@inaya.edu.sa",
                 "extension": "213",
-                "nameEn": "Dr. Mounira Abdelhadi Ghorab"
+                "nameEn": "Dr. Mounira Abdelhadi Ghorab",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "أ. أسامة حاسن الطلحي",
                 "email": "oaltalhi@inaya.edu.sa",
                 "extension": "229",
-                "nameEn": "Mr. Osama Hassen Altalhi"
+                "nameEn": "Mr. Osama Hassen Altalhi",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             },
             {
                 "name": "د. ساره رضا شهود",
                 "email": "sshohood@inaya.edu.sa",
                 "extension": "224",
-                "nameEn": "Dr. Sarah Reda Shohood"
+                "nameEn": "Dr. Sarah Reda Shohood",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "د. احمد مسعود محمد",
                 "email": "amohamed@inaya.edu.sa",
                 "extension": "293",
-                "nameEn": "Dr. Ahmed Ali Mohamed"
+                "nameEn": "Dr. Ahmed Ali Mohamed",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "أ. ساره ابراهيم العبلان",
                 "email": "salablan@inaya.edu.sa",
                 "extension": "143",
-                "nameEn": "Mr. Sarah Ibrahim Alablan"
+                "nameEn": "Mrs. Sarah Ibrahim Alablan",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "د. اسلام مختار الجعبرى",
                 "email": "ielgaabary@inaya.edu.sa",
                 "extension": "294",
-                "nameEn": "Dr. Islam Mokhtar Elgaabary"
+                "nameEn": "Dr. Islam Mokhtar Elgaabary",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "د. هند محمد علام",
                 "email": "hallam@inaya.edu.sa",
                 "extension": "295",
-                "nameEn": "Dr. Hend Mohamed Allam"
+                "nameEn": "Dr. Hend Mohamed Allam",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "أ. منى عوض الله الحربي",
                 "email": "m_alharbi@inaya.edu.sa",
                 "extension": "259",
-                "nameEn": "Mr. Mona Awadh allah Alharbi"
+                "nameEn": "Mrs. Mona Awadh allah Alharbi",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             }
         ],
         "first-year": [
@@ -547,139 +719,185 @@
                 "name": "أ. ريم دحيم الشهري",
                 "email": "reem@inaya.edu.sa",
                 "extension": "208",
-                "nameEn": "Mr. Reem Dhem Alshihre"
+                "nameEn": "Mrs. Reem Dhem Alshihre",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             },
             {
                 "name": "أ. ولاء الدين صلاح أحمد",
                 "email": "walaeldin@inaya.edu.sa",
                 "extension": "178",
-                "nameEn": "Mr. Walaeldin Salaheldin Ahemd"
+                "nameEn": "Mr. Walaeldin Salaheldin Ahemd",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             },
             {
                 "name": "أ. عبد الله محمد قاسم",
                 "email": "a.gasim@inaya.edu.sa",
                 "extension": "122",
-                "nameEn": "Mr. Abdullah Mohammed Gasim"
+                "nameEn": "Mr. Abdullah Mohammed Gasim",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             },
             {
                 "name": "أ. عبد الله أحمد صابوني",
                 "email": "alsabooni@inaya.edu.sa",
                 "extension": "171",
-                "nameEn": "Mr. Abdullah Ahmed Sabuni"
+                "nameEn": "Mr. Abdullah Ahmed Sabuni",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             },
             {
                 "name": "أ. ريم سعود المعشوق",
                 "email": "reem.almashouq@inaya.edu.sa",
                 "extension": "130",
-                "nameEn": "Mr. Reem Saud Al mashhouq"
+                "nameEn": "Mrs. Reem Saud Al mashhouq",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             },
             {
                 "name": "أ. وردة سعد الكثيري",
                 "email": "warda@inaya.edu.sa",
                 "extension": "267",
-                "nameEn": "Mr. Warda Saad Alktheri"
+                "nameEn": "Mrs. Warda Saad Alktheri",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             },
             {
                 "name": "د. زياد أحمد محمد",
                 "email": "zmohammed@inaya.edu.sa",
                 "extension": "190",
-                "nameEn": "Dr. Zyad Ahmed Mohammed"
+                "nameEn": "Dr. Zyad Ahmed Mohammed",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "أ. هيام عبد العواصي",
                 "email": "halawasi@inaya.edu.sa",
                 "extension": "261",
-                "nameEn": "Mr. Hiam Abdullah Al awasi"
+                "nameEn": "Mrs. Hiam Abdullah Al awasi",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             },
             {
                 "name": "د. محمد رجب يوسف",
                 "email": "myoussef@inaya.edu.sa",
                 "extension": "228",
-                "nameEn": "Dr. Mohamed Ragab Youssef"
+                "nameEn": "Dr. Mohamed Ragab Youssef",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "د. جميل علوان مقراض",
                 "email": "jameel@inaya.edu.sa",
                 "extension": "179",
-                "nameEn": "Dr. Jameel Alwan Megrad"
+                "nameEn": "Dr. Jameel Alwan Megrad",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "أ. ندى حسن العمراني",
                 "email": "nalamrani@inaya.edu.sa",
                 "extension": "140",
-                "nameEn": "Mr. Nada Hassan Alamrani"
+                "nameEn": "Mrs. Nada Hassan Alamrani",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             },
             {
                 "name": "أ.د. سعيد اختر",
                 "email": "sakhtar@inaya.edu.sa",
                 "extension": "227",
-                "nameEn": "Prof. Saeed Akhtar"
+                "nameEn": "Prof. Saeed Akhtar",
+                "rankAr": "أستاذ",
+                "rankEn": "Professor"
             },
             {
                 "name": "أ. فاطمة حسين العلي",
                 "email": "falali@inaya.edu.sa",
                 "extension": "263",
-                "nameEn": "Mr. Fatimah Hussain Alali"
+                "nameEn": "Mrs. Fatimah Hussain Alali",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             },
             {
                 "name": "أ. نوره سعد الشعيل",
                 "email": "nalshuail@inaya.edu.sa",
                 "extension": "126",
-                "nameEn": "Mr. Nora Saad Alshuail"
+                "nameEn": "Mrs. Nora Saad Alshuail",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             },
             {
                 "name": "أ. رزان عبد الله السلطان",
                 "email": "ralsultan@inaya.edu.sa",
                 "extension": "188",
-                "nameEn": "Mr. Razan Abdullah Alsultan"
+                "nameEn": "Mrs. Razan Abdullah Alsultan",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             },
             {
                 "name": "أ. ندى عبد الله آل ردعان",
                 "email": "nalrdan@inaya.edu.sa",
                 "extension": "160",
-                "nameEn": "Mr. Nada Abdullah Alrdan"
+                "nameEn": "Mrs. Nada Abdullah Alrdan",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             },
             {
                 "name": "د. محمد صلاح خليل",
                 "email": "mkhaleel@inaya.edu.sa",
                 "extension": "153",
-                "nameEn": "Dr. Mohammed Salah Khaleel"
+                "nameEn": "Dr. Mohammed Salah Khaleel",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "أ. هديل ابراهيم الاسود",
                 "email": "halaswad@inaya.edu.sa",
                 "extension": "254",
-                "nameEn": "Mr. Hadeel Ibrahim Alaswad"
+                "nameEn": "Mrs. Hadeel Ibrahim Alaswad",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             },
             {
                 "name": "د. سماح محمد دلي",
                 "email": "sdulli@inaya.edu.sa",
                 "extension": "151",
-                "nameEn": "Dr. Samah Mohamad Dulli"
+                "nameEn": "Dr. Samah Mohamad Dulli",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "أ. انتصار غربي الشمري",
                 "email": "ealshammari@inaya.edu.sa",
                 "extension": "289",
-                "nameEn": "Mr. Entesar Gharbi Alshammari"
+                "nameEn": "Mrs. Entesar Gharbi Alshammari",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             },
             {
                 "name": "د. محمد سعيد جفشر",
                 "email": "mjafshar@inaya.edu.sa",
                 "extension": "273",
-                "nameEn": "Dr. Mohammed Ali Jafshar"
+                "nameEn": "Dr. Mohammed Ali Jafshar",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "د. نسرين علي شاوش",
                 "email": "nshawush@inaya.edu.sa",
                 "extension": "242",
-                "nameEn": "Dr. Nessreen Ali Shawush"
+                "nameEn": "Dr. Nessreen Ali Shawush",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "أ. زياد علي الزهراني",
                 "email": "zalzahrani@inaya.edu.sa",
                 "extension": "240",
-                "nameEn": "Mr. Ziyad Ali Alzahrani"
+                "nameEn": "Mr. Ziyad Ali Alzahrani",
+                "rankAr": "محاضر",
+                "rankEn": "Lecturer"
             }
         ],
         "grad-nmt": [
@@ -687,55 +905,73 @@
                 "name": "أ.د. إبراهيم السيد أحمد",
                 "email": "i_elsayed@inaya.edu.sa",
                 "extension": "164",
-                "nameEn": "Prof. Ibrahim Elsayed Ahmed"
+                "nameEn": "Prof. Ibrahim Elsayed Ahmed",
+                "rankAr": "أستاذ",
+                "rankEn": "Professor"
             },
             {
                 "name": "د. حسن صلاح سراج الدين",
                 "email": "hassan.salah@inaya.edu.sa",
                 "extension": "185",
-                "nameEn": "Dr. Hassan Salah Serajeldeen"
+                "nameEn": "Dr. Hassan Salah Serajeldeen",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "د. آية أحمد سعيد",
                 "email": "ayasaeed@inaya.edu.sa",
                 "extension": "274",
-                "nameEn": "Dr. Aya Ahmed Saeed"
+                "nameEn": "Dr. Aya Ahmed Saeed",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "د. حازم محي الدين طنطاوى",
                 "email": "hazem.mohie@inaya.edu.sa",
                 "extension": "187",
-                "nameEn": "Dr. Hazem Mohieldin Tantawy"
+                "nameEn": "Dr. Hazem Mohieldin Tantawy",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "د. محمد أحمد محمد علي",
                 "email": "msaid@inaya.edu.sa",
                 "extension": "184",
-                "nameEn": "Dr. Mohammed Ahmed Said ali"
+                "nameEn": "Dr. Mohammed Ahmed Said ali",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "د. سارة أحمد محمد",
                 "email": "smohamed@inaya.edu.sa",
                 "extension": "262",
-                "nameEn": "Dr. Sara Ahmed Mohamed"
+                "nameEn": "Dr. Sara Ahmed Mohamed",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "د. محمد نور عكور",
                 "email": "mokour@inaya.edu.sa",
                 "extension": "247",
-                "nameEn": "Dr. Mohammad Noor Okour"
+                "nameEn": "Dr. Mohammad Noor Okour",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "د. جافيد رئيس خان",
                 "email": "jkhan@inaya.edu.sa",
                 "extension": "235",
-                "nameEn": "Dr. Javed Rais Khan"
+                "nameEn": "Dr. Javed Rais Khan",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "أ.د. سعيد اختر",
                 "email": "sakhtar@inaya.edu.sa",
                 "extension": "227",
-                "nameEn": "Prof. Saeed Akhtar"
+                "nameEn": "Prof. Saeed Akhtar",
+                "rankAr": "أستاذ",
+                "rankEn": "Professor"
             }
         ],
         "grad-cls": [
@@ -743,55 +979,73 @@
                 "name": "أ.د. داليا محمد محسن",
                 "email": "dr.dalia@inaya.edu.sa",
                 "extension": "201",
-                "nameEn": "Prof. Dalia Mohmmed Mohsen"
+                "nameEn": "Prof. Dalia Mohmmed Mohsen",
+                "rankAr": "أستاذ",
+                "rankEn": "Professor"
             },
             {
                 "name": "د. نها خالد الاخميمي",
                 "email": "nalekhmimi@inaya.edu.sa",
                 "extension": "193",
-                "nameEn": "Dr. Nuha Khalid Alekhmimi"
+                "nameEn": "Dr. Nuha Khalid Alekhmimi",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "د. مريم خليف الشمري",
                 "email": "malshammari@inaya.edu.sa",
                 "extension": "197",
-                "nameEn": "Dr. Maryam Khulaif Alshammari"
+                "nameEn": "Dr. Maryam Khulaif Alshammari",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "د. رهام عبدالله شندي",
                 "email": "rshindi@inaya.edu.sa",
                 "extension": "156",
-                "nameEn": "Dr. Reham Abdullah Shindi"
+                "nameEn": "Dr. Reham Abdullah Shindi",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "د. ايهاب محمد احمد",
                 "email": "e_ahmed@inaya.edu.sa",
                 "extension": "209",
-                "nameEn": "Dr. Ehab Mohammed Ahmed"
+                "nameEn": "Dr. Ehab Mohammed Ahmed",
+                "rankAr": "أستاذ مشارك",
+                "rankEn": "Associate Professor"
             },
             {
                 "name": "د. نوف سالم الجعيد",
                 "email": "naljuaid@inaya.edu.sa",
                 "extension": "256",
-                "nameEn": "Dr. Nouf Salem Aljuaid"
+                "nameEn": "Dr. Nouf Salem Aljuaid",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "د. محمد نور عكور",
                 "email": "mokour@inaya.edu.sa",
                 "extension": "247",
-                "nameEn": "Dr. Mohammad Noor Okour"
+                "nameEn": "Dr. Mohammad Noor Okour",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "د. جافيد رئيس خان",
                 "email": "jkhan@inaya.edu.sa",
                 "extension": "235",
-                "nameEn": "Dr. Javed Rais Khan"
+                "nameEn": "Dr. Javed Rais Khan",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "أ.د. سعيد اختر",
                 "email": "sakhtar@inaya.edu.sa",
                 "extension": "227",
-                "nameEn": "Prof. Saeed Akhtar"
+                "nameEn": "Prof. Saeed Akhtar",
+                "rankAr": "أستاذ",
+                "rankEn": "Professor"
             }
         ],
         "grad-rt": [
@@ -799,25 +1053,33 @@
                 "name": "د. خالد علي العوام",
                 "email": "kalawam@inaya.edu.sa",
                 "extension": "108",
-                "nameEn": "Dr. Khalid Ali Al awam"
+                "nameEn": "Dr. Khalid Ali Al awam",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "د. محمد نور عكور",
                 "email": "mokour@inaya.edu.sa",
                 "extension": "247",
-                "nameEn": "Dr. Mohammad Noor Okour"
+                "nameEn": "Dr. Mohammad Noor Okour",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "د. جافيد رئيس خان",
                 "email": "jkhan@inaya.edu.sa",
                 "extension": "235",
-                "nameEn": "Dr. Javed Rais Khan"
+                "nameEn": "Dr. Javed Rais Khan",
+                "rankAr": "أستاذ مساعد",
+                "rankEn": "Assistant Professor"
             },
             {
                 "name": "أ.د. سعيد اختر",
                 "email": "sakhtar@inaya.edu.sa",
                 "extension": "227",
-                "nameEn": "Prof. Saeed Akhtar"
+                "nameEn": "Prof. Saeed Akhtar",
+                "rankAr": "أستاذ",
+                "rankEn": "Professor"
             }
         ]
     }

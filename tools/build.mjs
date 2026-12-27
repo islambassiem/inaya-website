@@ -2339,10 +2339,6 @@ function readFaculty() {
         }
         const seenRows = new Set();
         rows.forEach((row, index) => {
-            if (row.rankGroup !== undefined &&
-                !["prof", "dr", "lect"].includes(row.rankGroup)) {
-                fail(`[faculty] ${where}: "rankGroup" must be prof, dr or lect`);
-            }
             for (const key of ["rankAr", "rankEn"]) {
                 if (row[key] !== undefined &&
                     (typeof row[key] !== "string" ||
