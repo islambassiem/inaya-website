@@ -1,7 +1,7 @@
 
 export const CSP_DIRECTIVES = [
     "default-src 'self'",
-    "script-src 'self'",
+    "script-src 'self' https://console.widers.net",
     "style-src 'self'",
     "img-src 'self'",
     "font-src 'self'",
