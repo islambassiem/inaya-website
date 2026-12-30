@@ -475,6 +475,15 @@
             "phone": "920001103",
             "email": "info@inaya.edu.sa",
             "mapHref": "https://goo.gl/maps/quvFeKtxeBQfN3b48"
+        },
+        "whatsapp": {
+            "href": "https://console.widers.net/dealchat/01MABR7C7HGDD7Q5JJZNHKX37Z/app",
+            "rel": "noopener noreferrer",
+            "aria": {
+                "ar": "تواصل مع كليات العناية على واتساب (موقع خارجي)",
+                "en": "Contact Inaya Medical Colleges on WhatsApp (external site)"
+            },
+            "label": { "ar": "للتواصل والاستفسار", "en": "Need Help? Contact Us" }
         }
     }
 }
